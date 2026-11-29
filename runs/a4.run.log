@@ -1,0 +1,12 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+sortedcontainers: Submitted  calls=3  tokens=11971  cost=$0.0012  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_docs.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 400: {"error":{"message":"Provider returned error","code":400,"metadata":{"raw":"{\"code\":20015,\"message\":\"JSON decode error\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=52  tokens=388538  cost=$0.0403  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u09_expire_1.py', 'test_u09_expire_2.py']
+Done. 2 projects, 400509 tokens, $0.0415.

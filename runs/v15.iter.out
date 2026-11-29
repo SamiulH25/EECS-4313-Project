@@ -1,0 +1,15 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=40  tokens=354607  cost=$0.0438  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u03_cachetools_lfucache_r3.py', 'test_u08_cachetools_ttlcache_r2.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u10_cachetools_funcs_r3.py', 'test_u11_cachetools_funcs_r2.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+sortedcontainers: Submitted  calls=33  tokens=366664  cost=$0.0434  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py', 'test_u07_sortedlist_sortedlist_r2.py', 'test_u08_sortedlist_sortedlist_r2.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r2.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u13_sortedlist_sortedlist_r2.py']
+Done. 2 projects, 721271 tokens, $0.0872.
+cachetools: found 15/20 bugs, 5 false alarms, 50/55 valid tests, score 12.5
+sortedcontainers: found 18/20 bugs, 0 false alarms, 59/59 valid tests, score 18.0
+Total: 33/40 bugs found (rate 0.825), 5 false alarms, score 30.5. Saved to /home/user/EECS-4313-Project/runs/v15/evaluation.json

@@ -1,0 +1,54 @@
+{
+ "valid": 24,
+ "tests": 24,
+ "bugs": {
+  "func-61-577d5c5d": [
+   "drop tests_new/test_contracts.py::test_contract_lfu_cache_09",
+   "drop tests_new/test_contracts.py::test_contract_lfu_cache_10"
+  ],
+  "__init__-574-2c9defcb": [],
+  "__init__-581-4381440f": [
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_00",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_01",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_02",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_03",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_04",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_05",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_06",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_13",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_14",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_15",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_16",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_17",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_18",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_19",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_20",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_21",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_22",
+   "drop tests_new/test_contracts.py::test_contract_tlrucache_23"
+  ],
+  "__init__-664-bb4d8d66": [],
+  "__init__-181-efd2101d": [],
+  "func-106-548ffabe": [
+   "drop tests_new/test_contracts.py::test_contract_rr_cache_11",
+   "drop tests_new/test_contracts.py::test_contract_rr_cache_12"
+  ],
+  "__init__-848-afcec03f": [],
+  "func-92-d8aaf991": [],
+  "__init__-594-69b2d30b": [],
+  "__init__-675-f0be1827": [],
+  "__init__-441-60f9fa4c": [],
+  "func-75-4bdd90c1": [],
+  "func-119-5ef15507": [],
+  "__init__-555-9156bb1d": [],
+  "func-47-44b07a8a": [],
+  "__init__-670-78a2b942": [],
+  "__init__-823-caf42b63": [],
+  "__init__-546-1f452b90": [],
+  "__init__-416-26ae3e21": [],
+  "__init__-686-c06d53e8": [
+   "drop tests_new/test_contracts.py::test_contract_cached_07",
+   "drop tests_new/test_contracts.py::test_contract_cached_08"
+  ]
+ }
+}

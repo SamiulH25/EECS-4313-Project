@@ -1,0 +1,6 @@
+cachetools: Submitted  calls=41  tokens=377196  cost=$0.0470  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u08_cachetools_ttlcache_r1.py', 'test_u09_cachetools_tlrucache_r1.py', 'test_u09_cachetools_tlrucache_r2.py', 'test_u09_cachetools_tlrucache_r3.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py']
+sortedcontainers: Submitted  calls=32  tokens=355573  cost=$0.0422  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py', 'test_u09_sortedlist_sortedlist_r2.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r2.py', 'test_u18_sortedlist_sortedkeylist_r1.py', 'test_u18_sortedlist_sortedkeylist_r2.py', 'test_u19_sortedlist_sortedkeylist_r1.py', 'test_u21_sortedlist_sortedkeylist_r2.py']
+Done. 2 projects, 732769 tokens, $0.0892.
+cachetools: found 16/20 bugs, 1 false alarms, 56/57 valid tests, score 15.5
+sortedcontainers: found 15/20 bugs, 2 false alarms, 65/67 valid tests, score 14.0
+Total: 31/40 bugs found (rate 0.775), 3 false alarms, score 29.5. Saved to /home/user/EECS-4313-Project/runs/final-1/evaluation.json

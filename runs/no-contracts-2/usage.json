@@ -1,0 +1,35 @@
+{
+  "run": "no-contracts-2",
+  "student": "/home/user/EECS-4313-Project/student_variants/no-contracts",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 624,
+      "model_calls": 76,
+      "prompt_tokens": 325755,
+      "completion_tokens": 7209,
+      "total_tokens": 332964,
+      "token_limit": 400000,
+      "cost_usd": 0.033657,
+      "test_files": []
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 928,
+      "model_calls": 81,
+      "prompt_tokens": 364470,
+      "completion_tokens": 6993,
+      "total_tokens": 371463,
+      "token_limit": 400000,
+      "cost_usd": 0.037496,
+      "test_files": [
+        "conftest.py",
+        "test_docs.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.071153,
+  "total_tokens": 704427
+}

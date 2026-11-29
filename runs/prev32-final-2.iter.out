@@ -1,0 +1,12 @@
+cachetools: Submitted  calls=58  tokens=391476  cost=$0.0403  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u09_ttl_consistency.py', 'test_u10_cached_info_misses.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+sortedcontainers: Submitted  calls=62  tokens=390254  cost=$0.0397  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py']
+Done. 2 projects, 781730 tokens, $0.0800.
+cachetools: found 15/20 bugs, 0 false alarms, 27/27 valid tests, score 15.0
+sortedcontainers: found 16/20 bugs, 0 false alarms, 53/53 valid tests, score 16.0
+Total: 31/40 bugs found (rate 0.775), 0 false alarms, score 31.0. Saved to /home/user/EECS-4313-Project/runs/final-2/evaluation.json

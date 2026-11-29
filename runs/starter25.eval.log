@@ -1,0 +1,4 @@
+cachetools: found 0/5 bugs, 0 false alarms, 0/0 valid tests, score 0.0
+  warning: no test files to measure
+sortedcontainers: found 1/5 bugs, 1 false alarms, 16/17 valid tests, score 0.5
+Total: 1/10 bugs found (rate 0.1), 1 false alarms, score 0.5. Saved to /home/user/EECS-4313-Project/runs/starter25/evaluation.json

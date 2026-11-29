@@ -1,0 +1,48 @@
+{
+  "run": "final-2",
+  "student": "/home/user/EECS-4313-Project/student",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 2125,
+      "model_calls": 52,
+      "prompt_tokens": 368634,
+      "completion_tokens": 23497,
+      "total_tokens": 392131,
+      "token_limit": 400000,
+      "cost_usd": 0.040388,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_contracts_3.py",
+        "test_contracts_long.py",
+        "test_u03_lfu_counter_bug.py",
+        "test_u10_cached_info_bug.py"
+      ]
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 3599,
+      "model_calls": 61,
+      "prompt_tokens": 381023,
+      "completion_tokens": 13908,
+      "total_tokens": 394931,
+      "token_limit": 400000,
+      "cost_usd": 0.040189,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_contracts_3.py",
+        "test_contracts_4.py",
+        "test_contracts_long.py",
+        "test_docs.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.080577,
+  "total_tokens": 787062
+}

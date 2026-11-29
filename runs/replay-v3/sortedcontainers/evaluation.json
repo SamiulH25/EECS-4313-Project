@@ -1,0 +1,17 @@
+{
+ "project": "sortedcontainers",
+ "bugs": 5,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 4,
+ "valid_tests": 4,
+ "false_alarms": 0,
+ "false_alarm_tests": [],
+ "bugs_found": 2,
+ "found": [
+  "sortedlist-379-f462d251",
+  "sorteddict-447-a81e8156"
+ ],
+ "detection_rate": 0.4,
+ "score": 2.0
+}

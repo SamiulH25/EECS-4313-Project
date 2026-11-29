@@ -1,0 +1,101 @@
+{
+ "steps": [
+  {
+   "tag": "step",
+   "t": 3.5,
+   "tokens_used_total": 2478,
+   "command": "survey",
+   "output": "Project sortedcontainers (sortedcontainers): 27 units, highest risk first.\nunit id | what | risk points | fuzzer | your rounds / confirmed tests | uncovered branches\nu16_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.__make_cmp, __r | 50 | not driven | 0 / 0 | 50\nu22_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.__add__, __m | 46 | not driven | 0 / 0 | 46\nu11_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.__delitem__, __ | 48 | not driven | 0 / 0 | 48\nu10_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList._pos, _build_in | 42 | not driven | 0 / 0 | 42\nu17_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.__init__, __ | 37 | not driven | 0 / 0 | 37\nu21_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.bisect_key_r | 36 | not driven | 0 / 0 | 36\nu18_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.__contains__ | 31 | not driven | 0 / 0 | 31\nu07_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.__init__, __new | 29 | not driven | 0 / 0 | 29\nu09_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList._delete, _loc | 31 | not driven | 0 / 0 | 31\nu14_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.count, copy, ap | 20 | not driven | 0 / 0 | 20\nu15_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.index, __add__, | 22 | not driven | 0 / 0 | 22\nu19_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList._delete, ira | 21 | not driven | 0 / 0 | 21\nu08_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.update, __conta | 16 | not driven | 0 / 0 | 16\nu13_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.irange, __len__ | 16 | not driven | 0 / 0 | 16\nu20_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.irange_key,  | 14 | not driven | 0 / 0 | 14\nu12_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.reverse, islice | 10 | not driven | 0 / 0 | 10\nu02_sorteddict_sorteddict | sortedcontainers.sorteddict: SortedDict.peekitem, setde | 12 | not driven | 0 / 0 | 12\nu01_sorteddict_sorteddict | sortedcontainers.sorteddict: SortedDict.__setitem__, __ | 6 | not driven | 0 / 0 | 6\nu00_sorteddict_sorteddict | sortedcontainers.sorteddict: SortedDict.__init__, key,  | 6 | not driven | 0 / 0 | 6\nu25_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.__make_cmp, __len | 3 | not driven | 0 / 0 | 3\nu27_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.union, update, __ | 6 | not driven | 0 / 0 | 6\nu24_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.__init__, _fromse | 4 | not driven | 0 / 0 | 4\nu26_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.remove, differenc | 3 | not driven | 0 / 0 | 3\nu03_sorteddict_sortedkeysview | sortedcontainers.sorteddict: SortedKeysView._from_itera | 0 | not driven | 0 / 0 | 0\nu04_sorteddict_sorteditemsview | sortedcontainers.sorteddict: SortedItemsVie",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 11.0,
+   "tokens_used_total": 2478,
+   "finish": "stop",
+   "recovered": true,
+   "content": "ng the code has never been properly tested. The highest risk units are:\n\n1. u16 (SortedList.__make_cmp, __r) - 50 risk points\n2. u11 (SortedList.__delitem__, __) - 48 risk points  \n3. u22 (SortedList.__add__, __m) - 46 risk points\n4. u10 (SortedList._pos, _build_in) - 42 risk points\n\nLet me start by examining the SortedList class since it has the most risk points. I'll look at unit u16 first since it has the highest risk (50 points) and involves comparison functions which are common places for bugs.\n\n<tool_call>\n<function=bash>\n<parameter=command>\nunit u16\n</parameter>\n</function>\n</tool_call>"
+  },
+  {
+   "tag": "step",
+   "t": 11.1,
+   "tokens_used_total": 2478,
+   "command": "unit u16",
+   "output": "Not yet: the automatic tools come first, because your tests build on what they confirm. Run `doc_examples` now (then keep going until `fuzz` says fuzzing is complete).\n",
+   "returncode": 0,
+   "textual": true
+  },
+  {
+   "tag": "step",
+   "t": 109.7,
+   "tokens_used_total": 6272,
+   "command": "doc_examples",
+   "output": "Mined 122 documentation examples into _cand/test_docs.py: 122 ran, 111 pass, 11 fail on this code (documented results the code does not produce: strong bug evidence).\nConfirmed bug-revealing tests so far: 0 in 0 files; distinct repaired code sites: 0.\nRepair-check queue: 11 failing tests still waiting (_cand/test_docs.py: 11). Run `confirm` to check them.\nNext: run `fuzz`.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 178.4,
+   "tokens_used_total": 6272,
+   "output": "  CONFIRMED _cand/test_docs.py::test_doc_066_rst_04  (bug near a documented example)\n  CONFIRMED _cand/test_docs.py::test_doc_019_delitem_04  (bug near a documented example)\n  CONFIRMED _cand/test_docs.py::test_doc_005_popitem_01  (bug near a documented example)\n  CONFIRMED _cand/test_docs.py::test_doc_006_peekitem_01  (bug near a documented example)\n  CONFIRMED _cand/test_docs.py::test_doc_016_contains_01  (bug near sortedcontainers/sortedlist.py line 379)\nConfirmed bug-revealing tests so far: 5 in 1 files; distinct repaired code sites: 1.\nRepair-check queue: 6 failing tests still waiting (_cand/test_docs.py: 6). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 263.3,
+   "tokens_used_total": 6272,
+   "output": "  CONFIRMED _cand/test_docs.py::test_doc_050_contains_01  (bug near sortedcontainers/sortedset.py line 209)\n  CONFIRMED _cand/test_docs.py::test_doc_000_sortedcontainers_04  (bug near sortedcontainers/sortedlist.py line 1253)\n  CONFIRMED _cand/test_docs.py::test_doc_052_delitem_04  (bug near sortedcontainers/sortedlist.py line 788)\n  CONFIRMED _cand/test_docs.py::test_doc_017_discard_03  (bug near sortedcontainers/sortedlist.py line 411)\n  CONFIRMED _cand/test_docs.py::test_doc_025_count_01  (bug near sortedcontainers/sortedlist.py line 1253)\nConfirmed bug-revealing tests so far: 10 in 1 files; distinct repaired code sites: 3.\nRepair-check queue: 1 failing tests still waiting (_cand/test_docs.py: 1). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 288.1,
+   "tokens_used_total": 6272,
+   "output": "  CONFIRMED _cand/test_docs.py::test_doc_005_popitem_02  (bug near a documented example)\nConfirmed bug-revealing tests so far: 11 in 1 files; distinct repaired code sites: 3.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "step",
+   "t": 306.8,
+   "tokens_used_total": 10677,
+   "command": "fuzz",
+   "output": "Fuzzer pass 1: drove 20 targets (map-cons, map-ref, seq-sorted, set-plain, set-sorted) against reference models.\nWrote _cand/test_contracts_1.py: 60 shrunk programs, 60 fail on this code (by target: seq-sorted:SortedKeyList x28, seq-sorted:SortedList x23, self-check:SortedDict x2, self-check:SortedList x2, set-sorted:SortedSet x2, set-plain:SortedSet x2, map-ref:SortedDict x1). 15 queued for the repair check.\nConfirmed bug-revealing tests so far: 11 in 1 files; distinct repaired code sites: 3.\nRepair-check queue: 15 failing tests still waiting (_cand/test_contracts_1.py: 15). Run `confirm` to check them.\nRun `fuzz` again now (3 passes left); each builds on the repairs confirmed so far.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 385.0,
+   "tokens_used_total": 10677,
+   "output": "  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedlist_26  (bug near sortedcontainers/sortedlist.py line 1253)\n  rejected  _cand/test_contracts_1.py::test_contract_sortedkeylist_59  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  rejected  _cand/test_contracts_1.py::test_contract_sortedlist_23  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  rejected  _cand/test_contracts_1.py::test_contract_sortedkeylist_09  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sorteddict_02  (bug near sortedcontainers/sortedlist.py line 1187)\nConfirmed bug-revealing tests so far: 13 in 2 files; distinct repaired code sites: 4.\nRepair-check queue: 13 failing tests still waiting (_cand/test_contracts_1.py: 13). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 471.2,
+   "tokens_used_total": 10677,
+   "output": "  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedkeylist_05  (bug near sortedcontainers/sortedlist.py line 2226)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedlist_43  (bug near sortedcontainers/sortedlist.py line 1943)\n  rejected  _cand/test_contracts_1.py::test_contract_sortedset_47  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedkeylist_57  (bug near sortedcontainers/sortedlist.py line 788)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedkeylist_19  (bug near sortedcontainers/sortedlist.py line 1943)\nConfirmed bug-revealing tests so far: 17 in 2 files; distinct repaired code sites: 6.\nRepair-check queue: 9 failing tests still waiting (_cand/test_contracts_1.py: 9). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 537.5,
+   "tokens_used_total": 10677,
+   "output": "  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedlist_35  (bug near sortedcontainers/sortedlist.py line 1945)\n  rejected  _cand/test_contracts_1.py::test_contract_sortedkeylist_53  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedlist_45  (but it shows a bug that is ALREADY confirmed: no new score, so test other methods and units)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedset_50  (bug near sortedcontainers/sortedset.py line 400)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_sortedlist_33  (bug near sortedcontainers/sortedlist.py line 2472)\nConfirmed bug-revealing tests so far: 21 in 2 files; distinct repaired code sites: 7.\nRepair-check queue: 5 failing tests still waiting (_cand/test_contracts_1.py: 5). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "step",
+   "t": 587.8,
+   "tokens_used_total": 14927,
+   "command": "fuzz",
+   "output": "Fuzzer pass 2: drove 20 targets (map-cons, map-ref, seq-sorted, set-plain, set-sorted) against reference models.\nWrote _cand/test_contracts_2.py: 53 shrunk programs, 44 fail on this code (by target: seq-sorted:SortedList x22, seq-sorted:SortedKeyList x21, self-check:SortedDict x4, self-check:SortedList x3, self-check:SortedSet x3). 15 queued for the repair check.\nConfirmed bug-revealing tests so far: 21 in 2 files; distinct repaired code sites: 7.\nRepair-check queue: 20 failing tests still waiting (_cand/test_contracts_2.py: 15, _cand/test_contracts_1.py: 5). Run `confirm` to check them.\nRun `fuzz` again now (2 passes left); each builds on the repairs confirmed so far.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 648.2,
+   "tokens_used_total": 14927,
+   "output": "  rejected  _cand/test_contracts_2.py::test_contract_sortedkeylist_25  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  rejected  _cand/test_contracts_2.py::test_contract_sortedlist_19  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  rejected  _cand/test_contracts_2.py::test_contract_sortedlist_50  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_sortedkeylist_26  (bug near sortedcontainers/sortedlist.py line 1992)\n  rejected  _cand/test_contracts_2.py::test_contract_sortedlist_51  (no single small code repair explains it: its expectation is probably wrong; re-read the docs)\nConfirmed bug-revealing tests so far: 22 in 3 files; distinct repaired code sites: 8.\nRepair-check queue: 19 failing tests still waiting (_cand/test_contracts_2.py: 14, _cand/test_contracts_1.py: 5). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 739.4,
+   "tokens_used_total": 14927,
+   "output": "  CONFIRMED _cand/test_contracts_2.py::test_contract_sortedkeylist_40  (bug near sortedcontainers/sortedlist.py line 1945)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_sortedlist_28  (bug near sortedcontainers/sortedlist.py line 1664)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_sortedset_36  (bug near sortedcontainers/sortedlist.py line 1664)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_sortedkeylist_02  (bug near sortedcontainers/sortedlist.py line 2047)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_sorteddict_38  (bug near sortedcontainers/sortedlist.py line 1664)\nConfirmed bug-revealing tests so far: 27 in 3 files; distinct repaired code sites: 9.\nRepair-check queue: 14 failing tests still waiting (_cand/test_contracts_2.py: 9, _cand/test_contracts_1.py: 5). Run `confirm` to check them.\n"
+  }
+ ]
+}

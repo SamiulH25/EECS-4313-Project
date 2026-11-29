@@ -1,0 +1,48 @@
+{
+  "run": "no-contracts-2",
+  "bugs": 40,
+  "bugs_found": 7,
+  "false_alarms": 0,
+  "detection_rate": 0.175,
+  "score": 7.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 20,
+      "warnings": [
+        "no test files to measure"
+      ],
+      "rejected_files": {},
+      "tests": 0,
+      "valid_tests": 0,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 0,
+      "found": [],
+      "detection_rate": 0.0,
+      "score": 0.0
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 10,
+      "valid_tests": 10,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 7,
+      "found": [
+        "sorteddict-483-5f5d56d1",
+        "sortedlist-411-908d90ba",
+        "sortedset-209-e1cd3889",
+        "sortedlist-1253-a2aae0c6",
+        "sortedlist-789-eb6b3530",
+        "sortedlist-379-f462d251",
+        "sorteddict-447-a81e8156"
+      ],
+      "detection_rate": 0.35,
+      "score": 7.0
+    }
+  ]
+}

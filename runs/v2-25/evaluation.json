@@ -1,0 +1,49 @@
+{
+  "run": "v2-25",
+  "bugs": 10,
+  "bugs_found": 4,
+  "false_alarms": 4,
+  "detection_rate": 0.4,
+  "score": 2.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 5,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 7,
+      "valid_tests": 3,
+      "false_alarms": 4,
+      "false_alarm_tests": [
+        "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_lfu_callable_uses_correct_limit",
+        "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_lru_callable_uses_correct_limit",
+        "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_rr_callable_uses_correct_limit",
+        "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_ttl_callable_uses_correct_limit"
+      ],
+      "bugs_found": 1,
+      "found": [
+        "__init__-181-efd2101d"
+      ],
+      "detection_rate": 0.2,
+      "score": -1.0
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 5,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 6,
+      "valid_tests": 6,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 3,
+      "found": [
+        "sortedlist-379-f462d251",
+        "sorteddict-447-a81e8156",
+        "sortedlist-1187-1e9807de"
+      ],
+      "detection_rate": 0.6,
+      "score": 3.0
+    }
+  ]
+}

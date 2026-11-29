@@ -2,7 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 .env
-runs/
 .coverage
 .coverage.*
 .pytest_cache/
@@ -11,5 +10,3 @@ runs/
 build/
 dist/
 .DS_Store
-submission-*.zip
-student_variants/

@@ -1,0 +1,7 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+cachetools: Submitted  calls=55  tokens=394449  cost=$0.0405  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_cachetools_lfucache_1.py', 'test_u09_tlrucache_inconsistency.py']
+sortedcontainers: Submitted  calls=58  tokens=388887  cost=$0.0397  files=['conftest.py', 'test_bisect_empty.py', 'test_bisect_left_empty.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_docs.py', 'test_u22_discard_bug.py']
+Done. 2 projects, 783336 tokens, $0.0801.
+cachetools: found 16/20 bugs, 0 false alarms, 27/27 valid tests, score 16.0
+sortedcontainers: found 16/20 bugs, 0 false alarms, 36/36 valid tests, score 16.0
+Total: 32/40 bugs found (rate 0.8), 0 false alarms, score 32.0. Saved to /home/user/EECS-4313-Project/runs/a9/evaluation.json

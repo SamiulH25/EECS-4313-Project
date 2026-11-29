@@ -1,0 +1,13 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 8 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+sortedcontainers: Submitted  calls=38  tokens=390224  cost=$0.0395  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_count_bug.py', 'test_docs.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+cachetools: Submitted  calls=34  tokens=390307  cost=$0.0401  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py']
+Done. 2 projects, 780531 tokens, $0.0795.
+cachetools: found 12/20 bugs, 0 false alarms, 21/21 valid tests, score 12.0
+sortedcontainers: found 13/20 bugs, 0 false alarms, 53/53 valid tests, score 13.0
+Total: 25/40 bugs found (rate 0.625), 0 false alarms, score 25.0. Saved to /home/user/EECS-4313-Project/runs/a3/evaluation.json

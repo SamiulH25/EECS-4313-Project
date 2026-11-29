@@ -1,0 +1,9 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=60  tokens=393034  cost=$0.0403  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_cachetools_lfucache_1.py', 'test_u03_cachetools_lfucache_2.py', 'test_u09_tlrucache_1.py', 'test_u13_func_funcs_1.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+sortedcontainers: Submitted  calls=49  tokens=396866  cost=$0.0408  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py', 'test_u11_sortedlist_sortedlist_1.py']
+Done. 2 projects, 789900 tokens, $0.0810.

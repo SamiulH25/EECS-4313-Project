@@ -1,0 +1,39 @@
+{
+ "valid": 363,
+ "tests": 561,
+ "bugs": {
+  "func-61-577d5c5d": [],
+  "__init__-574-2c9defcb": [],
+  "__init__-581-4381440f": [
+   "KEPT tests_new/test_u09_cachetools_tlrucache_r3.py::test_iter_includes_non_removed_items_only"
+  ],
+  "__init__-664-bb4d8d66": [],
+  "__init__-181-efd2101d": [
+   "KEPT tests_new/test_u03_cachetools_lfucache_r1.py::test_lfu_popitem_returns_least_frequent",
+   "KEPT tests_new/test_u03_cachetools_lfucache_r1.py::test_lfu_multiple_accesses_same_item",
+   "KEPT tests_new/test_u03_cachetools_lfucache_r2.py::TestLFUPopItemLeastFrequent::test_popitem_returns_least_frequent",
+   "KEPT tests_new/test_u03_cachetools_lfucache_r3.py::TestLFUCacheRiskPoints::test_popitem_returns_least_frequent"
+  ],
+  "func-106-548ffabe": [],
+  "__init__-848-afcec03f": [],
+  "func-92-d8aaf991": [],
+  "__init__-594-69b2d30b": [],
+  "__init__-675-f0be1827": [],
+  "__init__-441-60f9fa4c": [],
+  "func-75-4bdd90c1": [],
+  "func-119-5ef15507": [],
+  "__init__-555-9156bb1d": [],
+  "func-47-44b07a8a": [],
+  "__init__-670-78a2b942": [],
+  "__init__-823-caf42b63": [],
+  "__init__-546-1f452b90": [
+   "drop tests_new/test_u09_cachetools_tlrucache_r1.py::TestTLRUCacheBoundaryConditions::test_contains_getitem_at_expiry_boundary[__getitem__]"
+  ],
+  "__init__-416-26ae3e21": [
+   "KEPT tests_new/test_u08_cachetools_ttlcache_r3.py::test_contains_agrees_with_getitem_at_expiry_boundary",
+   "KEPT tests_new/test_u12_func__unboundttlcache_r1.py::test_cross_method_consistency_at_boundary",
+   "drop tests_new/test_u12_func__unboundttlcache_r2.py::test_ttl_zero_expires_immediately"
+  ],
+  "__init__-686-c06d53e8": []
+ }
+}

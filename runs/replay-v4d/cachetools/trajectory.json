@@ -1,0 +1,2486 @@
+{
+ "calls": [
+  {
+   "tag": "doctests",
+   "mined": 10,
+   "ran": 10,
+   "failing": 6,
+   "kept": [],
+   "collection": []
+  },
+  {
+   "tag": "units",
+   "units": [
+    [
+     "u08_cachetools_ttlcache",
+     40.5,
+     18
+    ],
+    [
+     "u13_func_funcs",
+     39.0,
+     28
+    ],
+    [
+     "u09_cachetools_tlrucache",
+     32.5,
+     22
+    ],
+    [
+     "u01_cachetools_cache",
+     25.5,
+     17
+    ],
+    [
+     "u10_cachetools_funcs",
+     17.5,
+     15
+    ],
+    [
+     "u03_cachetools_lfucache",
+     9.5,
+     5
+    ],
+    [
+     "u05_cachetools_mrucache",
+     7.5,
+     3
+    ],
+    [
+     "u11_cachetools_funcs",
+     7.5,
+     5
+    ],
+    [
+     "u04_cachetools_lrucache",
+     6.5,
+     2
+    ],
+    [
+     "u07_cachetools__timedcache",
+     6.0,
+     0
+    ],
+    [
+     "u02_cachetools_fifocache",
+     5.0,
+     1
+    ],
+    [
+     "u15_keys_funcs",
+     5.0,
+     3
+    ],
+    [
+     "u00_cachetools__defaultsize",
+     4.5,
+     1
+    ],
+    [
+     "u06_cachetools_rrcache",
+     4.5,
+     1
+    ],
+    [
+     "u12_func__unboundttlcache",
+     1.0,
+     0
+    ],
+    [
+     "u14_keys__hashedtuple",
+     1.0,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_func_funcs_r1.py",
+   "tests": 30,
+   "passed": 14,
+   "failing": 16,
+   "candidates": [
+    "test_ttl_expiration_boundary",
+    "test_lru_eviction_boundary",
+    "test_lru_default_maxsize_128",
+    "test_lru_callable_maxsize",
+    "test_fifo_eviction_boundary",
+    "test_lfu_default_maxsize_128",
+    "test_ttl_multiple_items_expire",
+    "test_fifo_default_maxsize_128",
+    "test_lfu_callable_maxsize",
+    "test_fifo_callable_maxsize",
+    "test_typed_separates_types",
+    "test_single_element_cache"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_cachetools_funcs_r1.py",
+   "tests": 12,
+   "passed": 3,
+   "failing": 9,
+   "candidates": [
+    "test_multiple_keys_independent",
+    "test_cached_no_lock_hit_count",
+    "test_cached_empty_dict_cache_hit_count",
+    "test_metamorphic_insert_then_remove",
+    "test_cached_lock_hit_count"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r1.py",
+   "tests": 11,
+   "passed": 2,
+   "failing": 9,
+   "candidates": [
+    "test_differential_small_inputs",
+    "test_cross_method_consistency_at_boundary"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u10_cachetools_funcs_r1.py",
+   "notes": [
+    "21 guards",
+    "5 failing, 35 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u10_cachetools_funcs_r1.py::test_multiple_keys_independent": "KeyError: 1",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_cached_no_lock_hit_count": "AssertionError: ",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_cached_empty_dict_cache_hit_count": "AssertionError: ",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_metamorphic_insert_then_remove": "AssertionError: ",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_cached_lock_hit_count": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u10_cachetools_funcs_r1.py::test_multiple_keys_independent": "KeyError: 1",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_cached_no_lock_hit_count": "AssertionError: ",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_cached_empty_dict_cache_hit_count": "AssertionError: ",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_metamorphic_insert_then_remove": "AssertionError: ",
+    "_cand/test_u10_cachetools_funcs_r1.py::test_cached_lock_hit_count": "AssertionError: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_cachetools_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r1.py",
+   "tests": 11,
+   "passed": 3,
+   "failing": 8,
+   "candidates": [
+    "test_expire_returns_expired_pairs",
+    "test_large_sequence_stress",
+    "test_clear_vs_expire",
+    "test_popitem_lru_order",
+    "test_basic_operations",
+    "test_iter_excludes_expired_items",
+    "test_expiration_boundary",
+    "test_setitem_expiration_skip"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_cachetools_lfucache_r1.py",
+   "tests": 18,
+   "passed": 9,
+   "failing": 9,
+   "candidates": [
+    "test_lfu_deterministic_behavior_random_keys_values",
+    "test_lfu_single_element_maxsize[100]",
+    "test_lfu_getitem_updates_frequency",
+    "test_lfu_single_element_maxsize[2]",
+    "test_lfu_single_element_maxsize[10]",
+    "test_lfu_single_element_maxsize[5]",
+    "test_lfu_multiple_accesses_increase_priority",
+    "test_lfu_eviction_on_full_cache"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_func_funcs_r1.py",
+   "notes": [
+    "18 guards",
+    "5 failing, 88 mutations on covered lines",
+    "23 guards",
+    "5 failing, 105 mutations on covered lines",
+    "34 guards",
+    "2 failing, 60 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u13_func_funcs_r1.py::TestTTLCache::test_ttl_expiration_boundary": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestLRUCache::test_lru_eviction_boundary": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestLRUCache::test_lru_default_maxsize_128": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestCallableMaxsize::test_lru_callable_maxsize": "TypeError: TestCallableMaxsize.test_lru_callable_maxsize.<locals>.dynamic_maxsize() takes 0 positional arguments but 1 was given",
+    "_cand/test_u13_func_funcs_r1.py::TestFIFOCache::test_fifo_eviction_boundary": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestLFUCache::test_lfu_default_maxsize_128": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestTTLCache::test_ttl_multiple_items_expire": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestFIFOCache::test_fifo_default_maxsize_128": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestCallableMaxsize::test_lfu_callable_maxsize": "TypeError: TestCallableMaxsize.test_lfu_callable_maxsize.<locals>.dynamic_maxsize() takes 0 positional arguments but 1 was given",
+    "_cand/test_u13_func_funcs_r1.py::TestCallableMaxsize::test_fifo_callable_maxsize": "TypeError: TestCallableMaxsize.test_fifo_callable_maxsize.<locals>.dynamic_maxsize() takes 0 positional arguments but 1 was given",
+    "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_typed_separates_types": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestBoundaryValues::test_single_element_cache": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u13_func_funcs_r1.py::TestTTLCache::test_ttl_expiration_boundary": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestLRUCache::test_lru_eviction_boundary": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestLRUCache::test_lru_default_maxsize_128": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestCallableMaxsize::test_lru_callable_maxsize": "TypeError: TestCallableMaxsize.test_lru_callable_maxsize.<locals>.dynamic_maxsize() takes 0 positional arguments but 1 was given",
+    "_cand/test_u13_func_funcs_r1.py::TestFIFOCache::test_fifo_eviction_boundary": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestLFUCache::test_lfu_default_maxsize_128": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestTTLCache::test_ttl_multiple_items_expire": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestFIFOCache::test_fifo_default_maxsize_128": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestCallableMaxsize::test_lfu_callable_maxsize": "TypeError: TestCallableMaxsize.test_lfu_callable_maxsize.<locals>.dynamic_maxsize() takes 0 positional arguments but 1 was given",
+    "_cand/test_u13_func_funcs_r1.py::TestCallableMaxsize::test_fifo_callable_maxsize": "TypeError: TestCallableMaxsize.test_fifo_callable_maxsize.<locals>.dynamic_maxsize() takes 0 positional arguments but 1 was given",
+    "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_typed_separates_types": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r1.py::TestBoundaryValues::test_single_element_cache": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/__init__.py:13709:13728:(time <= curr.expires)",
+    "cachetools/func.py:2107:2110:(129)",
+    "cachetools/func.py:2107:2110:(127)",
+    "cachetools/__init__.py:13709:13728:(time <= curr.expires)",
+    "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)",
+    "cachetools/func.py:1692:1695:(129)",
+    "cachetools/func.py:1692:1695:(127)",
+    "cachetools/func.py:1262:1265:(129)",
+    "cachetools/func.py:1262:1265:(127)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_func_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_cachetools_mrucache_r1.py",
+   "tests": 26,
+   "passed": 18,
+   "failing": 8,
+   "candidates": [
+    "test_setitem_new_key_adds_at_front",
+    "test_popitem_removes_from_cache",
+    "test_evict_lro_without_access",
+    "test_popitem_returns_mru_pair",
+    "test_popitem_with_access_pattern",
+    "test_setitem_existing_key_moves_to_front",
+    "test_getitem_existing_key_updates_order"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r1.py",
+   "notes": [
+    "23 guards",
+    "2 failing, 73 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u08_cachetools_ttlcache_r1.py::test_differential_small_inputs": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r1.py::test_cross_method_consistency_at_boundary": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u08_cachetools_ttlcache_r1.py::test_differential_small_inputs": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r1.py::test_cross_method_consistency_at_boundary": "AssertionError: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1581:1630:(not (key not in self.__data or self.__size[key] < size))": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1726:1744:(not key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1908:1935:self.__currsize -= diffsize": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:989:990:(-1)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1581:1630:(key not in self.__data and self.__size[key] < size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1726:1744:(key not in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1581:1603:(key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1650:1672:(self.__currsize - size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)",
+    "cachetools/__init__.py:12699:12718:(time <= curr.expires)",
+    "cachetools/__init__.py:13709:13728:(time <= curr.expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_cachetools_funcs_r1.py",
+   "tests": 19,
+   "passed": 12,
+   "failing": 7,
+   "candidates": [
+    "test_insertion_order_independence",
+    "test_different_keys_same_object"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_cachetools_mrucache_r1.py",
+   "notes": [
+    "52 guards",
+    "5 failing, 37 mutations on covered lines",
+    "52 guards",
+    "2 failing, 35 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_new_key_adds_at_front": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCachePopItem::test_popitem_removes_from_cache": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheEvictionOrder::test_evict_lro_without_access": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCachePopItem::test_popitem_returns_mru_pair": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCachePopItem::test_popitem_with_access_pattern": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_existing_key_moves_to_front": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheGetItem::test_getitem_existing_key_updates_order": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_new_key_adds_at_front": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCachePopItem::test_popitem_removes_from_cache": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheEvictionOrder::test_evict_lro_without_access": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCachePopItem::test_popitem_returns_mru_pair": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCachePopItem::test_popitem_with_access_pattern": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_existing_key_moves_to_front": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheGetItem::test_getitem_existing_key_updates_order": "AssertionError: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:989:990:(1)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u09_cachetools_tlrucache_r1.py::test_default_timer_argument",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_init_basic"
+    ],
+    "cachetools/__init__.py:1650:1682:(self.__currsize + size >= maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u09_cachetools_tlrucache_r1.py::test_default_timer_argument",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_popitem_returns_correct_pair"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_cachetools_mrucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u04_cachetools_lrucache_r1.py",
+   "tests": 29,
+   "passed": 25,
+   "failing": 4,
+   "candidates": [
+    "test_insertion_order_preserved_in_eviction[1]",
+    "test_insertion_order_preserved_in_eviction[7]",
+    "test_delitem_removes_and_updates_order",
+    "test_insertion_order_preserved_in_eviction[3]"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u03_cachetools_lfucache_r1.py",
+   "notes": [
+    "34 guards",
+    "5 failing, 35 mutations on covered lines",
+    "52 guards",
+    "3 failing, 42 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_multiple_accesses_increase_priority": [
+     "cachetools/__init__.py:4531:4555:self.__counter[key] -= 1"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_deterministic_behavior_random_keys_values": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[100]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_getitem_updates_frequency": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[2]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[10]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[5]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_multiple_accesses_increase_priority": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_eviction_on_full_cache": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_deterministic_behavior_random_keys_values": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[100]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_getitem_updates_frequency": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[2]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[10]": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[5]": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_multiple_accesses_increase_priority": "AssertionError: ",
+    "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_eviction_on_full_cache": "AssertionError: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1650:1682:(self.__currsize + size >= maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u09_cachetools_tlrucache_r1.py::test_default_timer_argument",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_popitem_returns_correct_pair"
+    ],
+    "cachetools/__init__.py:1581:1630:(not (key not in self.__data or self.__size[key] < size))": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_evicts_when_full"
+    ],
+    "cachetools/__init__.py:1726:1744:(not key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ],
+    "cachetools/__init__.py:1908:1935:self.__currsize -= diffsize": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ],
+    "cachetools/__init__.py:989:990:(-1)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_init_basic",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only"
+    ],
+    "cachetools/__init__.py:1581:1630:(key not in self.__data and self.__size[key] < size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_evicts_when_full"
+    ],
+    "cachetools/__init__.py:1726:1744:(key not in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ],
+    "cachetools/__init__.py:1581:1603:(key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_evicts_when_full"
+    ],
+    "cachetools/__init__.py:1650:1672:(self.__currsize - size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_evicts_when_full"
+    ]
+   },
+   "suite_ok": {
+    "cachetools/__init__.py:4531:4555:self.__counter[key] -= 1": true
+   },
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_cachetools_lfucache_r1.py",
+   "kept": [
+    "test_lfu_multiple_accesses_increase_priority"
+   ],
+   "located": {
+    "test_lfu_multiple_accesses_increase_priority": "cachetools/__init__.py line 181"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_cachetools_funcs_r1.py",
+   "notes": [
+    "63 guards",
+    "2 failing, 36 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u11_cachetools_funcs_r1.py::TestMetamorphicProperties::test_insertion_order_independence": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestCachedMethodBasic::test_different_keys_same_object": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u11_cachetools_funcs_r1.py::TestMetamorphicProperties::test_insertion_order_independence": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestCachedMethodBasic::test_different_keys_same_object": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1506:1520:(not size > maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ],
+    "cachetools/__init__.py:1506:1520:(size < maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ],
+    "cachetools/__init__.py:23898:23907:(not c is None)": [
+     "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_consistency_basic",
+     "_cand/test_u11_cachetools_funcs_r1.py::TestCachedMethodBasic::test_cache_none_returns_directly"
+    ],
+    "cachetools/__init__.py:23898:23907:(c is not None)": [
+     "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_consistency_basic",
+     "_cand/test_u11_cachetools_funcs_r1.py::TestCachedMethodBasic::test_cache_none_returns_directly"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_cachetools_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u04_cachetools_lrucache_r1.py",
+   "notes": [
+    "88 guards",
+    "4 failing, 34 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheRandomizedConsistency::test_insertion_order_preserved_in_eviction[1]": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheRandomizedConsistency::test_insertion_order_preserved_in_eviction[7]": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheDeleteAndPop::test_delitem_removes_and_updates_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheRandomizedConsistency::test_insertion_order_preserved_in_eviction[3]": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheRandomizedConsistency::test_insertion_order_preserved_in_eviction[1]": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheRandomizedConsistency::test_insertion_order_preserved_in_eviction[7]": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheDeleteAndPop::test_delitem_removes_and_updates_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r1.py::TestLRUCacheRandomizedConsistency::test_insertion_order_preserved_in_eviction[3]": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u04_cachetools_lrucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_cachetools_fifocache_r1.py",
+   "tests": 22,
+   "passed": 18,
+   "failing": 4,
+   "candidates": [
+    "test_fifo_vs_ordered_dict",
+    "test_popitem_fifo_order",
+    "test_init_with_maxsize_zero",
+    "test_setitem_updates_order_on_existing_key"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_cachetools__timedcache_r1.py",
+   "tests": 13,
+   "passed": 0,
+   "failing": 13,
+   "candidates": [
+    "test_random_operations_invariants",
+    "test_timer_property_accessible",
+    "test_len_after_expiration",
+    "test_empty_cache_operations",
+    "test_clear_resets_state",
+    "test_get_expired_item",
+    "test_setdefault_updates_timer",
+    "test_multiple_operations_consistency",
+    "test_cross_method_consistency",
+    "test_pop_expired_item",
+    "test_repr_with_expiration",
+    "test_maxsize_boundary",
+    "test_currsize_after_expiration"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_keys_funcs_r1.py",
+   "tests": 29,
+   "passed": 22,
+   "failing": 7,
+   "candidates": [
+    "test_typed_key_contains_types",
+    "test_typedkey_distinct_for_int_vs_float",
+    "test_typedkey_various_sizes",
+    "test_hashkey_with_small_dicts"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_keys_funcs_r1.py",
+   "notes": [
+    "128 guards",
+    "4 failing, 3 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u15_keys_funcs_r1.py::TestTypedKey::test_typed_key_contains_types": "AssertionError: ",
+    "_cand/test_u15_keys_funcs_r1.py::TestTypedKeyHypothesis::test_typedkey_distinct_for_int_vs_float": "TypeError: accept.<locals>.test_typedkey_distinct_for_int_vs_float() takes 0 positional arguments but 1 was given",
+    "_cand/test_u15_keys_funcs_r1.py::TestTypedKeyHypothesis::test_typedkey_various_sizes": "AssertionError: ",
+    "_cand/test_u15_keys_funcs_r1.py::TestHashKeyHypothesis::test_hashkey_with_small_dicts": "InvalidArgument: Expected a SearchStrategy but got mapping['0']='0' (type=str)"
+   },
+   "guard_errors": {
+    "_cand/test_u15_keys_funcs_r1.py::TestTypedKey::test_typed_key_contains_types": "AssertionError: ",
+    "_cand/test_u15_keys_funcs_r1.py::TestTypedKeyHypothesis::test_typedkey_distinct_for_int_vs_float": "TypeError: accept.<locals>.test_typedkey_distinct_for_int_vs_float() takes 0 positional arguments but 1 was given",
+    "_cand/test_u15_keys_funcs_r1.py::TestTypedKeyHypothesis::test_typedkey_various_sizes": "AssertionError: ",
+    "_cand/test_u15_keys_funcs_r1.py::TestHashKeyHypothesis::test_hashkey_with_small_dicts": "InvalidArgument: Expected a SearchStrategy but got mapping['0']='0' (type=str)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_keys_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u00_cachetools__defaultsize_r1.py",
+   "tests": 13,
+   "passed": 4,
+   "failing": 9,
+   "candidates": [
+    "test_cross_method_consistency",
+    "test_mixed_types_in_setitem",
+    "test_multiple_setitem_calls",
+    "test_setitem_with_list_of_values",
+    "test_setitem_with_strings",
+    "test_pop_without_default_raises",
+    "test_empty_operations",
+    "test_setitem_stores_value"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_cachetools_fifocache_r1.py",
+   "notes": [
+    "106 guards",
+    "4 failing, 35 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheHypothesis::test_fifo_vs_ordered_dict": "AssertionError: Length mismatch after 1",
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheHypothesis::test_popitem_fifo_order": "AssertionError: Expected [1, 0], got [0, 1]",
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheInit::test_init_with_maxsize_zero": "ValueError: value too large",
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheSetItem::test_setitem_updates_order_on_existing_key": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheHypothesis::test_fifo_vs_ordered_dict": "AssertionError: Length mismatch after 1",
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheHypothesis::test_popitem_fifo_order": "AssertionError: Expected [1, 0], got [0, 1]",
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheInit::test_init_with_maxsize_zero": "ValueError: value too large",
+    "_cand/test_u02_cachetools_fifocache_r1.py::TestFIFOCacheSetItem::test_setitem_updates_order_on_existing_key": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1506:1520:(not size > maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ],
+    "cachetools/__init__.py:1506:1520:(size < maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ],
+    "cachetools/__init__.py:1581:1630:(key not in self.__data and self.__size[key] < size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_evicts_when_full"
+    ],
+    "cachetools/__init__.py:1908:1935:self.__currsize -= diffsize": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_cachetools_fifocache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u07_cachetools__timedcache_r1.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 32 mutations on covered lines",
+    "128 guards",
+    "5 failing, 28 mutations on covered lines",
+    "132 guards",
+    "3 failing, 28 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_random_operations_invariants": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_timer_property_accessible": "AssertionError: ",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_len_after_expiration": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_empty_cache_operations": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_clear_resets_state": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_get_expired_item": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_setdefault_updates_timer": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_multiple_operations_consistency": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_cross_method_consistency": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_pop_expired_item": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_repr_with_expiration": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_maxsize_boundary": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_currsize_after_expiration": "TypeError: 'FakeTimer' object does not support the context manager protocol"
+   },
+   "guard_errors": {
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_random_operations_invariants": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_timer_property_accessible": "AssertionError: ",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_len_after_expiration": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_empty_cache_operations": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_clear_resets_state": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_get_expired_item": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_setdefault_updates_timer": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_multiple_operations_consistency": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_cross_method_consistency": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_pop_expired_item": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_repr_with_expiration": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_maxsize_boundary": "TypeError: 'FakeTimer' object does not support the context manager protocol",
+    "_cand/test_u07_cachetools__timedcache_r1.py::test_currsize_after_expiration": "TypeError: 'FakeTimer' object does not support the context manager protocol"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_cachetools__timedcache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u00_cachetools__defaultsize_r1.py",
+   "notes": [
+    "132 guards",
+    "5 failing, 4 mutations on covered lines",
+    "132 guards",
+    "3 failing, 8 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_cross_method_consistency": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_mixed_types_in_setitem": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_multiple_setitem_calls": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_setitem_with_list_of_values": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_setitem_with_strings": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_pop_without_default_raises": "Failed: DID NOT RAISE KeyError",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_empty_operations": "Failed: DID NOT RAISE KeyError",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_setitem_stores_value": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_cross_method_consistency": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_mixed_types_in_setitem": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_multiple_setitem_calls": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_setitem_with_list_of_values": "AssertionError: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_setitem_with_strings": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_pop_without_default_raises": "Failed: DID NOT RAISE KeyError",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_empty_operations": "Failed: DID NOT RAISE KeyError",
+    "_cand/test_u00_cachetools__defaultsize_r1.py::test_setitem_stores_value": "AssertionError: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:514:524:(not value == 1)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestBoundaryValues::test_empty_cache_operations"
+    ],
+    "cachetools/__init__.py:514:524:(value != 1)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestBoundaryValues::test_empty_cache_operations"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u00_cachetools__defaultsize_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_func__unboundttlcache_r1.py",
+   "tests": 20,
+   "passed": 9,
+   "failing": 11,
+   "candidates": [
+    "test_different_ttl_values[10]",
+    "test_inheritance_respects_maxsize_property",
+    "test_different_ttl_values[0]",
+    "test_cache_grows_without_bound",
+    "test_different_ttl_values[1]",
+    "test_different_ttl_values[1000]",
+    "test_custom_timer_function",
+    "test_different_ttl_values[100]",
+    "test_items_expire_correctly",
+    "test_empty_cache_initialization"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_keys__hashedtuple_r1.py",
+   "tests": 28,
+   "passed": 25,
+   "failing": 3,
+   "candidates": [
+    "test_random_list_to_hashedtuple",
+    "test_add_reversibility_via_radd",
+    "test_random_tuples_addition"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r2.py",
+   "tests": 17,
+   "passed": 4,
+   "failing": 13,
+   "candidates": [
+    "test_contains_consistency"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_keys__hashedtuple_r1.py",
+   "notes": [
+    "166 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u14_keys__hashedtuple_r1.py::Test_HashedTuple_Randomized::test_random_list_to_hashedtuple": "AssertionError: ",
+    "_cand/test_u14_keys__hashedtuple_r1.py::Test_HashedTuple_Metamorphic::test_add_reversibility_via_radd": "AssertionError: ",
+    "_cand/test_u14_keys__hashedtuple_r1.py::Test_HashedTuple_Randomized::test_random_tuples_addition": "TypeError: unsupported fixture t1"
+   },
+   "guard_errors": {
+    "_cand/test_u14_keys__hashedtuple_r1.py::Test_HashedTuple_Randomized::test_random_list_to_hashedtuple": "AssertionError: ",
+    "_cand/test_u14_keys__hashedtuple_r1.py::Test_HashedTuple_Metamorphic::test_add_reversibility_via_radd": "AssertionError: ",
+    "_cand/test_u14_keys__hashedtuple_r1.py::Test_HashedTuple_Randomized::test_random_tuples_addition": "TypeError: unsupported fixture t1",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_keys__hashedtuple_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_cachetools_tlrucache_r1.py",
+   "notes": [
+    "25 guards",
+    "5 failing, 91 mutations on covered lines",
+    "deadline reached during mutation runs",
+    "132 guards",
+    "3 failing, 90 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_expire_returns_expired_pairs": "AssertionError: All items should be expired at time 5, got 4",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_large_sequence_stress": "_Timeout: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_clear_vs_expire": "AssertionError: Should have 2 items after re-inserting",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_popitem_lru_order": "_Timeout: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_basic_operations": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_iter_excludes_expired_items": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_expiration_boundary": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_setitem_expiration_skip": "AssertionError: Should have one item after setting non-expiring item"
+   },
+   "guard_errors": {
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_expire_returns_expired_pairs": "AssertionError: All items should be expired at time 5, got 4",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_large_sequence_stress": "_Timeout: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_clear_vs_expire": "AssertionError: Should have 2 items after re-inserting",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_popitem_lru_order": "_Timeout: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_basic_operations": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_iter_excludes_expired_items": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_expiration_boundary": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_setitem_expiration_skip": "AssertionError: Should have one item after setting non-expiring item",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1581:1630:(not (key not in self.__data or self.__size[key] < size))": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1726:1744:(not key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1908:1935:self.__currsize -= diffsize": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1581:1630:(key not in self.__data and self.__size[key] < size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1726:1744:(key not in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/__init__.py:15403:15430:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:16944:16963:(time <= curr.expires)",
+    "cachetools/__init__.py:17801:17824:(time <= order[0].expires)",
+    "cachetools/__init__.py:15403:15430:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:16944:16963:(time <= curr.expires)",
+    "cachetools/__init__.py:17801:17824:(time <= order[0].expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r2.py",
+   "notes": [
+    "170 guards",
+    "1 failing, 53 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u08_cachetools_ttlcache_r2.py::TestTTLCacheDifferentialModel::test_contains_consistency": "AssertionError: At time 10, key k1: cache=False, ref=True"
+   },
+   "guard_errors": {
+    "_cand/test_u08_cachetools_ttlcache_r2.py::TestTTLCacheDifferentialModel::test_contains_consistency": "AssertionError: At time 10, key k1: cache=False, ref=True",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)",
+    "cachetools/__init__.py:13709:13728:(time <= curr.expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r2.py",
+   "tests": 12,
+   "passed": 6,
+   "failing": 6,
+   "candidates": [
+    "test_differential_random_operations",
+    "test_contains_and_getitem_consistency_at_expiry_boundary",
+    "test_iter_excludes_expired_items_at_boundary",
+    "test_expire_without_time_uses_current_timer",
+    "test_setitem_expiration_boundary_exact_time_not_skipped"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u01_cachetools_cache_r2.py",
+   "tests": 16,
+   "passed": 11,
+   "failing": 5,
+   "candidates": [
+    "test_init_maxsize_and_currsize",
+    "test_missing_method_raises_keyerror",
+    "test_setitem_single_item_with_custom_getsizeof",
+    "test_setitem_increase_size_evicts"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_func_funcs_r2.py",
+   "tests": 12,
+   "passed": 0,
+   "failing": 12,
+   "candidates": [
+    "test_lfu_random_sequence_consistency",
+    "test_fifo_with_string_keys",
+    "test_lru_random_sequence_consistency",
+    "test_fifo_random_sequence_consistency",
+    "test_deprecation_warning_on_mru_cache"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u12_func__unboundttlcache_r1.py",
+   "notes": [
+    "141 guards",
+    "5 failing, 11 mutations on covered lines",
+    "170 guards",
+    "5 failing, 15 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[10]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_inheritance_respects_maxsize_property": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[0]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_cache_grows_without_bound": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[1]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[1000]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_custom_timer_function": "AssertionError: ",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[100]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_items_expire_correctly": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_empty_cache_initialization": "TypeError: 'FakeTimer' object is not callable"
+   },
+   "guard_errors": {
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[10]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_inheritance_respects_maxsize_property": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[0]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_cache_grows_without_bound": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[1]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[1000]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_custom_timer_function": "AssertionError: ",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_different_ttl_values[100]": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_items_expire_correctly": "TypeError: 'FakeTimer' object is not callable",
+    "_cand/test_u12_func__unboundttlcache_r1.py::test_empty_cache_initialization": "TypeError: 'FakeTimer' object is not callable"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_func__unboundttlcache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_cachetools_lfucache_r2.py",
+   "tests": 12,
+   "passed": 4,
+   "failing": 8,
+   "candidates": [
+    "test_popitem_returns_least_frequent_item",
+    "test_eviction_removes_least_frequent_first"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u01_cachetools_cache_r2.py",
+   "notes": [
+    "187 guards",
+    "4 failing, 27 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u01_cachetools_cache_r2.py::test_init_maxsize_and_currsize": "ValueError: value too large",
+    "_cand/test_u01_cachetools_cache_r2.py::test_missing_method_raises_keyerror": "AssertionError: ",
+    "_cand/test_u01_cachetools_cache_r2.py::test_setitem_single_item_with_custom_getsizeof": "TypeError: unsupported fixture size_limit",
+    "_cand/test_u01_cachetools_cache_r2.py::test_setitem_increase_size_evicts": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u01_cachetools_cache_r2.py::test_init_maxsize_and_currsize": "ValueError: value too large",
+    "_cand/test_u01_cachetools_cache_r2.py::test_missing_method_raises_keyerror": "AssertionError: ",
+    "_cand/test_u01_cachetools_cache_r2.py::test_setitem_single_item_with_custom_getsizeof": "TypeError: unsupported fixture size_limit",
+    "_cand/test_u01_cachetools_cache_r2.py::test_setitem_increase_size_evicts": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u01_cachetools_cache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_cachetools_mrucache_r2.py",
+   "tests": 35,
+   "passed": 23,
+   "failing": 12,
+   "candidates": [
+    "test_reference_popitem_sequence[1]",
+    "test_setitem_existing_moves_to_end",
+    "test_getitem_updates_to_most_recent",
+    "test_popitem_returns_most_recent",
+    "test_reference_popitem_sequence[2]",
+    "test_maxsize_zero"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u03_cachetools_lfucache_r2.py",
+   "notes": [
+    "191 guards",
+    "0 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [
+    "_cand/test_u03_cachetools_lfucache_r2.py::test_popitem_returns_least_frequent_item",
+    "_cand/test_u03_cachetools_lfucache_r2.py::test_eviction_removes_least_frequent_first"
+   ],
+   "errors": {},
+   "guard_errors": {
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_cachetools_lfucache_r2.py",
+   "kept": [
+    "test_eviction_removes_least_frequent_first",
+    "test_popitem_returns_least_frequent_item"
+   ],
+   "located": {
+    "test_popitem_returns_least_frequent_item": "(earlier repair)",
+    "test_eviction_removes_least_frequent_first": "(earlier repair)"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_cachetools_funcs_r2.py",
+   "tests": 19,
+   "passed": 10,
+   "failing": 9,
+   "candidates": [
+    "test_different_keys_for_same_args_different_methods",
+    "test_cache_maxsize_one"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_cachetools_funcs_r2.py",
+   "notes": [
+    "224 guards",
+    "2 failing, 41 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u11_cachetools_funcs_r2.py::TestSharedCacheMultipleMethods::test_different_keys_for_same_args_different_methods": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r2.py::TestBoundaryConditions::test_cache_maxsize_one": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u11_cachetools_funcs_r2.py::TestSharedCacheMultipleMethods::test_different_keys_for_same_args_different_methods": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r2.py::TestBoundaryConditions::test_cache_maxsize_one": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_cachetools_funcs_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_cachetools_tlrucache_r2.py",
+   "notes": [
+    "176 guards",
+    "5 failing, 83 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_without_time_uses_current_timer": [
+     "cachetools/__init__.py:17317:17333:(not time is not None)",
+     "cachetools/__init__.py:17317:17333:(time is None)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_differential_random_operations": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_contains_and_getitem_consistency_at_expiry_boundary": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_iter_excludes_expired_items_at_boundary": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_without_time_uses_current_timer": "TypeError: '<' not supported between instances of 'NoneType' and 'int'",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_setitem_expiration_boundary_exact_time_not_skipped": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_differential_random_operations": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_contains_and_getitem_consistency_at_expiry_boundary": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_iter_excludes_expired_items_at_boundary": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_without_time_uses_current_timer": "TypeError: '<' not supported between instances of 'NoneType' and 'int'",
+    "_cand/test_u09_cachetools_tlrucache_r2.py::test_setitem_expiration_boundary_exact_time_not_skipped": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {
+    "cachetools/__init__.py:17317:17333:(not time is not None)": true,
+    "cachetools/__init__.py:17317:17333:(time is None)": true
+   },
+   "sibling_rejected": [
+    "cachetools/__init__.py:17801:17824:(time <= order[0].expires)",
+    "cachetools/__init__.py:16944:16963:(time <= curr.expires)",
+    "cachetools/__init__.py:15403:15430:(self.timer() <= item.expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r2.py",
+   "kept": [
+    "test_expire_without_time_uses_current_timer"
+   ],
+   "located": {
+    "test_expire_without_time_uses_current_timer": "cachetools/__init__.py line 594"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u04_cachetools_lrucache_r2.py",
+   "tests": 26,
+   "passed": 15,
+   "failing": 11,
+   "candidates": [
+    "test_get_existing_key_updates_order",
+    "test_setitem_overwrites_and_updates_order",
+    "test_multiple_accesses_maintain_order",
+    "test_large_sequence_matches_reference",
+    "test_random_operations_match_reference",
+    "test_setitem_also_moves_to_end",
+    "test_setdefault_preserves_order",
+    "test_setitem_on_missing_key_is_new_insertion",
+    "test_init_maxsize_zero",
+    "test_access_moves_to_end",
+    "test_setitem_on_existing_key_moves_to_end"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_cachetools__timedcache_r2.py",
+   "tests": 24,
+   "passed": 6,
+   "failing": 18,
+   "candidates": [
+    "test_random_operations_consistency"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_cachetools_mrucache_r2.py",
+   "notes": [
+    "214 guards",
+    "5 failing, 40 mutations on covered lines",
+    "224 guards",
+    "1 failing, 12 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheDifferentialReference::test_reference_popitem_sequence[1]": "Failed: Key 4 was popped but still in reference",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_setitem_existing_moves_to_end": "AssertionError: Expected ['b', 'a'], got ['a', 'b']",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_getitem_updates_to_most_recent": "AssertionError: Expected ['b', 'a'], got ['a', 'b']",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_popitem_returns_most_recent": "AssertionError: Expected 'c' (most recent), got 'a'",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheDifferentialReference::test_reference_popitem_sequence[2]": "Failed: Key 3 was popped but still in reference",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheBoundaryConditions::test_maxsize_zero": "ValueError: value too large"
+   },
+   "guard_errors": {
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheDifferentialReference::test_reference_popitem_sequence[1]": "Failed: Key 4 was popped but still in reference",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_setitem_existing_moves_to_end": "AssertionError: Expected ['b', 'a'], got ['a', 'b']",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_getitem_updates_to_most_recent": "AssertionError: Expected ['b', 'a'], got ['a', 'b']",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_popitem_returns_most_recent": "AssertionError: Expected 'c' (most recent), got 'a'",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheDifferentialReference::test_reference_popitem_sequence[2]": "Failed: Key 3 was popped but still in reference",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheBoundaryConditions::test_maxsize_zero": "ValueError: value too large"
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:7589:7594:(True)": [
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheEvictionOrder::test_cycle_through_all_items",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheEvictionOrder::test_evict_mru_after_access",
+     "_cand/test_u05_cachetools_mrucache_r2.py::TestMRUCacheOrdering::test_popitem_after_access_returns_accessed"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_cachetools_mrucache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_cachetools_fifocache_r2.py",
+   "tests": 22,
+   "passed": 17,
+   "failing": 5,
+   "candidates": [
+    "test_fifo_order_random_inputs",
+    "test_various_maxsizes",
+    "test_init_with_maxsize_zero",
+    "test_setitem_random_sequence",
+    "test_init_custom_getsizeof"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u07_cachetools__timedcache_r2.py",
+   "notes": [
+    "245 guards",
+    "1 failing, 48 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u07_cachetools__timedcache_r2.py::TestTimedCacheRandomOperations::test_random_operations_consistency": "AttributeError: '_TimedCache' object has no attribute 'expire'"
+   },
+   "guard_errors": {
+    "_cand/test_u07_cachetools__timedcache_r2.py::TestTimedCacheRandomOperations::test_random_operations_consistency": "AttributeError: '_TimedCache' object has no attribute 'expire'",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_cachetools__timedcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_keys_funcs_r2.py",
+   "tests": 26,
+   "passed": 24,
+   "failing": 2,
+   "candidates": [
+    "test_hashkey_vs_typedkey_args",
+    "test_hashkey_vs_typedkey_kwargs"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_func_funcs_r2.py",
+   "notes": [
+    "187 guards",
+    "5 failing, 83 mutations on covered lines",
+    "deadline reached during mutation runs"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u13_func_funcs_r2.py::test_lfu_random_sequence_consistency": "AssertionError: cache_info should return a dict",
+    "_cand/test_u13_func_funcs_r2.py::test_fifo_with_string_keys": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r2.py::test_lru_random_sequence_consistency": "AssertionError: cache_info should return a dict",
+    "_cand/test_u13_func_funcs_r2.py::test_fifo_random_sequence_consistency": "AssertionError: cache_info should return a dict",
+    "_cand/test_u13_func_funcs_r2.py::test_deprecation_warning_on_mru_cache": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u13_func_funcs_r2.py::test_lfu_random_sequence_consistency": "AssertionError: cache_info should return a dict",
+    "_cand/test_u13_func_funcs_r2.py::test_fifo_with_string_keys": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r2.py::test_lru_random_sequence_consistency": "AssertionError: cache_info should return a dict",
+    "_cand/test_u13_func_funcs_r2.py::test_fifo_random_sequence_consistency": "AssertionError: cache_info should return a dict",
+    "_cand/test_u13_func_funcs_r2.py::test_deprecation_warning_on_mru_cache": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {
+    "cachetools/func.py:2514:2529:(not maxsize is None)": false,
+    "cachetools/func.py:2514:2529:(maxsize is not None)": false
+   },
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_func_funcs_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u00_cachetools__defaultsize_r2.py",
+   "tests": 25,
+   "passed": 22,
+   "failing": 3,
+   "candidates": [
+    "test_setitem_with_different_values"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_keys_funcs_r2.py",
+   "notes": [
+    "286 guards",
+    "2 failing, 4 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u15_keys_funcs_r2.py::TestCrossFunctionConsistency::test_hashkey_vs_typedkey_args": "AssertionError: ",
+    "_cand/test_u15_keys_funcs_r2.py::TestCrossFunctionConsistency::test_hashkey_vs_typedkey_kwargs": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u15_keys_funcs_r2.py::TestCrossFunctionConsistency::test_hashkey_vs_typedkey_args": "AssertionError: ",
+    "_cand/test_u15_keys_funcs_r2.py::TestCrossFunctionConsistency::test_hashkey_vs_typedkey_kwargs": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_keys_funcs_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u06_cachetools_rrcache_r2.py",
+   "tests": 24,
+   "passed": 22,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u06_cachetools_rrcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_func__unboundttlcache_r2.py",
+   "tests": 14,
+   "passed": 13,
+   "failing": 1,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_func__unboundttlcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u04_cachetools_lrucache_r2.py",
+   "notes": [
+    "239 guards",
+    "5 failing, 37 mutations on covered lines",
+    "262 guards",
+    "5 failing, 34 mutations on covered lines",
+    "286 guards",
+    "1 failing, 29 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestRiskPoint_L211::test_get_existing_key_updates_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestGetSetDelConsistency::test_setitem_overwrites_and_updates_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestOrderPreservation::test_multiple_accesses_maintain_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestDifferentialModelBased::test_large_sequence_matches_reference": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestDifferentialModelBased::test_random_operations_match_reference": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestOrderPreservation::test_setitem_also_moves_to_end": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestCrossMethodConsistency::test_setdefault_preserves_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestRiskPoint_L211::test_setitem_on_missing_key_is_new_insertion": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestBoundaryConditions::test_init_maxsize_zero": "ValueError: value too large",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestOrderPreservation::test_access_moves_to_end": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestRiskPoint_L211::test_setitem_on_existing_key_moves_to_end": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestRiskPoint_L211::test_get_existing_key_updates_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestGetSetDelConsistency::test_setitem_overwrites_and_updates_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestOrderPreservation::test_multiple_accesses_maintain_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestDifferentialModelBased::test_large_sequence_matches_reference": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestDifferentialModelBased::test_random_operations_match_reference": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestOrderPreservation::test_setitem_also_moves_to_end": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestCrossMethodConsistency::test_setdefault_preserves_order": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestRiskPoint_L211::test_setitem_on_missing_key_is_new_insertion": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestBoundaryConditions::test_init_maxsize_zero": "ValueError: value too large",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestOrderPreservation::test_access_moves_to_end": "AssertionError: ",
+    "_cand/test_u04_cachetools_lrucache_r2.py::TestRiskPoint_L211::test_setitem_on_existing_key_moves_to_end": "AssertionError: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1506:1520:(not size > maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ],
+    "cachetools/__init__.py:1506:1520:(size < maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u04_cachetools_lrucache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_keys__hashedtuple_r2.py",
+   "tests": 16,
+   "passed": 15,
+   "failing": 0,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_keys__hashedtuple_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r3.py",
+   "tests": 12,
+   "passed": 8,
+   "failing": 4,
+   "candidates": [
+    "test_containment_consistency_at_boundary",
+    "test_iter_at_exact_expiry",
+    "test_getitem_never_raises_keyerror_on_expired"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u00_cachetools__defaultsize_r2.py",
+   "notes": [
+    "308 guards",
+    "1 failing, 6 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u00_cachetools__defaultsize_r2.py::test_setitem_with_different_values": "Failed: DID NOT RAISE AssertionError"
+   },
+   "guard_errors": {
+    "_cand/test_u00_cachetools__defaultsize_r2.py::test_setitem_with_different_values": "Failed: DID NOT RAISE AssertionError",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u00_cachetools__defaultsize_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r3.py",
+   "tests": 12,
+   "passed": 3,
+   "failing": 9,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u01_cachetools_cache_r3.py",
+   "tests": 17,
+   "passed": 13,
+   "failing": 4,
+   "candidates": [
+    "test_multiple_setitems_update_existing_key",
+    "test_setitem_with_size_larger_than_maxsize_raises"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_func_funcs_r3.py",
+   "tests": 37,
+   "passed": 0,
+   "failing": 37,
+   "candidates": [
+    "test_lru_none_maxsize_cache_info",
+    "test_rr_callable_maxsize_returns_wrapper",
+    "test_lfu_none_maxsize_cache_info",
+    "test_ttl_callable_maxsize_returns_wrapper",
+    "test_ttl_none_maxsize_cache_info",
+    "test_ttl_default_timer_is_monotonic",
+    "test_fifo_none_maxsize_cache_info",
+    "test_mru_none_maxsize_cache_info",
+    "test_fifo_callable_maxsize_returns_wrapper",
+    "test_lfu_callable_maxsize_returns_wrapper",
+    "test_rr_none_maxsize_cache_info",
+    "test_lru_callable_maxsize_returns_wrapper"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_cachetools_fifocache_r2.py",
+   "notes": [
+    "262 guards",
+    "5 failing, 35 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheHypothesis::test_fifo_order_random_inputs": "ExceptionGroup: Hypothesis found 3 distinct failures. (3 sub-exceptions)",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheHypothesis::test_various_maxsizes": "ValueError: value too large",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheInit::test_init_with_maxsize_zero": "ValueError: value too large",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheSetItem::test_setitem_random_sequence": "_Timeout: ",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheInit::test_init_custom_getsizeof": "ValueError: value too large"
+   },
+   "guard_errors": {
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheHypothesis::test_fifo_order_random_inputs": "ExceptionGroup: Hypothesis found 3 distinct failures. (3 sub-exceptions)",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheHypothesis::test_various_maxsizes": "ValueError: value too large",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheInit::test_init_with_maxsize_zero": "ValueError: value too large",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheSetItem::test_setitem_random_sequence": "_Timeout: ",
+    "_cand/test_u02_cachetools_fifocache_r2.py::TestFIFOCacheInit::test_init_custom_getsizeof": "ValueError: value too large",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1581:1630:(key not in self.__data and self.__size[key] < size)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheSetItem::test_setitem_evicts_when_full"
+    ],
+    "cachetools/__init__.py:1726:1744:(not key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ],
+    "cachetools/__init__.py:1726:1744:(key not in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ],
+    "cachetools/__init__.py:1908:1935:self.__currsize -= diffsize": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_setitem_and_counter_increment",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_operations"
+    ],
+    "cachetools/__init__.py:801:810:(not getsizeof)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestBoundaryValues::test_empty_cache_operations"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_cachetools_fifocache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_cachetools_lfucache_r3.py",
+   "tests": 21,
+   "passed": 8,
+   "failing": 13,
+   "candidates": [
+    "test_popitem_returns_least_frequent",
+    "test_evicts_less_frequent_over_more_frequent",
+    "test_accesses_increase_priority_for_eviction"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r3.py",
+   "notes": [
+    "366 guards",
+    "3 failing, 67 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_getitem_never_raises_keyerror_on_expired": [
+     "cachetools/__init__.py:11590:11618:(self.timer() < link.expires)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_containment_consistency_at_boundary": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_iter_at_exact_expiry": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_getitem_never_raises_keyerror_on_expired": "Failed: DID NOT RAISE KeyError"
+   },
+   "guard_errors": {
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_containment_consistency_at_boundary": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_iter_at_exact_expiry": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r3.py::test_getitem_never_raises_keyerror_on_expired": "Failed: DID NOT RAISE KeyError",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:11631:11638:(not expired)": [
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_clear_and_len",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_get_setdefault_pop",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_values_items",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_can_store_items"
+    ],
+    "cachetools/__init__.py:12118:12135:(time - self.__ttl)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_expire_method",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_repr_and_str"
+    ],
+    "cachetools/__init__.py:11585:11619:(self.timer() <= link.expires)": [
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_clear_and_len",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_get_setdefault_pop",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_values_items",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_can_store_items"
+    ]
+   },
+   "suite_ok": {
+    "cachetools/__init__.py:11590:11618:(self.timer() < link.expires)": true
+   },
+   "sibling_rejected": [
+    "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)",
+    "cachetools/__init__.py:12699:12718:(time <= curr.expires)",
+    "cachetools/__init__.py:13709:13728:(time <= curr.expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r3.py",
+   "kept": [
+    "test_getitem_never_raises_keyerror_on_expired"
+   ],
+   "located": {
+    "test_getitem_never_raises_keyerror_on_expired": "cachetools/__init__.py line 416"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u01_cachetools_cache_r3.py",
+   "notes": [
+    "382 guards",
+    "2 failing, 27 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u01_cachetools_cache_r3.py::test_multiple_setitems_update_existing_key": "AssertionError: ",
+    "_cand/test_u01_cachetools_cache_r3.py::test_setitem_with_size_larger_than_maxsize_raises": "Failed: DID NOT RAISE ValueError"
+   },
+   "guard_errors": {
+    "_cand/test_u01_cachetools_cache_r3.py::test_multiple_setitems_update_existing_key": "AssertionError: ",
+    "_cand/test_u01_cachetools_cache_r3.py::test_setitem_with_size_larger_than_maxsize_raises": "Failed: DID NOT RAISE ValueError",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:1506:1520:(not size > maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ],
+    "cachetools/__init__.py:1506:1520:(size < maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08",
+     "_cand/test_u13_func_funcs_r1.py::TestTypedParameter::test_untyped_shares_cache"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u01_cachetools_cache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_cachetools_mrucache_r3.py",
+   "tests": 12,
+   "passed": 6,
+   "failing": 6,
+   "candidates": [
+    "test_maxsize_zero_raises_value_error",
+    "test_setitem_existing_key_moves_to_front",
+    "test_reference_insert_only_sequence",
+    "test_contains_with_access_updates_order",
+    "test_setitem_new_key_added_at_end",
+    "test_update_multiple_keys_preserves_order"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_cachetools_funcs_r3.py",
+   "tests": 17,
+   "passed": 10,
+   "failing": 7,
+   "candidates": [
+    "test_lock_none_vs_provided_behavior_difference",
+    "test_default_methodkey_ignores_self_in_key",
+    "test_mixed_args_and_kwargs_keys",
+    "test_lock_context_manager_enter_exit"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u03_cachetools_lfucache_r3.py",
+   "notes": [
+    "390 guards",
+    "1 failing, 38 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [
+    "_cand/test_u03_cachetools_lfucache_r3.py::TestLFUPopitemReturnsCorrectPair::test_popitem_returns_least_frequent",
+    "_cand/test_u03_cachetools_lfucache_r3.py::TestLFUEvictionLogic::test_evicts_less_frequent_over_more_frequent"
+   ],
+   "errors": {
+    "_cand/test_u03_cachetools_lfucache_r3.py::TestLFUMultipleKeysWithDifferentFrequencies::test_accesses_increase_priority_for_eviction": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u03_cachetools_lfucache_r3.py::TestLFUMultipleKeysWithDifferentFrequencies::test_accesses_increase_priority_for_eviction": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:459:460:(0)": [
+     "_cand/test_u05_cachetools_mrucache_r1.py::TestMRUCacheWithHypothesis::test_reference_consistency_insert_only",
+     "_cand/test_u00_cachetools__defaultsize_r1.py::test_getitem_returns_1",
+     "_cand/test_u00_cachetools__defaultsize_r1.py::test_getitem_boundary_values",
+     "_cand/test_u00_cachetools__defaultsize_r1.py::test_getitem_with_different_keys",
+     "_cand/test_u00_cachetools__defaultsize_r2.py::test_getitem_with_boundary_keys"
+    ],
+    "cachetools/__init__.py:989:990:(1)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u09_cachetools_tlrucache_r1.py::test_default_timer_argument",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_init_basic"
+    ],
+    "cachetools/__init__.py:1650:1682:(self.__currsize + size >= maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u09_cachetools_tlrucache_r1.py::test_default_timer_argument",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_single_element_maxsize[1]",
+     "_cand/test_u03_cachetools_lfucache_r1.py::test_lfu_popitem_returns_correct_pair"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_cachetools_lfucache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r4.py",
+   "tests": 11,
+   "passed": 2,
+   "failing": 9,
+   "candidates": [
+    "test_expire_removes_exact_boundary_items",
+    "test_delitem_on_expired_item",
+    "test_contains_exact_expiry_boundary",
+    "test_setdefault_respects_ttl_boundary",
+    "test_getitem_exact_expiry_boundary",
+    "test_many_items_with_varying_ttls",
+    "test_iter_at_exact_expiry_boundary"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_cachetools_funcs_r3.py",
+   "notes": [
+    "397 guards",
+    "4 failing, 38 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodLockBehavior::test_lock_none_vs_provided_behavior_difference": "TypeError: 'tuple' object does not support the context manager protocol",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodKeyFunctionBehavior::test_default_methodkey_ignores_self_in_key": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodComplexKeyScenarios::test_mixed_args_and_kwargs_keys": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodLockBehavior::test_lock_context_manager_enter_exit": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodLockBehavior::test_lock_none_vs_provided_behavior_difference": "TypeError: 'tuple' object does not support the context manager protocol",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodKeyFunctionBehavior::test_default_methodkey_ignores_self_in_key": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodComplexKeyScenarios::test_mixed_args_and_kwargs_keys": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodLockBehavior::test_lock_context_manager_enter_exit": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestHypothesisDrivenCachedMethod::test_multiple_values_same_object": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:24583:24592:(not c is None)": [
+     "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodUnexercisedPaths::test_cache_none_branch_l830_with_null_cache_locked"
+    ],
+    "cachetools/__init__.py:24583:24592:(c is not None)": [
+     "_cand/test_u11_cachetools_funcs_r3.py::TestCachedMethodUnexercisedPaths::test_cache_none_branch_l830_with_null_cache_locked"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_cachetools_funcs_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_func_funcs_r4.py",
+   "tests": 26,
+   "passed": 16,
+   "failing": 10,
+   "candidates": [
+    "test_lfu_random_sequence_consistency",
+    "test_fifo_random_sequence_consistency",
+    "test_lru_random_sequence_consistency"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_cachetools_mrucache_r3.py",
+   "notes": [
+    "396 guards",
+    "5 failing, 37 mutations on covered lines",
+    "397 guards",
+    "1 failing, 37 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_maxsize_zero_raises_value_error": "Failed: DID NOT RAISE ValueError",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_setitem_existing_key_moves_to_front": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_reference_insert_only_sequence": "AssertionError: Expected (4, 40), got (2, 20)",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_contains_with_access_updates_order": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_setitem_new_key_added_at_end": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_update_multiple_keys_preserves_order": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_maxsize_zero_raises_value_error": "Failed: DID NOT RAISE ValueError",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_setitem_existing_key_moves_to_front": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_reference_insert_only_sequence": "AssertionError: Expected (4, 40), got (2, 20)",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_contains_with_access_updates_order": "AssertionError: ",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_setitem_new_key_added_at_end": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u05_cachetools_mrucache_r3.py::TestMRUCacheRiskPoints::test_update_multiple_keys_preserves_order": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestHypothesisDrivenCachedMethod::test_multiple_values_same_object": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_cachetools_mrucache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r4.py",
+   "tests": 9,
+   "passed": 2,
+   "failing": 7,
+   "candidates": [
+    "test_popitem_respects_lru_order",
+    "test_explicit_time_parameter_in_expire",
+    "test_maxsize_two_with_eviction",
+    "test_iter_excludes_removed_items",
+    "test_contains_at_exact_expiry_boundary",
+    "test_getitem_skip_expired_items",
+    "test_setitem_update_existing_key"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_func_funcs_r3.py",
+   "notes": [
+    "382 guards",
+    "5 failing, 87 mutations on covered lines",
+    "397 guards",
+    "5 failing, 71 mutations on covered lines",
+    "397 guards",
+    "2 failing, 54 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_lru_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_rr_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_lfu_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_ttl_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_ttl_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestDefaultArgumentValues::test_ttl_default_timer_is_monotonic": "Failed: ttl_cache with default timer failed",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_fifo_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_mru_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_fifo_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_lfu_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_rr_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_lru_callable_maxsize_returns_wrapper": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_lru_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_rr_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_lfu_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_ttl_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_ttl_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u13_func_funcs_r3.py::TestDefaultArgumentValues::test_ttl_default_timer_is_monotonic": "Failed: ttl_cache with default timer failed",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_fifo_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_mru_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_fifo_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_lfu_callable_maxsize_returns_wrapper": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestHypothesisDrivenCachedMethod::test_multiple_values_same_object": "_Timeout: ",
+    "_cand/test_u13_func_funcs_r3.py::TestMaxsizeNonePath::test_rr_none_maxsize_cache_info": "AssertionError: ",
+    "_cand/test_u13_func_funcs_r3.py::TestCallableMaxsizePath::test_lru_callable_maxsize_returns_wrapper": "AssertionError: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/func.py:3082:3085:(129)",
+    "cachetools/func.py:3082:3085:(127)",
+    "cachetools/func.py:3601:3604:(129)",
+    "cachetools/func.py:3601:3604:(127)",
+    "cachetools/__init__.py:13709:13728:(time <= curr.expires)",
+    "cachetools/func.py:1692:1695:(129)",
+    "cachetools/func.py:1692:1695:(127)",
+    "cachetools/func.py:1262:1265:(129)",
+    "cachetools/func.py:1262:1265:(127)",
+    "cachetools/func.py:2107:2110:(129)",
+    "cachetools/func.py:2107:2110:(127)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_func_funcs_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_func_funcs_r4.py",
+   "notes": [
+    "397 guards",
+    "3 failing, 72 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u13_func_funcs_r4.py::test_lfu_random_sequence_consistency": "AssertionError: LFU mismatch at 0: cache=0, model=None",
+    "_cand/test_u13_func_funcs_r4.py::test_fifo_random_sequence_consistency": "AssertionError: FIFO mismatch at 0: cache=0, model=None",
+    "_cand/test_u13_func_funcs_r4.py::test_lru_random_sequence_consistency": "AssertionError: LRU mismatch at 0: cache=0, model=None"
+   },
+   "guard_errors": {
+    "_cand/test_u13_func_funcs_r4.py::test_lfu_random_sequence_consistency": "AssertionError: LFU mismatch at 0: cache=0, model=None",
+    "_cand/test_u13_func_funcs_r4.py::test_fifo_random_sequence_consistency": "AssertionError: FIFO mismatch at 0: cache=0, model=None",
+    "_cand/test_u13_func_funcs_r4.py::test_lru_random_sequence_consistency": "AssertionError: LRU mismatch at 0: cache=0, model=None",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestHypothesisDrivenCachedMethod::test_multiple_values_same_object": "_Timeout: ",
+    "_cand/test_u13_func_funcs_r4.py::test_large_lfu_capacity": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_func_funcs_r4.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r4.py",
+   "notes": [
+    "398 guards",
+    "5 failing, 68 mutations on covered lines",
+    "397 guards",
+    "2 failing, 55 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_expire_removes_exact_boundary_items": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_delitem_on_expired_item": "AssertionError: Should have raised KeyError",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_contains_exact_expiry_boundary": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_setdefault_respects_ttl_boundary": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_getitem_exact_expiry_boundary": "AssertionError: Should have raised KeyError",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_many_items_with_varying_ttls": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_iter_at_exact_expiry_boundary": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_expire_removes_exact_boundary_items": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_delitem_on_expired_item": "AssertionError: Should have raised KeyError",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_contains_exact_expiry_boundary": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_setdefault_respects_ttl_boundary": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_getitem_exact_expiry_boundary": "AssertionError: Should have raised KeyError",
+    "_cand/test_u09_cachetools_tlrucache_r1.py::test_contains_vs_getitem_consistency": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_many_items_with_varying_ttls": "AssertionError: ",
+    "_cand/test_u08_cachetools_ttlcache_r4.py::test_iter_at_exact_expiry_boundary": "AssertionError: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestHypothesisDrivenCachedMethod::test_multiple_values_same_object": "_Timeout: ",
+    "_cand/test_u13_func_funcs_r4.py::test_large_lfu_capacity": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:12419:12453:(self.timer() <= link.expires)": [
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_clear_and_len",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_get_setdefault_pop",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_lru_order_with_ttl",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_delitem_on_expired_item"
+    ],
+    "cachetools/__init__.py:12424:12452:(self.timer() >= link.expires)": [
+     "_cand/test_u08_cachetools_ttlcache_r1.py::test_popitem_removes_lru_not_expired",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_clear_and_len",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_get_setdefault_pop",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_lru_order_with_ttl",
+     "_cand/test_u08_cachetools_ttlcache_r4.py::test_maxsize_with_ttl_interaction"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)",
+    "cachetools/__init__.py:11591:11618:(self.timer() <= link.expires)",
+    "cachetools/__init__.py:13710:13729:(time <= curr.expires)",
+    "cachetools/__init__.py:12700:12719:(time <= curr.expires)",
+    "cachetools/__init__.py:13710:13729:(time <= curr.expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r4.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_cachetools_tlrucache_r4.py",
+   "notes": [
+    "397 guards",
+    "5 failing, 84 mutations on covered lines",
+    "396 guards",
+    "2 failing, 72 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_popitem_respects_lru_order": "KeyError: 2",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_explicit_time_parameter_in_expire": "AssertionError: One item should be expired at time 11, got 0",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_maxsize_two_with_eviction": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_iter_excludes_removed_items": "KeyError: 2",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_contains_at_exact_expiry_boundary": "AssertionError: __contains__ failed at exact expiry boundary",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_getitem_skip_expired_items": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_setitem_update_existing_key": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_popitem_respects_lru_order": "KeyError: 2",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_explicit_time_parameter_in_expire": "AssertionError: One item should be expired at time 11, got 0",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_maxsize_two_with_eviction": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_iter_excludes_removed_items": "KeyError: 2",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_contains_at_exact_expiry_boundary": "AssertionError: __contains__ failed at exact expiry boundary",
+    "_cand/test_u11_cachetools_funcs_r1.py::TestHypothesisRandomized::test_sequence_of_calls": "_Timeout: ",
+    "_cand/test_u11_cachetools_funcs_r3.py::TestHypothesisDrivenCachedMethod::test_multiple_values_same_object": "_Timeout: ",
+    "_cand/test_u13_func_funcs_r4.py::test_large_lfu_capacity": "_Timeout: ",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_getitem_skip_expired_items": "AssertionError: ",
+    "_cand/test_u09_cachetools_tlrucache_r4.py::test_setitem_update_existing_key": "AssertionError: ",
+    "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_grows_without_bound": "_Timeout: "
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:8558:8577:(not self.__nesting == 0)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u07_cachetools__timedcache_r2.py::TestTimedCacheTimerProperty::test_timer_property_returns_callable",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_timer_parameter",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_contains_at_exact_expiry"
+    ],
+    "cachetools/__init__.py:8558:8577:(self.__nesting != 0)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u07_cachetools__timedcache_r2.py::TestTimedCacheTimerProperty::test_timer_property_returns_callable",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_timer_parameter",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_contains_at_exact_expiry"
+    ],
+    "cachetools/__init__.py:8576:8577:(1)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u07_cachetools__timedcache_r2.py::TestTimedCacheTimerProperty::test_timer_property_returns_callable",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_timer_parameter",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_contains_at_exact_expiry"
+    ],
+    "cachetools/__init__.py:8576:8577:(-1)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u07_cachetools__timedcache_r2.py::TestTimedCacheTimerProperty::test_timer_property_returns_callable",
+     "_cand/test_u12_func__unboundttlcache_r2.py::test_unbound_ttl_cache_timer_parameter",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_contains_at_exact_expiry"
+    ],
+    "cachetools/__init__.py:8853:8872:self.__nesting -= 1": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_get_default_respects_ttl"
+    ],
+    "cachetools/__init__.py:8944:8963:self.__nesting += 1": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_get_default_respects_ttl"
+    ],
+    "cachetools/__init__.py:8871:8872:(2)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_get_default_respects_ttl"
+    ],
+    "cachetools/__init__.py:8871:8872:(0)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_get_default_respects_ttl"
+    ],
+    "cachetools/__init__.py:8962:8963:(2)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_get_default_respects_ttl"
+    ],
+    "cachetools/__init__.py:8962:8963:(0)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u08_cachetools_ttlcache_r3.py::test_get_default_respects_ttl"
+    ],
+    "cachetools/__init__.py:15404:15431:(self.timer() > item.expires)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_clear_vs_expire_behavior",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference",
+     "_cand/test_u09_cachetools_tlrucache_r3.py::test_maxsize_one",
+     "_cand/test_u09_cachetools_tlrucache_r3.py::test_setitem_update_existing_key"
+    ],
+    "cachetools/__init__.py:15965:15986:(time <= expires)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_clear_vs_expire_behavior",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference"
+    ],
+    "cachetools/__init__.py:15970:15985:(time >= expires)": [
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_returns_correct_pairs",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_expire_with_explicit_time_removes_expired",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_clear_vs_expire_behavior",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_popitem_respects_lru_order_after_expiration",
+     "_cand/test_u09_cachetools_tlrucache_r2.py::test_ttl_cache_comparison_reference"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": [
+    "cachetools/__init__.py:15404:15431:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:16945:16964:(time <= curr.expires)",
+    "cachetools/__init__.py:17802:17825:(time <= order[0].expires)",
+    "cachetools/__init__.py:15404:15431:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:17802:17825:(time <= order[0].expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r4.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "assembled",
+   "files": [
+    "test_u03_cachetools_lfucache_r1.py",
+    "test_u03_cachetools_lfucache_r2.py",
+    "test_u08_cachetools_ttlcache_r3.py",
+    "test_u09_cachetools_tlrucache_r2.py"
+   ],
+   "tests": 5
+  }
+ ]
+}

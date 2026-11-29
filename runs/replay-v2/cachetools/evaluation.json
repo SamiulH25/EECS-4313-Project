@@ -1,0 +1,24 @@
+{
+ "project": "cachetools",
+ "bugs": 5,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 10,
+ "valid_tests": 4,
+ "false_alarms": 6,
+ "false_alarm_tests": [
+  "tests_new/test_u03_cachetools_lfucache_r2.py::TestLFUCacheRiskPoints::test_getitem_increases_counter",
+  "tests_new/test_u03_cachetools_lfucache_r2.py::TestLFUCacheRiskPoints::test_setitem_initial_count_is_one",
+  "tests_new/test_u04_cachetools_lrucache_r1.py::test_setitem_update_existing",
+  "tests_new/test_u08_cachetools_ttlcache_r1.py::test_contains_vs_getitem_difference",
+  "tests_new/test_u08_cachetools_ttlcache_r1.py::test_expire_exact_boundary",
+  "tests_new/test_u08_cachetools_ttlcache_r2.py::test_delitem_with_expired_item"
+ ],
+ "bugs_found": 2,
+ "found": [
+  "__init__-181-efd2101d",
+  "__init__-686-c06d53e8"
+ ],
+ "detection_rate": 0.4,
+ "score": -1.0
+}

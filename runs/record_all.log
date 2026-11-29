@@ -1,0 +1,13 @@
+skip final-1
+=== final-2 (student) 18:27
+Total: 37/40 bugs found (rate 0.925), 0 false alarms, score 37.0. Saved to /home/user/EECS-4313-Project/runs/final-2/evaluation.json
+skip starter
+=== no-contracts-1 (student_variants/no-contracts) 19:27
+Total: 7/40 bugs found (rate 0.175), 0 false alarms, score 7.0. Saved to /home/user/EECS-4313-Project/runs/no-contracts-1/evaluation.json
+=== no-filter-1 (student_variants/no-repair-filter) 19:46
+Total: 31/40 bugs found (rate 0.775), 30 false alarms, score 16.0. Saved to /home/user/EECS-4313-Project/runs/no-filter-1/evaluation.json
+=== no-contracts-2 (student_variants/no-contracts) 20:16
+Total: 7/40 bugs found (rate 0.175), 0 false alarms, score 7.0. Saved to /home/user/EECS-4313-Project/runs/no-contracts-2/evaluation.json
+=== no-filter-2 (student_variants/no-repair-filter) 20:31
+Total: 31/40 bugs found (rate 0.775), 29 false alarms, score 16.5. Saved to /home/user/EECS-4313-Project/runs/no-filter-2/evaluation.json
+ALL DONE 21:15

@@ -1,0 +1,7 @@
+cachetools: Submitted  calls=79  tokens=344005  cost=$0.0348  files=[]
+sortedcontainers: Submitted  calls=83  tokens=386150  cost=$0.0389  files=['conftest.py', 'test_docs.py']
+Done. 2 projects, 730155 tokens, $0.0737.
+cachetools: found 0/20 bugs, 0 false alarms, 0/0 valid tests, score 0.0
+  warning: no test files to measure
+sortedcontainers: found 7/20 bugs, 0 false alarms, 10/10 valid tests, score 7.0
+Total: 7/40 bugs found (rate 0.175), 0 false alarms, score 7.0. Saved to /home/user/EECS-4313-Project/runs/no-contracts-1/evaluation.json

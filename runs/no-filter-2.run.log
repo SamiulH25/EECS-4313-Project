@@ -1,0 +1,6 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 502: {"error":{"message":"Provider returned error","code":502,"metadata":{"raw":"{\"code\":50507,\"message\":\"Request failed: Unknown error.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=62  tokens=390570  cost=$0.0398  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_func_callable_maxsize.py', 'test_u13_callable_maxsize.py', 'test_u13_func_funcs_1.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+sortedcontainers: Submitted  calls=51  tokens=393725  cost=$0.0409  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_docs.py', 'test_u17_sortedkeylist_1.py', 'test_u17_sortedkeylist_2.py', 'test_u21_sortedlist_sortedkeylist_1.py', 'test_u22_sortedkeylist_1.py']
+Done. 2 projects, 784295 tokens, $0.0806.

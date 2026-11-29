@@ -1,0 +1,7 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+cachetools: Submitted  calls=49  tokens=402650  cost=$0.0502  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u08_cachetools_ttlcache_r3.py', 'test_u09_cachetools_tlrucache_r1.py', 'test_u09_cachetools_tlrucache_r3.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u11_cachetools_funcs_r1.py', 'test_u12_func__unboundttlcache_r2.py', 'test_u13_func_funcs_r1.py']
+sortedcontainers: Submitted  calls=39  tokens=410719  cost=$0.0489  files=['conftest.py', 'test_docs.py', 'test_u08_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r2.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r1.py', 'test_u21_sortedlist_sortedkeylist_r2.py', 'test_u24_sortedset_sortedset_r1.py', 'test_u25_sortedset_sortedset_r1.py']
+Done. 2 projects, 813369 tokens, $0.0990.
+cachetools: found 12/20 bugs, 1 false alarms, 32/33 valid tests, score 11.5
+sortedcontainers: found 20/20 bugs, 0 false alarms, 30/30 valid tests, score 20.0
+Total: 32/40 bugs found (rate 0.8), 1 false alarms, score 31.5. Saved to /home/user/EECS-4313-Project/runs/final-2/evaluation.json

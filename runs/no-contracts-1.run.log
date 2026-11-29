@@ -1,0 +1,4 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=81  tokens=380268  cost=$0.0385  files=[]
+sortedcontainers: Submitted  calls=78  tokens=364645  cost=$0.0368  files=['conftest.py', 'test_docs.py']
+Done. 2 projects, 744913 tokens, $0.0753.

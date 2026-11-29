@@ -1,0 +1,53 @@
+{
+  "run": "v13",
+  "student": "/home/user/EECS-4313-Project/student_variants/next",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 2502,
+      "model_calls": 42,
+      "prompt_tokens": 197408,
+      "completion_tokens": 174751,
+      "total_tokens": 372159,
+      "token_limit": 400000,
+      "cost_usd": 0.045953,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_contracts_long.py",
+        "test_u03_cachetools_lfucache_r1.py",
+        "test_u08_cachetools_ttlcache_r1.py",
+        "test_u09_cachetools_tlrucache_r3.py",
+        "test_u10_cachetools_funcs_r1.py",
+        "test_u10_cachetools_funcs_r2.py"
+      ]
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 2976,
+      "model_calls": 31,
+      "prompt_tokens": 213050,
+      "completion_tokens": 120117,
+      "total_tokens": 333167,
+      "token_limit": 400000,
+      "cost_usd": 0.039323,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_contracts_4.py",
+        "test_contracts_long.py",
+        "test_docs.py",
+        "test_u07_sortedlist_sortedlist_r1.py",
+        "test_u08_sortedlist_sortedlist_r2.py",
+        "test_u13_sortedlist_sortedlist_r1.py",
+        "test_u21_sortedlist_sortedkeylist_r2.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.085276,
+  "total_tokens": 705326
+}

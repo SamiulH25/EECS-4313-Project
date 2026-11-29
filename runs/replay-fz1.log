@@ -1,0 +1,4 @@
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from '/root/.config/mini-swe-agent/.env'
+cachetools: found 4/20 ['func-61-577d5c5d', '__init__-581-4381440f', 'func-106-548ffabe', '__init__-686-c06d53e8'], false alarms 0, valid 8/8, score 4.0

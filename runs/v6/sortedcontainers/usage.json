@@ -1,0 +1,19 @@
+{
+  "project": "sortedcontainers",
+  "exit_status": "Submitted",
+  "seconds": 690,
+  "model_calls": 50,
+  "prompt_tokens": 304243,
+  "completion_tokens": 104662,
+  "total_tokens": 408905,
+  "token_limit": 400000,
+  "cost_usd": 0.037822,
+  "test_files": [
+    "conftest.py",
+    "test_docs.py",
+    "test_u08_sortedlist_sortedlist_r1.py",
+    "test_u11_sortedlist_sortedlist_r1.py",
+    "test_u13_sortedlist_sortedlist_r1.py",
+    "test_u15_sortedlist_sortedlist_r1.py"
+  ]
+}

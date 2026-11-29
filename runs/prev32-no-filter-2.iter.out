@@ -1,0 +1,13 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=62  tokens=389336  cost=$0.0398  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_u01_cache_maxsize_boundary.py', 'test_u03_lfucache_public_api.py', 'test_u08_cachetools_ttlcache_1.py', 'test_u09_tlrucache_contains.py', 'test_u13_func_funcs_1.py']
+sortedcontainers: Submitted  calls=56  tokens=392073  cost=$0.0401  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_docs.py', 'test_u10_boundary_bug.py', 'test_u10_pos_bug.py', 'test_u16_irange_key_bug.py', 'test_u16_irange_key_bug2.py', 'test_u16_sortedlist_sortedlist_3.py']
+Done. 2 projects, 781409 tokens, $0.0799.
+cachetools: found 15/20 bugs, 10 false alarms, 61/71 valid tests, score 10.0
+sortedcontainers: found 15/20 bugs, 12 false alarms, 114/126 valid tests, score 9.0
+Total: 30/40 bugs found (rate 0.75), 22 false alarms, score 19.0. Saved to /home/user/EECS-4313-Project/runs/no-filter-2/evaluation.json

@@ -1,0 +1,21 @@
+first-run keys: 52 []
+sortedlist-2047-6a756dd1 0 detectors; 0 kept
+sortedlist-1665-5b2d934b 0 detectors; 0 kept
+sorteddict-483-5f5d56d1 0 detectors; 0 kept
+sortedlist-411-908d90ba 1 detectors; 0 kept
+sortedlist-1946-a9b457f5 0 detectors; 0 kept
+sortedlist-1992-14ae0870 0 detectors; 0 kept
+sortedlist-1943-281a9af4 0 detectors; 0 kept
+sortedlist-1422-e3c20c9c 0 detectors; 0 kept
+sortedset-209-e1cd3889 12 detectors; 0 kept
+sortedlist-2226-a8ee6781 0 detectors; 0 kept
+sortedlist-1253-a2aae0c6 10 detectors; 0 kept
+sortedlist-1664-a1fbf26e 0 detectors; 0 kept
+sortedlist-789-eb6b3530 15 detectors; 0 kept
+sortedset-400-0ae45178 0 detectors; 0 kept
+sortedlist-379-f462d251 10 detectors; 0 kept
+sortedlist-2472-62109d7a 0 detectors; 0 kept
+sortedlist-1994-1dd91f87 0 detectors; 0 kept
+sortedlist-1415-f4e70772 0 detectors; 0 kept
+sorteddict-447-a81e8156 0 detectors; 0 kept
+sortedlist-1187-1e9807de 20 detectors; 0 kept

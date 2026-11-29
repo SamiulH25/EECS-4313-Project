@@ -1,0 +1,19 @@
+{
+  "project": "cachetools",
+  "exit_status": "Submitted",
+  "seconds": 1615,
+  "model_calls": 56,
+  "prompt_tokens": 366022,
+  "completion_tokens": 25873,
+  "total_tokens": 391895,
+  "token_limit": 400000,
+  "cost_usd": 0.040483,
+  "test_files": [
+    "conftest.py",
+    "test_contracts_1.py",
+    "test_contracts_2.py",
+    "test_contracts_long.py",
+    "test_ttlcache_contains_bug2.py",
+    "test_u08_ttlcache_discrepancy.py"
+  ]
+}

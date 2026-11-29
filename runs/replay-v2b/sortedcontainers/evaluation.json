@@ -1,0 +1,22 @@
+{
+ "project": "sortedcontainers",
+ "bugs": 5,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 10,
+ "valid_tests": 8,
+ "false_alarms": 2,
+ "false_alarm_tests": [
+  "tests_new/test_u15_sortedlist_sortedlist_r1.py::TestBoundaryConditions::test_index_stop_at_boundary",
+  "tests_new/test_u15_sortedlist_sortedlist_r1.py::TestHypothesisDrivenTests::test_index_with_ranges"
+ ],
+ "bugs_found": 4,
+ "found": [
+  "sortedlist-1422-e3c20c9c",
+  "sortedlist-379-f462d251",
+  "sorteddict-447-a81e8156",
+  "sortedlist-1187-1e9807de"
+ ],
+ "detection_rate": 0.8,
+ "score": 3.0
+}

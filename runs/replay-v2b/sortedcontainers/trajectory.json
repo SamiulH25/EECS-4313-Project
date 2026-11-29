@@ -1,0 +1,1227 @@
+{
+ "calls": [
+  {
+   "tag": "repair",
+   "file": "_cand/test_docs.py",
+   "notes": [
+    "113 guards",
+    "3 failing, 60 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_docs.py::test_doc_016_contains_01": [
+     "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)",
+     "sortedcontainers/sortedlist.py:10310:10315:(True)"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "doctests",
+   "mined": 122,
+   "ran": 122,
+   "failing": 3,
+   "kept": [
+    "test_doc_005_popitem_01",
+    "test_doc_005_popitem_02",
+    "test_doc_016_contains_01"
+   ],
+   "collection": []
+  },
+  {
+   "tag": "units",
+   "units": [
+    [
+     "u16_sortedlist_sortedlist",
+     67.0,
+     45
+    ],
+    [
+     "u22_sortedlist_sortedkeylist",
+     65.0,
+     43
+    ],
+    [
+     "u11_sortedlist_sortedlist",
+     64.0,
+     48
+    ],
+    [
+     "u10_sortedlist_sortedlist",
+     47.0,
+     37
+    ],
+    [
+     "u17_sortedlist_sortedkeylist",
+     41.5,
+     33
+    ],
+    [
+     "u09_sortedlist_sortedlist",
+     36.0,
+     30
+    ],
+    [
+     "u21_sortedlist_sortedkeylist",
+     35.0,
+     31
+    ],
+    [
+     "u07_sortedlist_sortedlist",
+     33.0,
+     25
+    ],
+    [
+     "u18_sortedlist_sortedkeylist",
+     32.5,
+     25
+    ],
+    [
+     "u19_sortedlist_sortedkeylist",
+     27.5,
+     21
+    ],
+    [
+     "u15_sortedlist_sortedlist",
+     26.5,
+     20
+    ],
+    [
+     "u08_sortedlist_sortedlist",
+     24.0,
+     16
+    ],
+    [
+     "u14_sortedlist_sortedlist",
+     22.0,
+     17
+    ],
+    [
+     "u13_sortedlist_sortedlist",
+     18.0,
+     14
+    ],
+    [
+     "u12_sortedlist_sortedlist",
+     17.0,
+     10
+    ],
+    [
+     "u20_sortedlist_sortedkeylist",
+     16.0,
+     12
+    ],
+    [
+     "u02_sorteddict_sorteddict",
+     14.5,
+     11
+    ],
+    [
+     "u01_sorteddict_sorteddict",
+     12.0,
+     6
+    ],
+    [
+     "u00_sorteddict_sorteddict",
+     11.0,
+     6
+    ],
+    [
+     "u25_sortedset_sortedset",
+     9.0,
+     3
+    ],
+    [
+     "u27_sortedset_sortedset",
+     9.0,
+     6
+    ],
+    [
+     "u24_sortedset_sortedset",
+     8.5,
+     4
+    ],
+    [
+     "u26_sortedset_sortedset",
+     8.5,
+     3
+    ],
+    [
+     "u03_sorteddict_sortedkeysview",
+     2.5,
+     0
+    ],
+    [
+     "u04_sorteddict_sorteditemsview",
+     2.5,
+     0
+    ],
+    [
+     "u05_sorteddict_sortedvaluesview",
+     2.5,
+     0
+    ],
+    [
+     "u23_sortedlist_funcs",
+     2.0,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r1.py",
+   "tests": 22,
+   "passed": 13,
+   "failing": 9,
+   "candidates": [
+    "test_internal_threshold_load_factor",
+    "test_getitem_out_of_bounds[1]",
+    "test_boundary_index_equal_len",
+    "test_getitem_out_of_bounds[0]",
+    "test_getitem_out_of_bounds[-1]",
+    "test_getitem_out_of_bounds[-3]",
+    "test_getitem_out_of_bounds[-2]",
+    "test_getitem_out_of_bounds[2]",
+    "test_differential_operations_sequence"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u17_sortedlist_sortedkeylist_r1.py",
+   "tests": 22,
+   "passed": 18,
+   "failing": 4,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u17_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r1.py",
+   "tests": 14,
+   "passed": 12,
+   "failing": 2,
+   "candidates": [
+    "test_multiplication_and_iteration"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r1.py",
+   "tests": 28,
+   "passed": 14,
+   "failing": 14,
+   "candidates": [
+    "test_delete_negative_index",
+    "test_delete_and_contains_consistency"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r1.py",
+   "tests": 15,
+   "passed": 7,
+   "failing": 8,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r1.py",
+   "tests": 19,
+   "passed": 15,
+   "failing": 4,
+   "candidates": [
+    "test_copy_equality",
+    "test_bisect_key_right_monotonicity",
+    "test_count_multiple_sublists",
+    "test_copy_preserves_order_and_keys"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "97 guards",
+    "1 failing, 18 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r1.py",
+   "tests": 17,
+   "passed": 17,
+   "failing": 0,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r1.py",
+   "tests": 15,
+   "passed": 13,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r1.py",
+   "tests": 15,
+   "passed": 12,
+   "failing": 3,
+   "candidates": [
+    "test_delete_empty_list_raises",
+    "test_irange_random_bounds"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "100 guards",
+    "4 failing, 37 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r1.py",
+   "tests": 38,
+   "passed": 29,
+   "failing": 9,
+   "candidates": [
+    "test_iadd_mutates_self",
+    "test_index_with_ranges",
+    "test_index_negative_indices",
+    "test_index_all_negative_indices",
+    "test_index_stop_at_boundary",
+    "test_index_after_modification",
+    "test_add_concatenation",
+    "test_add_then_remove",
+    "test_index_negative_stop_boundary"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "105 guards",
+    "2 failing, 74 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u09_sortedlist_sortedlist_r1.py::TestCrossMethodConsistency::test_delete_and_contains_consistency": [
+     "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_delete_and_contains_consistency"
+   ],
+   "located": {
+    "test_delete_and_contains_consistency": "sortedcontainers/sortedlist.py line 379"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r1.py",
+   "tests": 16,
+   "passed": 13,
+   "failing": 3,
+   "candidates": [
+    "test_discard_all_occurrences",
+    "test_contains_consistency_with_count"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "105 guards",
+    "5 failing, 101 mutations on covered lines",
+    "105 guards",
+    "4 failing, 65 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r1.py",
+   "tests": 18,
+   "passed": 16,
+   "failing": 2,
+   "candidates": [
+    "test_copy_returns_new_instance",
+    "test_pop_positive_index"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "97 guards",
+    "2 failing, 48 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r1.py",
+   "tests": 14,
+   "passed": 10,
+   "failing": 4,
+   "candidates": [
+    "test_bisect_random_lists",
+    "test_bisect_left_empty",
+    "test_irange_reverse_order"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "97 guards",
+    "1 failing, 38 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_contains_consistency_with_count"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_contains_consistency_with_count"
+   ],
+   "located": {
+    "test_contains_consistency_with_count": "(earlier repair)"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r1.py",
+   "tests": 13,
+   "passed": 12,
+   "failing": 1,
+   "candidates": [
+    "test_islice_crosses_zero_in_reversed"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "105 guards",
+    "2 failing, 61 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r1.py",
+   "tests": 12,
+   "passed": 8,
+   "failing": 4,
+   "candidates": [
+    "test_bisect_key_right_boundary",
+    "test_bisect_consistency",
+    "test_bisect_key_random_values",
+    "test_irange_key_random_values"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "105 guards",
+    "1 failing, 20 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r1.py",
+   "tests": 16,
+   "passed": 15,
+   "failing": 1,
+   "candidates": [
+    "test_repr_with_custom_key"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "105 guards",
+    "3 failing, 46 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::test_bisect_left_empty": [
+     "sortedcontainers/sortedlist.py:34470:34471:(0)"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_bisect_left_empty"
+   ],
+   "located": {
+    "test_bisect_left_empty": "sortedcontainers/sortedlist.py line 1187"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u00_sorteddict_sorteddict_r1.py",
+   "tests": 16,
+   "passed": 12,
+   "failing": 4,
+   "candidates": [
+    "test_differential_iter_reversed_consistency",
+    "test_differential_clear_vs_reference"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "97 guards",
+    "5 failing, 98 mutations on covered lines",
+    "deadline reached during mutation runs",
+    "0 guards",
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::TestSortedListIndex::test_index_negative_indices": [
+     "sortedcontainers/sortedlist.py:40453:40465:stop += _len"
+    ],
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::TestBoundaryConditions::test_index_stop_at_boundary": [
+     "sortedcontainers/sortedlist.py:40999:41008:stop += 1",
+     "sortedcontainers/sortedlist.py:41007:41008:(0)"
+    ],
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::TestHypothesisDrivenTests::test_index_with_ranges": [
+     "sortedcontainers/sortedlist.py:40289:40298:(start > 0)"
+    ],
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::TestHypothesisDrivenTests::test_iadd_mutates_self": [
+     "sortedcontainers/sortedlist.py:10310:10315:(True)",
+     "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_iadd_mutates_self",
+    "test_index_negative_indices",
+    "test_index_stop_at_boundary",
+    "test_index_with_ranges"
+   ],
+   "located": {
+    "test_iadd_mutates_self": "sortedcontainers/sortedlist.py line 380",
+    "test_index_with_ranges": "sortedcontainers/sortedlist.py line 1414",
+    "test_index_negative_indices": "sortedcontainers/sortedlist.py line 1422",
+    "test_index_stop_at_boundary": "sortedcontainers/sortedlist.py line 1441"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u00_sorteddict_sorteddict_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u00_sorteddict_sorteddict_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u27_sortedset_sortedset_r1.py",
+   "tests": 14,
+   "passed": 12,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u27_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u25_sortedset_sortedset_r1.py",
+   "tests": 16,
+   "passed": 16,
+   "failing": 0,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u25_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u24_sortedset_sortedset_r1.py",
+   "tests": 16,
+   "passed": 14,
+   "failing": 2,
+   "candidates": [
+    "test_init_from_list_and_key",
+    "test_delitem_slice"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u26_sortedset_sortedset_r1.py",
+   "tests": 17,
+   "passed": 15,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u26_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "140 guards",
+    "4 failing, 40 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_sorteddict_sortedkeysview_r1.py",
+   "tests": 11,
+   "passed": 11,
+   "failing": 0,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_sorteddict_sortedkeysview_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u24_sortedset_sortedset_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u24_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u04_sorteddict_sorteditemsview_r1.py",
+   "tests": 14,
+   "passed": 14,
+   "failing": 0,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u04_sorteddict_sorteditemsview_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u23_sortedlist_funcs_r1.py",
+   "tests": 15,
+   "passed": 12,
+   "failing": 3,
+   "candidates": [
+    "test_identity_with_special_types",
+    "test_recursive_repr_decorator_basic"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_sorteddict_sortedvaluesview_r1.py",
+   "tests": 12,
+   "passed": 10,
+   "failing": 2,
+   "candidates": [
+    "test_boundary_values_in_sequence",
+    "test_single_element_values_view"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r2.py",
+   "tests": 15,
+   "passed": 13,
+   "failing": 2,
+   "candidates": [
+    "test_make_cmp_unequal_length_strings",
+    "test_make_cmp_different_types"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_sorteddict_sortedvaluesview_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_sorteddict_sortedvaluesview_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u23_sortedlist_funcs_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u23_sortedlist_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r2.py",
+   "tests": 15,
+   "passed": 12,
+   "failing": 3,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r2.py",
+   "tests": 20,
+   "passed": 18,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r2.py",
+   "tests": 37,
+   "passed": 37,
+   "failing": 0,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r1.py",
+   "notes": [
+    "119 guards",
+    "1 failing, 25 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r2.py",
+   "tests": 23,
+   "passed": 13,
+   "failing": 10,
+   "candidates": [
+    "test_count_and_index_consistency",
+    "test_index_out_of_bounds_raises",
+    "test_copy_and_original_consistency",
+    "test_index_basic",
+    "test_bisect_key_right_with_duplicates",
+    "test_index_negative_indices",
+    "test_index_with_start_stop",
+    "test_bisect_key_right_insertion_point",
+    "test_index_at_boundary"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r2.py",
+   "tests": 25,
+   "passed": 19,
+   "failing": 6,
+   "candidates": [
+    "test_random_delete_operations",
+    "test_delete_and_contains_consistency",
+    "test_delete_at_boundary_positions"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r2.py",
+   "tests": 15,
+   "passed": 13,
+   "failing": 2,
+   "candidates": [
+    "test_differential_contains_discard_remove",
+    "test_large_dataset_consistency_with_operations"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r2.py",
+   "tests": 11,
+   "passed": 8,
+   "failing": 3,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r2.py",
+   "tests": 14,
+   "passed": 11,
+   "failing": 3,
+   "candidates": [
+    "test_delete_maintains_sort_order"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "5 failing, 0 mutations on covered lines",
+    "0 guards",
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r2.py",
+   "tests": 15,
+   "passed": 11,
+   "failing": 4,
+   "candidates": [
+    "test_update_with_duplicates_preserves_count"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r2.py",
+   "tests": 15,
+   "passed": 12,
+   "failing": 3,
+   "candidates": [
+    "test_mul_associative_property",
+    "test_index_negative_indices_works_correctly",
+    "test_iadd_string_and_list"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r2.py",
+   "tests": 15,
+   "passed": 11,
+   "failing": 4,
+   "candidates": [
+    "test_pop_negative_index_first_of_last",
+    "test_count_with_duplicates_in_middle",
+    "test_copy_returns_independent_instance"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r2.py",
+   "tests": 33,
+   "passed": 28,
+   "failing": 5,
+   "candidates": [
+    "test_irange_reverse_boundary",
+    "test_bisect_right_single_element",
+    "test_bisect_left_empty",
+    "test_irange_large_range"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r2.py",
+   "tests": 14,
+   "passed": 11,
+   "failing": 3,
+   "candidates": [
+    "test_repr_custom_key_with_items"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r2.py",
+   "tests": 16,
+   "passed": 14,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r2.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u01_sorteddict_sorteddict_r2.py",
+   "tests": 20,
+   "passed": 15,
+   "failing": 5,
+   "candidates": [
+    "test_ror_with_mapping",
+    "test_popitem_removes_last_by_default"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u01_sorteddict_sorteddict_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u01_sorteddict_sorteddict_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "assembled",
+   "files": [
+    "test_docs.py",
+    "test_u08_sortedlist_sortedlist_r1.py",
+    "test_u09_sortedlist_sortedlist_r1.py",
+    "test_u13_sortedlist_sortedlist_r1.py",
+    "test_u15_sortedlist_sortedlist_r1.py"
+   ],
+   "tests": 10
+  }
+ ]
+}

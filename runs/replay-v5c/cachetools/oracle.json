@@ -1,0 +1,61 @@
+{
+ "valid": 451,
+ "tests": 778,
+ "bugs": {
+  "func-61-577d5c5d": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-574-2c9defcb": [],
+  "__init__-581-4381440f": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items",
+   "KEPT tests_new/test_u09_cachetools_tlrucache_r3.py::test_contains_agrees_with_iter_at_boundary"
+  ],
+  "__init__-664-bb4d8d66": [],
+  "__init__-181-efd2101d": [
+   "KEPT tests_new/test_u03_cachetools_lfucache_r1.py::test_lfu_popitem_with_different_frequencies",
+   "drop tests_new/test_u03_cachetools_lfucache_r2.py::test_lfu_popitem_returns_least_frequently_used",
+   "KEPT tests_new/test_u03_cachetools_lfucache_r2.py::test_lfu_popitem_with_different_frequencies",
+   "drop tests_new/test_u03_cachetools_lfucache_r3.py::TestLFUPopItemLeastFrequentlyUsed::test_popitem_preferentially_removes_least_frequent",
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "func-106-548ffabe": [],
+  "__init__-848-afcec03f": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "func-92-d8aaf991": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-594-69b2d30b": [
+   "KEPT tests_new/test_u09_cachetools_tlrucache_r4.py::TestExpireMethodBoundaries::test_expire_explicit_time_parameter"
+  ],
+  "__init__-675-f0be1827": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-441-60f9fa4c": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "func-75-4bdd90c1": [],
+  "func-119-5ef15507": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-555-9156bb1d": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "func-47-44b07a8a": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-670-78a2b942": [],
+  "__init__-823-caf42b63": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-546-1f452b90": [
+   "drop tests_new/test_u06_cachetools_rrcache_r1.py::TestRRCacheFullCacheEviction::test_eviction_preserves_remaining_items"
+  ],
+  "__init__-416-26ae3e21": [
+   "drop tests_new/test_u08_cachetools_ttlcache_r4.py::test_getitem_excludes_expired_at_boundary",
+   "drop tests_new/test_u08_cachetools_ttlcache_r4.py::test_contains_agrees_with_getitem_at_boundary",
+   "KEPT tests_new/test_u12_func__unboundttlcache_r1.py::test_ttl_still_works_with_unbounded_cache"
+  ],
+  "__init__-686-c06d53e8": []
+ }
+}

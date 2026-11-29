@@ -1,0 +1,20 @@
+{
+  "project": "cachetools",
+  "exit_status": "Submitted",
+  "seconds": 2011,
+  "model_calls": 63,
+  "prompt_tokens": 374808,
+  "completion_tokens": 17831,
+  "total_tokens": 392639,
+  "token_limit": 400000,
+  "cost_usd": 0.040155,
+  "test_files": [
+    "conftest.py",
+    "test_contracts_1.py",
+    "test_contracts_2.py",
+    "test_contracts_long.py",
+    "test_u08_ttl_2.py",
+    "test_u09_tlrucache_expire.py",
+    "test_u13_func_callable.py"
+  ]
+}

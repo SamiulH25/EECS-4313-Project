@@ -1,0 +1,43 @@
+{
+  "run": "a2",
+  "student": "/home/user/EECS-4313-Project/student_variants/agentic",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 2021,
+      "model_calls": 33,
+      "prompt_tokens": 374652,
+      "completion_tokens": 24267,
+      "total_tokens": 398919,
+      "token_limit": 400000,
+      "cost_usd": 0.041105,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_long.py",
+        "test_u13_func_funcs_2.py"
+      ]
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 1735,
+      "model_calls": 33,
+      "prompt_tokens": 376484,
+      "completion_tokens": 17341,
+      "total_tokens": 393825,
+      "token_limit": 400000,
+      "cost_usd": 0.04025,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_u11_sortedlist_sortedlist_1.py",
+        "test_u22_sortedkeylist_contains_bug.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.081355,
+  "total_tokens": 792744
+}

@@ -1,0 +1,58 @@
+{
+  "run": "a2",
+  "bugs": 40,
+  "bugs_found": 18,
+  "false_alarms": 0,
+  "detection_rate": 0.45,
+  "score": 18.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 19,
+      "valid_tests": 19,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 10,
+      "found": [
+        "func-61-577d5c5d",
+        "__init__-574-2c9defcb",
+        "__init__-581-4381440f",
+        "func-106-548ffabe",
+        "func-92-d8aaf991",
+        "func-75-4bdd90c1",
+        "func-47-44b07a8a",
+        "__init__-546-1f452b90",
+        "__init__-416-26ae3e21",
+        "__init__-686-c06d53e8"
+      ],
+      "detection_rate": 0.5,
+      "score": 10.0
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 24,
+      "valid_tests": 24,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 8,
+      "found": [
+        "sortedlist-1946-a9b457f5",
+        "sortedlist-1992-14ae0870",
+        "sortedlist-1943-281a9af4",
+        "sortedset-209-e1cd3889",
+        "sortedlist-789-eb6b3530",
+        "sortedset-400-0ae45178",
+        "sortedlist-2472-62109d7a",
+        "sortedlist-1187-1e9807de"
+      ],
+      "detection_rate": 0.4,
+      "score": 8.0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+cachetools: Submitted  calls=56  tokens=388358  cost=$0.0343  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u03_cachetools_lfucache_r3.py', 'test_u08_cachetools_ttlcache_r1.py', 'test_u08_cachetools_ttlcache_r2.py', 'test_u09_cachetools_tlrucache_r2.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u10_cachetools_funcs_r3.py']
+sortedcontainers: Submitted  calls=44  tokens=381956  cost=$0.0329  files=['conftest.py', 'test_docs.py', 'test_u07_sortedlist_sortedlist_r2.py', 'test_u08_sortedlist_sortedlist_r1.py', 'test_u09_sortedlist_sortedlist_r1.py', 'test_u10_sortedlist_sortedlist_r2.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r2.py', 'test_u18_sortedlist_sortedkeylist_r1.py', 'test_u18_sortedlist_sortedkeylist_r2.py', 'test_u24_sortedset_sortedset_r1.py', 'test_u25_sortedset_sortedset_r1.py', 'test_u26_sortedset_sortedset_r1.py']
+Done. 2 projects, 770314 tokens, $0.0672.

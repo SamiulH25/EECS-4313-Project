@@ -1,0 +1,21 @@
+{
+ "project": "cachetools",
+ "bugs": 5,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 7,
+ "valid_tests": 3,
+ "false_alarms": 4,
+ "false_alarm_tests": [
+  "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_lfu_callable_uses_correct_limit",
+  "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_lru_callable_uses_correct_limit",
+  "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_rr_callable_uses_correct_limit",
+  "tests_new/test_u13_func_funcs_r1.py::TestCallableMaxsizeBugPattern::test_ttl_callable_uses_correct_limit"
+ ],
+ "bugs_found": 1,
+ "found": [
+  "__init__-181-efd2101d"
+ ],
+ "detection_rate": 0.2,
+ "score": -1.0
+}

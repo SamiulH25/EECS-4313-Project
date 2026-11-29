@@ -1,0 +1,1864 @@
+{
+ "calls": [
+  {
+   "tag": "repair",
+   "file": "_cand/test_docs.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 128 mutations on covered lines",
+    "deadline reached during mutation runs",
+    "106 guards",
+    "5 failing, 137 mutations on covered lines",
+    "106 guards",
+    "1 failing, 58 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_docs.py::test_doc_016_contains_01": [
+     "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)"
+    ],
+    "_cand/test_docs.py::test_doc_000_sortedcontainers_04": [
+     "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_docs.py::test_doc_025_count_01": [
+     "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_docs.py::test_doc_050_contains_01": [
+     "sortedcontainers/sortedset.py:6330:6352:(value in self._set)"
+    ],
+    "_cand/test_docs.py::test_doc_017_discard_03": [
+     "sortedcontainers/sortedlist.py:10988:10994:(not _maxes)"
+    ],
+    "_cand/test_docs.py::test_doc_052_delitem_04": [
+     "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))",
+     "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))",
+     "sortedcontainers/sortedlist.py:21785:21794:(step != 1)",
+     "sortedcontainers/sortedlist.py:21799:21811:(start > stop)",
+     "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)",
+     "sortedcontainers/sortedlist.py:21793:21794:(2)",
+     "sortedcontainers/sortedlist.py:21793:21794:(0)",
+     "sortedcontainers/sortedlist.py:21832:21842:(start != 0)",
+     "sortedcontainers/sortedlist.py:21841:21842:(1)",
+     "sortedcontainers/sortedlist.py:21841:21842:(-1)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_docs.py::test_doc_066_rst_04": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_019_delitem_04": "AssertionError: documented output differs\n--- expected ---\nSortedList(['d', 'e'])\n--- got ---\nSortedList([])\n",
+    "_cand/test_docs.py::test_doc_005_popitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('a', 1)\n",
+    "_cand/test_docs.py::test_doc_006_peekitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('b', 2)\n",
+    "_cand/test_docs.py::test_doc_016_contains_01": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_050_contains_01": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_000_sortedcontainers_04": "AssertionError: documented output differs\n--- expected ---\n1000000\n--- got ---\n0\n",
+    "_cand/test_docs.py::test_doc_052_delitem_04": "AssertionError: documented output differs\n--- expected ---\nSortedSet(['d', 'e'])\n--- got ---\nSortedSet([])\n",
+    "_cand/test_docs.py::test_doc_017_discard_03": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_025_count_01": "AssertionError: documented output differs\n--- expected ---\n3\n--- got ---\n0\n",
+    "_cand/test_docs.py::test_doc_005_popitem_02": "AssertionError: documented output differs\n--- expected ---\n('a', 1)\n--- got ---\n('b', 2)\n"
+   },
+   "guard_errors": {
+    "_cand/test_docs.py::test_doc_005_popitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('a', 1)\n",
+    "_cand/test_docs.py::test_doc_006_peekitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('b', 2)\n",
+    "_cand/test_docs.py::test_doc_016_contains_01": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_052_delitem_04": "AssertionError: documented output differs\n--- expected ---\nSortedSet(['d', 'e'])\n--- got ---\nSortedSet([])\n",
+    "_cand/test_docs.py::test_doc_017_discard_03": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_025_count_01": "AssertionError: documented output differs\n--- expected ---\n3\n--- got ---\n0\n",
+    "_cand/test_docs.py::test_doc_005_popitem_02": "AssertionError: documented output differs\n--- expected ---\n('a', 1)\n--- got ---\n('b', 2)\n"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedset.py:5328:5348:(not iterable is not None)": [
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_051_getitem_03",
+     "_cand/test_docs.py::test_doc_055_discard_03",
+     "_cand/test_docs.py::test_doc_053_add_04"
+    ],
+    "sortedcontainers/sortedset.py:5328:5348:(iterable is None)": [
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_051_getitem_03",
+     "_cand/test_docs.py::test_doc_055_discard_03",
+     "_cand/test_docs.py::test_doc_053_add_04"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)": true,
+    "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))": true,
+    "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))": true,
+    "sortedcontainers/sortedset.py:6330:6352:(value in self._set)": true,
+    "sortedcontainers/sortedlist.py:10988:10994:(not _maxes)": true,
+    "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))": true,
+    "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))": true,
+    "sortedcontainers/sortedlist.py:21785:21794:(step != 1)": true,
+    "sortedcontainers/sortedlist.py:21799:21811:(start > stop)": true,
+    "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)": true,
+    "sortedcontainers/sortedlist.py:21793:21794:(2)": true,
+    "sortedcontainers/sortedlist.py:21793:21794:(0)": true,
+    "sortedcontainers/sortedlist.py:21832:21842:(start != 0)": true,
+    "sortedcontainers/sortedlist.py:43981:43986:(True)": false,
+    "sortedcontainers/sortedlist.py:21841:21842:(1)": true,
+    "sortedcontainers/sortedlist.py:21841:21842:(-1)": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:13024:13057:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:13692:13693:(2)",
+    "sortedcontainers/sortedlist.py:13692:13693:(0)",
+    "sortedcontainers/sortedlist.py:13024:13057:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:13692:13693:(2)",
+    "sortedcontainers/sortedlist.py:13692:13693:(0)",
+    "sortedcontainers/sortedlist.py:13024:13057:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:13692:13693:(2)",
+    "sortedcontainers/sortedlist.py:13692:13693:(0)"
+   ]
+  },
+  {
+   "tag": "doctests",
+   "mined": 122,
+   "ran": 122,
+   "failing": 11,
+   "kept": [
+    "test_doc_000_sortedcontainers_04",
+    "test_doc_005_popitem_01",
+    "test_doc_005_popitem_02",
+    "test_doc_006_peekitem_01",
+    "test_doc_016_contains_01",
+    "test_doc_017_discard_03",
+    "test_doc_019_delitem_04",
+    "test_doc_025_count_01",
+    "test_doc_050_contains_01",
+    "test_doc_052_delitem_04",
+    "test_doc_066_rst_04"
+   ],
+   "collection": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 1,
+   "stats": {
+    "targets": [
+     "map-ref:sortedcontainers.SortedDict():None",
+     "map-ref:sortedcontainers.SortedDict(_neg):_neg",
+     "map-cons:sortedcontainers.SortedDict():None",
+     "seq-sorted:sortedcontainers.SortedKeyList():None",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList():None",
+     "seq-sorted:sortedcontainers.SortedList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "set-sorted:sortedcontainers.SortedSet():None",
+     "set-sorted:sortedcontainers.SortedSet(key=_neg):_neg",
+     "set-plain:sortedcontainers.SortedSet(key=_half):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3]):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3], key=_neg):_neg"
+    ],
+    "programs": 160,
+    "found": {
+     "map-ref:SortedDict": 1,
+     "seq-sorted:SortedKeyList": 19,
+     "seq-sorted:SortedList": 34,
+     "set-sorted:SortedSet": 8
+    }
+   },
+   "labels": [
+    [
+     "map-ref:SortedDict",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:remove"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:bisect_left"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:index"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError: in s"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ],
+    [
+     "set-sorted:SortedSet",
+     "AssertionError:count"
+    ]
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_contracts_1.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 237 mutations on covered lines",
+    "106 guards",
+    "5 failing, 337 mutations on covered lines",
+    "106 guards",
+    "5 failing, 273 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_contracts_1.py::test_contract_sortedlist_35": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_02": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedlist_25": [
+     "sortedcontainers/sortedlist.py:34459:34460:(0)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedset_61": [
+     "sortedcontainers/sortedset.py:11022:11023:(0)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_19": [
+     "sortedcontainers/sortedlist.py:55205:55213:idx += 1"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedlist_49": [
+     "sortedcontainers/sortedlist.py:55205:55213:idx += 1"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_14": [
+     "sortedcontainers/sortedlist.py:58055:58056:(1)",
+     "sortedcontainers/sortedlist.py:58076:58091:(not pos == len_keys)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sorteddict_00": [
+     "sortedcontainers/sortedlist.py:34459:34460:(0)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedlist_22": [
+     "sortedcontainers/sortedlist.py:34459:34460:(0)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedlist_32": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_13": [
+     "sortedcontainers/sortedlist.py:56456:56457:(1)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_sortedset_56": [
+     "sortedcontainers/sortedset.py:11022:11023:(0)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_contracts_1.py::test_contract_sortedlist_25": "AssertionError: bisect_left(0)",
+    "_cand/test_contracts_1.py::test_contract_sortedset_61": "AssertionError: count(1)",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_35": "AssertionError: index(0, (0, -1))",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_09": "IndexError: list index out of range",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_02": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_43": "AssertionError: count(1)",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_19": "AssertionError: 4 in s",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_49": "AssertionError: 4 in s",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_39": "IndexError: list index out of range",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_14": "AssertionError: remove(5): got ('raises', 'IndexError'), reference ('raises', 'ValueError')",
+    "_cand/test_contracts_1.py::test_contract_sorteddict_00": "AssertionError: bisect_left(3): got ('ok', 1), reference ('ok', 0)",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_13": "AssertionError: discard(4): got ('raises', 'IndexError'), reference ('ok', None)",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_22": "AssertionError: bisect_left(0)",
+    "_cand/test_contracts_1.py::test_contract_sortedset_56": "AssertionError: count(0)",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_32": "AssertionError: index(1, (0, -1))"
+   },
+   "guard_errors": {
+    "_cand/test_contracts_1.py::test_contract_sortedlist_35": "AssertionError: index(0, (0, -1))",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_09": "IndexError: list index out of range",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_02": "AssertionError: index(1, (0, -1))",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_49": "AssertionError: 4 in s",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_39": "IndexError: list index out of range",
+    "_cand/test_contracts_1.py::test_contract_sortedkeylist_14": "AssertionError: remove(5): got ('raises', 'IndexError'), reference ('raises', 'ValueError')",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_22": "AssertionError: bisect_left(0)",
+    "_cand/test_contracts_1.py::test_contract_sortedset_56": "AssertionError: count(0)",
+    "_cand/test_contracts_1.py::test_contract_sortedlist_32": "AssertionError: index(1, (0, -1))"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:34428:34438:(_maxes)": [
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_13",
+     "_cand/test_docs.py::test_doc_023_bisect_left_01"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:57333:57343:(_maxes)": [
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_038_remove_03"
+    ],
+    "sortedcontainers/sortedlist.py:57492:57510:(not pos == len(_maxes))": [
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_038_remove_03"
+    ],
+    "sortedcontainers/sortedlist.py:57780:57802:(not _keys[pos][idx] != key)": [
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_038_remove_03"
+    ],
+    "sortedcontainers/sortedlist.py:57780:57802:(_keys[pos][idx] == key)": [
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_038_remove_03"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:70526:70527:(1)": true,
+    "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)": true,
+    "sortedcontainers/sortedlist.py:34459:34460:(0)": true,
+    "sortedcontainers/sortedset.py:11022:11023:(0)": true,
+    "sortedcontainers/sortedlist.py:55205:55213:idx += 1": true,
+    "sortedcontainers/sortedlist.py:57988:57996:idx -= 1": false,
+    "sortedcontainers/sortedlist.py:58055:58056:(1)": true,
+    "sortedcontainers/sortedlist.py:58076:58091:(not pos == len_keys)": true,
+    "sortedcontainers/sortedlist.py:56456:56457:(1)": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:56043:56061:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:53520:53548:(len(values) * 4 > self._len)",
+    "sortedcontainers/sortedlist.py:57492:57510:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:58012:58030:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:58076:58091:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:59019:59051:(len_keys_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:59749:59750:(2)",
+    "sortedcontainers/sortedlist.py:59749:59750:(0)",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:71141:71156:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:56043:56061:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:56473:56491:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:56537:56552:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_contracts_1.py",
+   "kept": [
+    "test_contract_sorteddict_00",
+    "test_contract_sortedkeylist_02",
+    "test_contract_sortedkeylist_13",
+    "test_contract_sortedkeylist_14",
+    "test_contract_sortedkeylist_19",
+    "test_contract_sortedlist_22",
+    "test_contract_sortedlist_25",
+    "test_contract_sortedlist_32",
+    "test_contract_sortedlist_35",
+    "test_contract_sortedlist_49",
+    "test_contract_sortedset_56",
+    "test_contract_sortedset_61"
+   ],
+   "located": {
+    "test_contract_sortedlist_25": "sortedcontainers/sortedlist.py line 1187",
+    "test_contract_sortedset_61": "sortedcontainers/sortedset.py line 400",
+    "test_contract_sortedlist_35": "sortedcontainers/sortedlist.py line 2472",
+    "test_contract_sortedkeylist_02": "sortedcontainers/sortedlist.py line 2472",
+    "test_contract_sortedkeylist_19": "sortedcontainers/sortedlist.py line 1943",
+    "test_contract_sortedlist_49": "sortedcontainers/sortedlist.py line 1943",
+    "test_contract_sortedkeylist_14": "sortedcontainers/sortedlist.py line 2047",
+    "test_contract_sorteddict_00": "sortedcontainers/sortedlist.py line 1187",
+    "test_contract_sortedkeylist_13": "sortedcontainers/sortedlist.py line 1992",
+    "test_contract_sortedlist_22": "sortedcontainers/sortedlist.py line 1187",
+    "test_contract_sortedset_56": "sortedcontainers/sortedset.py line 400",
+    "test_contract_sortedlist_32": "sortedcontainers/sortedlist.py line 2472"
+   },
+   "collection": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 2,
+   "stats": {
+    "targets": [
+     "map-ref:sortedcontainers.SortedDict():None",
+     "map-ref:sortedcontainers.SortedDict(_neg):_neg",
+     "map-cons:sortedcontainers.SortedDict():None",
+     "seq-sorted:sortedcontainers.SortedKeyList():None",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList():None",
+     "seq-sorted:sortedcontainers.SortedList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "set-sorted:sortedcontainers.SortedSet():None",
+     "set-sorted:sortedcontainers.SortedSet(key=_neg):_neg",
+     "set-plain:sortedcontainers.SortedSet(key=_half):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3]):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3], key=_neg):_neg"
+    ],
+    "programs": 74680,
+    "found": {
+     "seq-sorted:SortedKeyList": 16,
+     "seq-sorted:SortedList": 24
+    }
+   },
+   "labels": [
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "IndexError:list index out of range"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ]
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_contracts_2.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 319 mutations on covered lines",
+    "106 guards",
+    "5 failing, 269 mutations on covered lines",
+    "106 guards",
+    "5 failing, 317 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_02": [
+     "sortedcontainers/sortedlist.py:55265:55273:pos -= 1",
+     "sortedcontainers/sortedlist.py:55272:55273:(2)",
+     "sortedcontainers/sortedlist.py:55272:55273:(0)",
+     "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)",
+     "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedlist_17": [
+     "sortedcontainers/sortedlist.py:55265:55273:pos -= 1",
+     "sortedcontainers/sortedlist.py:55272:55273:(2)",
+     "sortedcontainers/sortedlist.py:55272:55273:(0)",
+     "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)",
+     "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_01": [
+     "sortedcontainers/sortedlist.py:55265:55273:pos -= 1",
+     "sortedcontainers/sortedlist.py:55272:55273:(2)",
+     "sortedcontainers/sortedlist.py:55272:55273:(0)",
+     "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)",
+     "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedlist_20": [
+     "sortedcontainers/sortedlist.py:55265:55273:pos -= 1",
+     "sortedcontainers/sortedlist.py:55272:55273:(2)",
+     "sortedcontainers/sortedlist.py:55272:55273:(0)",
+     "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)",
+     "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedlist_32": [
+     "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))",
+     "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)",
+     "sortedcontainers/sortedlist.py:21832:21842:(start != 0)",
+     "sortedcontainers/sortedlist.py:21841:21842:(1)",
+     "sortedcontainers/sortedlist.py:21841:21842:(-1)",
+     "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))",
+     "sortedcontainers/sortedlist.py:21785:21794:(step != 1)",
+     "sortedcontainers/sortedlist.py:21799:21811:(start > stop)",
+     "sortedcontainers/sortedlist.py:21793:21794:(2)",
+     "sortedcontainers/sortedlist.py:21793:21794:(0)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_34": [
+     "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))",
+     "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)",
+     "sortedcontainers/sortedlist.py:21832:21842:(start != 0)",
+     "sortedcontainers/sortedlist.py:21841:21842:(1)",
+     "sortedcontainers/sortedlist.py:21841:21842:(-1)",
+     "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))",
+     "sortedcontainers/sortedlist.py:21785:21794:(step != 1)",
+     "sortedcontainers/sortedlist.py:21799:21811:(start > stop)",
+     "sortedcontainers/sortedlist.py:21793:21794:(2)",
+     "sortedcontainers/sortedlist.py:21793:21794:(0)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_05": [
+     "sortedcontainers/sortedlist.py:55265:55273:pos -= 1",
+     "sortedcontainers/sortedlist.py:55272:55273:(2)",
+     "sortedcontainers/sortedlist.py:55272:55273:(0)",
+     "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)",
+     "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)"
+    ],
+    "_cand/test_contracts_2.py::test_contract_sortedlist_21": [
+     "sortedcontainers/sortedlist.py:55265:55273:pos -= 1",
+     "sortedcontainers/sortedlist.py:55272:55273:(2)",
+     "sortedcontainers/sortedlist.py:55272:55273:(0)",
+     "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)",
+     "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_contracts_2.py::test_contract_sortedlist_23": "AssertionError: count(1)",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_02": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_37": "AssertionError: index(2, (0, -1))",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_17": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_29": "AssertionError: contents [] != [1, 4]",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_11": "AssertionError: count(6)",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_01": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_32": "AssertionError: contents [] != [1, 1]",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_20": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_34": "AssertionError: contents [] != [4, 3, 1, 1]",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_22": "AssertionError: count(1)",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_05": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_38": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_21": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_33": "AssertionError: index(5, (0, -1))"
+   },
+   "guard_errors": {
+    "_cand/test_contracts_2.py::test_contract_sortedlist_37": "AssertionError: index(2, (0, -1))",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_17": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_29": "AssertionError: contents [] != [1, 4]",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_32": "AssertionError: contents [] != [1, 1]",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_20": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_34": "AssertionError: contents [] != [4, 3, 1, 1]",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_38": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_2.py::test_contract_sortedlist_21": "IndexError: list index out of range",
+    "_cand/test_contracts_2.py::test_contract_sortedkeylist_33": "AssertionError: index(5, (0, -1))"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:55265:55273:pos -= 1": true,
+    "sortedcontainers/sortedlist.py:55272:55273:(2)": true,
+    "sortedcontainers/sortedlist.py:55272:55273:(0)": true,
+    "sortedcontainers/sortedlist.py:55293:55308:(not pos != len_keys)": true,
+    "sortedcontainers/sortedlist.py:55293:55308:(pos == len_keys)": true,
+    "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))": true,
+    "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)": true,
+    "sortedcontainers/sortedlist.py:21832:21842:(start != 0)": true,
+    "sortedcontainers/sortedlist.py:21841:21842:(1)": true,
+    "sortedcontainers/sortedlist.py:21841:21842:(-1)": true,
+    "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))": true,
+    "sortedcontainers/sortedlist.py:21785:21794:(step != 1)": true,
+    "sortedcontainers/sortedlist.py:21799:21811:(start > stop)": true,
+    "sortedcontainers/sortedlist.py:21793:21794:(2)": true,
+    "sortedcontainers/sortedlist.py:21793:21794:(0)": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:52179:52214:(len(_keys[pos]) >= self._load << 1)",
+    "sortedcontainers/sortedlist.py:51231:51249:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:12005:12023:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:59019:59051:(len_keys_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:59749:59750:(2)",
+    "sortedcontainers/sortedlist.py:59749:59750:(0)",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:9251:9279:(len(values) * 4 > self._len)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_contracts_2.py",
+   "kept": [
+    "test_contract_sortedkeylist_01",
+    "test_contract_sortedkeylist_02",
+    "test_contract_sortedkeylist_34",
+    "test_contract_sortedlist_17",
+    "test_contract_sortedlist_20",
+    "test_contract_sortedlist_32"
+   ],
+   "located": {
+    "test_contract_sortedkeylist_02": "sortedcontainers/sortedlist.py line 1945",
+    "test_contract_sortedlist_17": "sortedcontainers/sortedlist.py line 1945",
+    "test_contract_sortedkeylist_01": "sortedcontainers/sortedlist.py line 1945",
+    "test_contract_sortedlist_32": "sortedcontainers/sortedlist.py line 789",
+    "test_contract_sortedlist_20": "sortedcontainers/sortedlist.py line 1945",
+    "test_contract_sortedkeylist_34": "sortedcontainers/sortedlist.py line 789"
+   },
+   "collection": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 3,
+   "stats": {
+    "targets": [
+     "map-ref:sortedcontainers.SortedDict():None",
+     "map-ref:sortedcontainers.SortedDict(_neg):_neg",
+     "map-cons:sortedcontainers.SortedDict():None",
+     "seq-sorted:sortedcontainers.SortedKeyList():None",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList():None",
+     "seq-sorted:sortedcontainers.SortedList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "set-sorted:sortedcontainers.SortedSet():None",
+     "set-sorted:sortedcontainers.SortedSet(key=_neg):_neg",
+     "set-plain:sortedcontainers.SortedSet(key=_half):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3]):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3], key=_neg):_neg"
+    ],
+    "programs": 67540,
+    "found": {
+     "seq-sorted:SortedKeyList": 10,
+     "seq-sorted:SortedList": 18
+    }
+   },
+   "labels": [
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ]
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_contracts_3.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 340 mutations on covered lines",
+    "106 guards",
+    "5 failing, 298 mutations on covered lines",
+    "106 guards",
+    "5 failing, 323 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_23": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_3.py::test_contract_sortedlist_26": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_22": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_3.py::test_contract_sortedlist_19": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_27": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_13": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_3.py::test_contract_sortedlist_24": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_23": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_26": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_11": "AssertionError: count(1)",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_01": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_07": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_22": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_19": "AssertionError: index(0, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_10": "AssertionError: count(1)",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_00": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_15": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_27": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_21": "AssertionError: count(1)",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_05": "AssertionError: count(0)",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_13": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_24": "AssertionError: index(2, (0, -1))"
+   },
+   "guard_errors": {
+    "_cand/test_contracts_3.py::test_contract_sortedlist_11": "AssertionError: count(1)",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_01": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_07": "IndexError: list index out of range",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_10": "AssertionError: count(1)",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_00": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_15": "IndexError: list index out of range",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_05": "AssertionError: count(0)",
+    "_cand/test_contracts_3.py::test_contract_sortedkeylist_13": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_3.py::test_contract_sortedlist_24": "AssertionError: index(2, (0, -1))"
+   },
+   "guard_rejected": {},
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:70526:70527:(1)": true,
+    "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:21927:21958:(self._len < 8 * (stop - start))",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:9251:9279:(len(values) * 4 > self._len)",
+    "sortedcontainers/sortedlist.py:7452:7470:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:53520:53548:(len(values) * 4 > self._len)",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:52179:52214:(len(_keys[pos]) >= self._load << 1)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:51231:51249:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:21927:21958:(self._len < 8 * (stop - start))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_contracts_3.py",
+   "kept": [
+    "test_contract_sortedkeylist_23"
+   ],
+   "located": {
+    "test_contract_sortedkeylist_23": "sortedcontainers/sortedlist.py line 2472"
+   },
+   "collection": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 4,
+   "stats": {
+    "targets": [
+     "map-ref:sortedcontainers.SortedDict():None",
+     "map-ref:sortedcontainers.SortedDict(_neg):_neg",
+     "map-cons:sortedcontainers.SortedDict():None",
+     "seq-sorted:sortedcontainers.SortedKeyList():None",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedKeyList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList():None",
+     "seq-sorted:sortedcontainers.SortedList(key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(key=_half):_half",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3]):None",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_neg):_neg",
+     "seq-sorted:sortedcontainers.SortedList(iterable=[5, 1, 4, 1, 3], key=_half):_half",
+     "set-sorted:sortedcontainers.SortedSet():None",
+     "set-sorted:sortedcontainers.SortedSet(key=_neg):_neg",
+     "set-plain:sortedcontainers.SortedSet(key=_half):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3]):None",
+     "set-sorted:sortedcontainers.SortedSet(iterable=[5, 1, 4, 1, 3], key=_neg):_neg"
+    ],
+    "programs": 70670,
+    "found": {
+     "seq-sorted:SortedKeyList": 10,
+     "seq-sorted:SortedList": 18
+    }
+   },
+   "labels": [
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:count"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:discard"
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedKeyList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ],
+    [
+     "seq-sorted:SortedList",
+     "AssertionError:contents "
+    ]
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_contracts_4.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 346 mutations on covered lines",
+    "deadline reached during mutation runs",
+    "106 guards",
+    "5 failing, 333 mutations on covered lines",
+    "106 guards",
+    "5 failing, 308 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_22": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_4.py::test_contract_sortedlist_27": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_4.py::test_contract_sortedlist_11": [
+     "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_17": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_20": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_03": [
+     "sortedcontainers/sortedlist.py:70526:70527:(1)",
+     "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)"
+    ],
+    "_cand/test_contracts_4.py::test_contract_sortedlist_05": [
+     "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_contracts_4.py::test_contract_sortedlist_11": "AssertionError: count(1)",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_22": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_01": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_27": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_16": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_10": "AssertionError: count(1)",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_17": "AssertionError: index(5, (0, -1))",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_00": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_19": "AssertionError: count(1)",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_15": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_05": "AssertionError: count(0)",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_20": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_13": "AssertionError: count(1)",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_09": "AssertionError: count(4)",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_03": "AssertionError: index(5, (0, -1))"
+   },
+   "guard_errors": {
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_01": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_27": "AssertionError: index(1, (0, -1))",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_16": "IndexError: list index out of range",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_00": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_19": "AssertionError: count(1)",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_15": "IndexError: list index out of range",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_13": "AssertionError: count(1)",
+    "_cand/test_contracts_4.py::test_contract_sortedlist_09": "AssertionError: count(4)",
+    "_cand/test_contracts_4.py::test_contract_sortedkeylist_03": "AssertionError: index(5, (0, -1))"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:70526:70527:(1)": true,
+    "sortedcontainers/sortedlist.py:70929:70949:(start <= loc < stop)": true,
+    "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))": true,
+    "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:56043:56061:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:59019:59051:(len_keys_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:59749:59750:(2)",
+    "sortedcontainers/sortedlist.py:59749:59750:(0)",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:21927:21958:(self._len < 8 * (stop - start))",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:52179:52214:(len(_keys[pos]) >= self._load << 1)",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:51231:51249:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:55229:55247:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:21927:21958:(self._len < 8 * (stop - start))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:10370:10388:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:34515:34533:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:35347:35365:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:40691:40714:(pos_left != len(_maxes))",
+    "sortedcontainers/sortedlist.py:54819:54837:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:66263:66281:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67182:67200:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67951:67969:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70422:70440:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:68372:68390:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:71077:71095:(idx != len_sublist)",
+    "sortedcontainers/sortedlist.py:68436:68451:(pos != len_keys)",
+    "sortedcontainers/sortedlist.py:21927:21958:(self._len < 8 * (stop - start))",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_contracts_4.py",
+   "kept": [
+    "test_contract_sortedlist_05",
+    "test_contract_sortedlist_11"
+   ],
+   "located": {
+    "test_contract_sortedlist_11": "sortedcontainers/sortedlist.py line 1253",
+    "test_contract_sortedlist_05": "sortedcontainers/sortedlist.py line 1253"
+   },
+   "collection": []
+  },
+  {
+   "tag": "units",
+   "units": [
+    [
+     "u16_sortedlist_sortedlist",
+     76.0,
+     50
+    ],
+    [
+     "u22_sortedlist_sortedkeylist",
+     68.0,
+     46
+    ],
+    [
+     "u11_sortedlist_sortedlist",
+     64.0,
+     48
+    ],
+    [
+     "u10_sortedlist_sortedlist",
+     52.0,
+     42
+    ],
+    [
+     "u17_sortedlist_sortedkeylist",
+     45.5,
+     37
+    ],
+    [
+     "u21_sortedlist_sortedkeylist",
+     40.0,
+     36
+    ],
+    [
+     "u18_sortedlist_sortedkeylist",
+     38.5,
+     31
+    ],
+    [
+     "u07_sortedlist_sortedlist",
+     37.0,
+     29
+    ],
+    [
+     "u09_sortedlist_sortedlist",
+     37.0,
+     31
+    ],
+    [
+     "u14_sortedlist_sortedlist",
+     29.0,
+     20
+    ],
+    [
+     "u15_sortedlist_sortedlist",
+     28.5,
+     22
+    ],
+    [
+     "u19_sortedlist_sortedkeylist",
+     27.5,
+     21
+    ],
+    [
+     "u08_sortedlist_sortedlist",
+     24.0,
+     16
+    ],
+    [
+     "u13_sortedlist_sortedlist",
+     20.0,
+     16
+    ],
+    [
+     "u20_sortedlist_sortedkeylist",
+     18.0,
+     14
+    ],
+    [
+     "u12_sortedlist_sortedlist",
+     17.0,
+     10
+    ],
+    [
+     "u02_sorteddict_sorteddict",
+     15.5,
+     12
+    ],
+    [
+     "u01_sorteddict_sorteddict",
+     12.0,
+     6
+    ],
+    [
+     "u00_sorteddict_sorteddict",
+     11.0,
+     6
+    ],
+    [
+     "u25_sortedset_sortedset",
+     9.0,
+     3
+    ],
+    [
+     "u27_sortedset_sortedset",
+     9.0,
+     6
+    ],
+    [
+     "u24_sortedset_sortedset",
+     8.5,
+     4
+    ],
+    [
+     "u26_sortedset_sortedset",
+     8.5,
+     3
+    ],
+    [
+     "u03_sorteddict_sortedkeysview",
+     2.5,
+     0
+    ],
+    [
+     "u04_sorteddict_sorteditemsview",
+     2.5,
+     0
+    ],
+    [
+     "u05_sorteddict_sortedvaluesview",
+     2.5,
+     0
+    ],
+    [
+     "u23_sortedlist_funcs",
+     2.0,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "plan",
+   "round": 1,
+   "plan": [],
+   "raw": ""
+  },
+  {
+   "tag": "plan",
+   "round": 2,
+   "plan": [],
+   "raw": ""
+  },
+  {
+   "tag": "plan",
+   "round": 3,
+   "plan": [],
+   "raw": ""
+  },
+  {
+   "tag": "plan",
+   "round": 4,
+   "plan": [],
+   "raw": ""
+  },
+  {
+   "tag": "assembled",
+   "files": [
+    "test_contracts_1.py",
+    "test_contracts_2.py",
+    "test_contracts_3.py",
+    "test_contracts_4.py",
+    "test_docs.py"
+   ],
+   "tests": 32
+  }
+ ]
+}

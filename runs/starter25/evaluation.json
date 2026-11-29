@@ -1,0 +1,44 @@
+{
+  "run": "starter25",
+  "bugs": 10,
+  "bugs_found": 1,
+  "false_alarms": 1,
+  "detection_rate": 0.1,
+  "score": 0.5,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 5,
+      "warnings": [
+        "no test files to measure"
+      ],
+      "rejected_files": {},
+      "tests": 0,
+      "valid_tests": 0,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 0,
+      "found": [],
+      "detection_rate": 0.0,
+      "score": 0.0
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 5,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 17,
+      "valid_tests": 16,
+      "false_alarms": 1,
+      "false_alarm_tests": [
+        "tests_new/test_sortedlist_methods.py::test_copy_creates_shallow_copy"
+      ],
+      "bugs_found": 1,
+      "found": [
+        "sorteddict-447-a81e8156"
+      ],
+      "detection_rate": 0.2,
+      "score": 0.5
+    }
+  ]
+}

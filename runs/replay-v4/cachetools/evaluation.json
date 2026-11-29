@@ -1,0 +1,18 @@
+{
+ "project": "cachetools",
+ "bugs": 5,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 3,
+ "valid_tests": 2,
+ "false_alarms": 1,
+ "false_alarm_tests": [
+  "tests_new/test_u04_cachetools_lrucache_r1.py::test_setitem_update_existing"
+ ],
+ "bugs_found": 1,
+ "found": [
+  "__init__-686-c06d53e8"
+ ],
+ "detection_rate": 0.2,
+ "score": 0.5
+}

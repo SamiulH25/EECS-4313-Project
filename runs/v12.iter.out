@@ -1,0 +1,8 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=35  tokens=328690  cost=$0.0408  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u13_func_funcs_r1.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+sortedcontainers: Submitted  calls=34  tokens=364970  cost=$0.0432  files=['conftest.py', 'test_contracts_1.py', 'test_docs.py', 'test_u08_sortedlist_sortedlist_r2.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r2.py', 'test_u13_sortedlist_sortedlist_r2.py', 'test_u15_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r2.py', 'test_u17_sortedlist_sortedkeylist_r1.py', 'test_u21_sortedlist_sortedkeylist_r2.py']
+Done. 2 projects, 693660 tokens, $0.0840.
+cachetools: found 15/20 bugs, 0 false alarms, 38/38 valid tests, score 15.0
+sortedcontainers: found 16/20 bugs, 2 false alarms, 35/37 valid tests, score 15.0
+Total: 31/40 bugs found (rate 0.775), 2 false alarms, score 30.0. Saved to /home/user/EECS-4313-Project/runs/v12/evaluation.json

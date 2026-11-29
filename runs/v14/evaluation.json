@@ -1,0 +1,72 @@
+{
+  "run": "v14",
+  "bugs": 40,
+  "bugs_found": 29,
+  "false_alarms": 2,
+  "detection_rate": 0.725,
+  "score": 28.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 42,
+      "valid_tests": 42,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 15,
+      "found": [
+        "func-61-577d5c5d",
+        "__init__-574-2c9defcb",
+        "__init__-581-4381440f",
+        "__init__-181-efd2101d",
+        "func-106-548ffabe",
+        "func-92-d8aaf991",
+        "__init__-594-69b2d30b",
+        "__init__-675-f0be1827",
+        "__init__-441-60f9fa4c",
+        "func-75-4bdd90c1",
+        "func-119-5ef15507",
+        "func-47-44b07a8a",
+        "__init__-546-1f452b90",
+        "__init__-416-26ae3e21",
+        "__init__-686-c06d53e8"
+      ],
+      "detection_rate": 0.75,
+      "score": 15.0
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 68,
+      "valid_tests": 66,
+      "false_alarms": 2,
+      "false_alarm_tests": [
+        "tests_new/test_u11_sortedlist_sortedlist_r1.py::TestCrossMethodConsistency::test_contains_agrees_with_getitem_negative",
+        "tests_new/test_u11_sortedlist_sortedlist_r1.py::TestDelitem::test_delitem_slice_boundary_at_zero"
+      ],
+      "bugs_found": 14,
+      "found": [
+        "sorteddict-483-5f5d56d1",
+        "sortedlist-411-908d90ba",
+        "sortedlist-1946-a9b457f5",
+        "sortedlist-1992-14ae0870",
+        "sortedlist-1943-281a9af4",
+        "sortedlist-1422-e3c20c9c",
+        "sortedset-209-e1cd3889",
+        "sortedlist-1253-a2aae0c6",
+        "sortedlist-789-eb6b3530",
+        "sortedset-400-0ae45178",
+        "sortedlist-379-f462d251",
+        "sortedlist-2472-62109d7a",
+        "sorteddict-447-a81e8156",
+        "sortedlist-1187-1e9807de"
+      ],
+      "detection_rate": 0.7,
+      "score": 13.0
+    }
+  ]
+}

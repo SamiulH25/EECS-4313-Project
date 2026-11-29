@@ -1,0 +1,704 @@
+{
+ "calls": [
+  {
+   "tag": "doctests",
+   "mined": 10,
+   "ran": 10,
+   "failing": 6,
+   "kept": [],
+   "collection": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 1,
+   "stats": {
+    "targets": [
+     "map-ref:cachetools.Cache(maxsize=100):None",
+     "map-cons:cachetools.Cache(maxsize=3):None",
+     "map-ref:cachetools.FIFOCache(maxsize=100):None",
+     "map-cons:cachetools.FIFOCache(maxsize=3):None",
+     "map-ref:cachetools.LFUCache(maxsize=100):None",
+     "map-cons:cachetools.LFUCache(maxsize=3):None",
+     "map-ref:cachetools.LRUCache(maxsize=100):None",
+     "map-cons:cachetools.LRUCache(maxsize=3):None",
+     "map-ref:cachetools.MRUCache(maxsize=100):None",
+     "map-cons:cachetools.MRUCache(maxsize=3):None",
+     "map-ref:cachetools.RRCache(maxsize=100):None",
+     "map-cons:cachetools.RRCache(maxsize=3):None",
+     "map-ref:cachetools.TLRUCache(maxsize=100, ttu=_far, timer=clock):None",
+     "map-cons:cachetools.TLRUCache(maxsize=3, ttu=_far, timer=clock):None",
+     "map-ref:cachetools.TTLCache(maxsize=100, ttl=10, timer=clock):None",
+     "map-cons:cachetools.TTLCache(maxsize=3, ttl=10, timer=clock):None",
+     "memo:cachetools.cached({}, info=True)(_f)",
+     "memo:cachetools.func.fifo_cache(_f)",
+     "memo:cachetools.func.fifo_cache()(_f)",
+     "memo:cachetools.func.fifo_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.fifo_cache(typed=True)(_f)",
+     "memo:cachetools.func.lfu_cache(_f)",
+     "memo:cachetools.func.lfu_cache()(_f)",
+     "memo:cachetools.func.lfu_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lfu_cache(typed=True)(_f)",
+     "memo:cachetools.func.lru_cache(_f)",
+     "memo:cachetools.func.lru_cache()(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=2)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=3)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lru_cache(typed=True)(_f)",
+     "memo:cachetools.func.mru_cache(_f)",
+     "memo:cachetools.func.mru_cache()(_f)",
+     "memo:cachetools.func.mru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.mru_cache(typed=True)(_f)",
+     "memo:cachetools.func.rr_cache(_f)",
+     "memo:cachetools.func.rr_cache()(_f)",
+     "memo:cachetools.func.rr_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.rr_cache(typed=True)(_f)",
+     "memo:cachetools.func.ttl_cache(_f)",
+     "memo:cachetools.func.ttl_cache()(_f)",
+     "memo:cachetools.func.ttl_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.ttl_cache(typed=True)(_f)",
+     "hash:cachetools.keys.hashkey",
+     "hash:cachetools.keys.methodkey",
+     "hash:cachetools.keys.typedkey",
+     "hash:cachetools.keys.typedmethodkey"
+    ],
+    "programs": 159880,
+    "found": {
+     "map-ref:TLRUCache": 8,
+     "map-cons:TLRUCache": 10,
+     "memo:cachetools.cached": 2,
+     "memo:cachetools.func.lfu_cache": 2,
+     "memo:cachetools.func.rr_cache": 2
+    }
+   },
+   "labels": [
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "memo:cachetools.cached",
+     "AssertionError:after g"
+    ],
+    [
+     "memo:cachetools.cached",
+     "AssertionError:after g"
+    ],
+    [
+     "memo:cachetools.func.lfu_cache",
+     "AssertionError:maxsize  != "
+    ],
+    [
+     "memo:cachetools.func.lfu_cache",
+     "AssertionError:maxsize  != "
+    ],
+    [
+     "memo:cachetools.func.rr_cache",
+     "AssertionError:maxsize  != "
+    ],
+    [
+     "memo:cachetools.func.rr_cache",
+     "AssertionError:maxsize  != "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-ref:TLRUCache",
+     "AssertionError:iteration "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:duplicate keys "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:duplicate keys "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ],
+    [
+     "map-cons:TLRUCache",
+     "AssertionError:len  but iteration gives "
+    ]
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_contracts_1.py",
+   "notes": [
+    "4 guards",
+    "5 failing, 128 mutations on covered lines",
+    "4 guards",
+    "5 failing, 121 mutations on covered lines",
+    "4 guards",
+    "5 failing, 115 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_contracts_1.py::test_contract_tlrucache_20": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_13": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)",
+     "cachetools/__init__.py:17504:17531:(len(order) >= len(items) * 2)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_cached_07": [
+     "cachetools/__init__.py:20168:20169:(1)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_lfu_cache_10": [
+     "cachetools/func.py:1686:1689:(128)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_rr_cache_11": [
+     "cachetools/func.py:3068:3071:(128)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_19": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_23": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_00": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_lfu_cache_09": [
+     "cachetools/func.py:1686:1689:(128)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_rr_cache_12": [
+     "cachetools/func.py:3068:3071:(128)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_18": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_17": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_01": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_tlrucache_21": [
+     "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)",
+     "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)",
+     "cachetools/__init__.py:17517:17531:(len(items) // 2)",
+     "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))",
+     "cachetools/__init__.py:17530:17531:(1)",
+     "cachetools/__init__.py:16944:16963:(time > curr.expires)",
+     "cachetools/__init__.py:17504:17531:(len(order) >= len(items) * 2)"
+    ],
+    "_cand/test_contracts_1.py::test_contract_cached_08": [
+     "cachetools/__init__.py:20168:20169:(1)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_contracts_1.py::test_contract_tlrucache_20": "AssertionError: len 3 but iteration gives [6, 3, 5, 4]",
+    "_cand/test_contracts_1.py::test_contract_rr_cache_11": "AssertionError: maxsize 129 != 128",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_13": "AssertionError: iteration [4, 7]",
+    "_cand/test_contracts_1.py::test_contract_lfu_cache_10": "AssertionError: maxsize 127 != 128",
+    "_cand/test_contracts_1.py::test_contract_cached_07": "AssertionError: after g(0): (0, 1, 1) != (1, 1, 1)",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_19": "AssertionError: duplicate keys [7, 2, 2]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_23": "AssertionError: len 3 but iteration gives [4, 5, 3, 1]",
+    "_cand/test_contracts_1.py::test_contract_rr_cache_12": "AssertionError: maxsize 129 != 128",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_00": "AssertionError: iteration [0, 2, 2]",
+    "_cand/test_contracts_1.py::test_contract_lfu_cache_09": "AssertionError: maxsize 127 != 128",
+    "_cand/test_contracts_1.py::test_contract_cached_08": "AssertionError: after g(2): (0, 1, 1) != (1, 1, 1)",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_18": "AssertionError: duplicate keys [0, 3, 3]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_17": "AssertionError: len 3 but iteration gives [5, 1, 6, 7]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_01": "AssertionError: iteration [6, 3, 7, 3]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_21": "AssertionError: len 1 but iteration gives [1, 6]"
+   },
+   "guard_errors": {
+    "_cand/test_contracts_1.py::test_contract_tlrucache_20": "AssertionError: len 3 but iteration gives [6, 3, 5, 4]",
+    "_cand/test_contracts_1.py::test_contract_rr_cache_11": "AssertionError: maxsize 129 != 128",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_13": "AssertionError: iteration [4, 7]",
+    "_cand/test_contracts_1.py::test_contract_lfu_cache_10": "AssertionError: maxsize 127 != 128",
+    "_cand/test_contracts_1.py::test_contract_cached_07": "AssertionError: after g(0): (0, 1, 1) != (1, 1, 1)",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_19": "AssertionError: duplicate keys [7, 2, 2]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_23": "AssertionError: len 3 but iteration gives [4, 5, 3, 1]",
+    "_cand/test_contracts_1.py::test_contract_rr_cache_12": "AssertionError: maxsize 129 != 128",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_00": "AssertionError: iteration [0, 2, 2]",
+    "_cand/test_contracts_1.py::test_contract_lfu_cache_09": "AssertionError: maxsize 127 != 128",
+    "_cand/test_contracts_1.py::test_contract_cached_08": "AssertionError: after g(2): (0, 1, 1) != (1, 1, 1)",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_18": "AssertionError: duplicate keys [0, 3, 3]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_17": "AssertionError: len 3 but iteration gives [5, 1, 6, 7]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_01": "AssertionError: iteration [6, 3, 7, 3]",
+    "_cand/test_contracts_1.py::test_contract_tlrucache_21": "AssertionError: len 1 but iteration gives [1, 6]"
+   },
+   "guard_rejected": {
+    "cachetools/__init__.py:801:810:(not getsizeof)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:1506:1520:(not size > maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:1726:1744:(not key in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1908:1935:self.__currsize -= diffsize": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:2496:2507:(not key in self)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:563:564:(0)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:989:990:(-1)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:1506:1520:(size < maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:1650:1682:(not self.__currsize + size > maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:1726:1744:(key not in self.__data)": [
+     "_cand/test_docs.py::test_doc_000_rst_04"
+    ],
+    "cachetools/__init__.py:2496:2507:(key not in self)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ],
+    "cachetools/__init__.py:1650:1682:(self.__currsize + size < maxsize)": [
+     "_cand/test_docs.py::test_doc_000_rst_10",
+     "_cand/test_docs.py::test_doc_000_rst_04",
+     "_cand/test_docs.py::test_doc_000_rst_07",
+     "_cand/test_docs.py::test_doc_000_rst_08"
+    ]
+   },
+   "suite_ok": {
+    "cachetools/__init__.py:17504:17531:(not len(order) > len(items) * 2)": true,
+    "cachetools/__init__.py:17504:17531:(len(order) < len(items) * 2)": true,
+    "cachetools/__init__.py:17517:17531:(len(items) // 2)": true,
+    "cachetools/__init__.py:16944:16983:(time < curr.expires and (not curr.removed))": true,
+    "cachetools/__init__.py:17530:17531:(1)": true,
+    "cachetools/__init__.py:16944:16963:(time > curr.expires)": true,
+    "cachetools/__init__.py:2756:2767:(not key in self)": false,
+    "cachetools/__init__.py:2756:2767:(key not in self)": false,
+    "cachetools/__init__.py:17504:17531:(len(order) >= len(items) * 2)": true,
+    "cachetools/__init__.py:14951:14979:(self.expires <= other.expires)": false,
+    "cachetools/__init__.py:17796:17825:(time < order[0].expires)": false,
+    "cachetools/__init__.py:17801:17824:(time > order[0].expires)": false,
+    "cachetools/__init__.py:20168:20169:(1)": true,
+    "cachetools/func.py:1686:1689:(128)": true,
+    "cachetools/func.py:3068:3071:(128)": true,
+    "cachetools/__init__.py:17782:17783:(-1)": false
+   },
+   "sibling_rejected": [
+    "cachetools/__init__.py:15403:15430:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:16944:16963:(time <= curr.expires)",
+    "cachetools/__init__.py:17801:17824:(time <= order[0].expires)",
+    "cachetools/func.py:1692:1695:(129)",
+    "cachetools/func.py:1692:1695:(127)",
+    "cachetools/func.py:3082:3085:(129)",
+    "cachetools/func.py:3082:3085:(127)",
+    "cachetools/__init__.py:15403:15430:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:16944:16963:(time <= curr.expires)",
+    "cachetools/__init__.py:17801:17824:(time <= order[0].expires)",
+    "cachetools/func.py:1692:1695:(129)",
+    "cachetools/func.py:1692:1695:(127)",
+    "cachetools/func.py:3082:3085:(129)",
+    "cachetools/func.py:3082:3085:(127)",
+    "cachetools/__init__.py:15403:15430:(self.timer() <= item.expires)",
+    "cachetools/__init__.py:16944:16963:(time <= curr.expires)",
+    "cachetools/__init__.py:17801:17824:(time <= order[0].expires)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_contracts_1.py",
+   "kept": [
+    "test_contract_cached_07",
+    "test_contract_cached_08",
+    "test_contract_lfu_cache_09",
+    "test_contract_lfu_cache_10",
+    "test_contract_rr_cache_11",
+    "test_contract_rr_cache_12",
+    "test_contract_tlrucache_13",
+    "test_contract_tlrucache_20"
+   ],
+   "located": {
+    "test_contract_tlrucache_20": "cachetools/__init__.py line 599",
+    "test_contract_rr_cache_11": "cachetools/func.py line 106",
+    "test_contract_tlrucache_13": "cachetools/__init__.py line 599",
+    "test_contract_lfu_cache_10": "cachetools/func.py line 61",
+    "test_contract_cached_07": "cachetools/__init__.py line 686",
+    "test_contract_rr_cache_12": "cachetools/func.py line 106",
+    "test_contract_lfu_cache_09": "cachetools/func.py line 61",
+    "test_contract_cached_08": "cachetools/__init__.py line 686"
+   },
+   "collection": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 2,
+   "stats": {
+    "targets": [
+     "map-ref:cachetools.Cache(maxsize=100):None",
+     "map-cons:cachetools.Cache(maxsize=3):None",
+     "map-ref:cachetools.FIFOCache(maxsize=100):None",
+     "map-cons:cachetools.FIFOCache(maxsize=3):None",
+     "map-ref:cachetools.LFUCache(maxsize=100):None",
+     "map-cons:cachetools.LFUCache(maxsize=3):None",
+     "map-ref:cachetools.LRUCache(maxsize=100):None",
+     "map-cons:cachetools.LRUCache(maxsize=3):None",
+     "map-ref:cachetools.MRUCache(maxsize=100):None",
+     "map-cons:cachetools.MRUCache(maxsize=3):None",
+     "map-ref:cachetools.RRCache(maxsize=100):None",
+     "map-cons:cachetools.RRCache(maxsize=3):None",
+     "map-ref:cachetools.TLRUCache(maxsize=100, ttu=_far, timer=clock):None",
+     "map-cons:cachetools.TLRUCache(maxsize=3, ttu=_far, timer=clock):None",
+     "map-ref:cachetools.TTLCache(maxsize=100, ttl=10, timer=clock):None",
+     "map-cons:cachetools.TTLCache(maxsize=3, ttl=10, timer=clock):None",
+     "memo:cachetools.cached({}, info=True)(_f)",
+     "memo:cachetools.func.fifo_cache(_f)",
+     "memo:cachetools.func.fifo_cache()(_f)",
+     "memo:cachetools.func.fifo_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.fifo_cache(typed=True)(_f)",
+     "memo:cachetools.func.lfu_cache(_f)",
+     "memo:cachetools.func.lfu_cache()(_f)",
+     "memo:cachetools.func.lfu_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lfu_cache(typed=True)(_f)",
+     "memo:cachetools.func.lru_cache(_f)",
+     "memo:cachetools.func.lru_cache()(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=2)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=3)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lru_cache(typed=True)(_f)",
+     "memo:cachetools.func.mru_cache(_f)",
+     "memo:cachetools.func.mru_cache()(_f)",
+     "memo:cachetools.func.mru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.mru_cache(typed=True)(_f)",
+     "memo:cachetools.func.rr_cache(_f)",
+     "memo:cachetools.func.rr_cache()(_f)",
+     "memo:cachetools.func.rr_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.rr_cache(typed=True)(_f)",
+     "memo:cachetools.func.ttl_cache(_f)",
+     "memo:cachetools.func.ttl_cache()(_f)",
+     "memo:cachetools.func.ttl_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.ttl_cache(typed=True)(_f)",
+     "hash:cachetools.keys.hashkey",
+     "hash:cachetools.keys.methodkey",
+     "hash:cachetools.keys.typedkey",
+     "hash:cachetools.keys.typedmethodkey"
+    ],
+    "programs": 183350,
+    "found": {}
+   },
+   "labels": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 3,
+   "stats": {
+    "targets": [
+     "map-ref:cachetools.Cache(maxsize=100):None",
+     "map-cons:cachetools.Cache(maxsize=3):None",
+     "map-ref:cachetools.FIFOCache(maxsize=100):None",
+     "map-cons:cachetools.FIFOCache(maxsize=3):None",
+     "map-ref:cachetools.LFUCache(maxsize=100):None",
+     "map-cons:cachetools.LFUCache(maxsize=3):None",
+     "map-ref:cachetools.LRUCache(maxsize=100):None",
+     "map-cons:cachetools.LRUCache(maxsize=3):None",
+     "map-ref:cachetools.MRUCache(maxsize=100):None",
+     "map-cons:cachetools.MRUCache(maxsize=3):None",
+     "map-ref:cachetools.RRCache(maxsize=100):None",
+     "map-cons:cachetools.RRCache(maxsize=3):None",
+     "map-ref:cachetools.TLRUCache(maxsize=100, ttu=_far, timer=clock):None",
+     "map-cons:cachetools.TLRUCache(maxsize=3, ttu=_far, timer=clock):None",
+     "map-ref:cachetools.TTLCache(maxsize=100, ttl=10, timer=clock):None",
+     "map-cons:cachetools.TTLCache(maxsize=3, ttl=10, timer=clock):None",
+     "memo:cachetools.cached({}, info=True)(_f)",
+     "memo:cachetools.func.fifo_cache(_f)",
+     "memo:cachetools.func.fifo_cache()(_f)",
+     "memo:cachetools.func.fifo_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.fifo_cache(typed=True)(_f)",
+     "memo:cachetools.func.lfu_cache(_f)",
+     "memo:cachetools.func.lfu_cache()(_f)",
+     "memo:cachetools.func.lfu_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lfu_cache(typed=True)(_f)",
+     "memo:cachetools.func.lru_cache(_f)",
+     "memo:cachetools.func.lru_cache()(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=2)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=3)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lru_cache(typed=True)(_f)",
+     "memo:cachetools.func.mru_cache(_f)",
+     "memo:cachetools.func.mru_cache()(_f)",
+     "memo:cachetools.func.mru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.mru_cache(typed=True)(_f)",
+     "memo:cachetools.func.rr_cache(_f)",
+     "memo:cachetools.func.rr_cache()(_f)",
+     "memo:cachetools.func.rr_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.rr_cache(typed=True)(_f)",
+     "memo:cachetools.func.ttl_cache(_f)",
+     "memo:cachetools.func.ttl_cache()(_f)",
+     "memo:cachetools.func.ttl_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.ttl_cache(typed=True)(_f)",
+     "hash:cachetools.keys.hashkey",
+     "hash:cachetools.keys.methodkey",
+     "hash:cachetools.keys.typedkey",
+     "hash:cachetools.keys.typedmethodkey"
+    ],
+    "programs": 181540,
+    "found": {}
+   },
+   "labels": []
+  },
+  {
+   "tag": "contracts",
+   "seed": 4,
+   "stats": {
+    "targets": [
+     "map-ref:cachetools.Cache(maxsize=100):None",
+     "map-cons:cachetools.Cache(maxsize=3):None",
+     "map-ref:cachetools.FIFOCache(maxsize=100):None",
+     "map-cons:cachetools.FIFOCache(maxsize=3):None",
+     "map-ref:cachetools.LFUCache(maxsize=100):None",
+     "map-cons:cachetools.LFUCache(maxsize=3):None",
+     "map-ref:cachetools.LRUCache(maxsize=100):None",
+     "map-cons:cachetools.LRUCache(maxsize=3):None",
+     "map-ref:cachetools.MRUCache(maxsize=100):None",
+     "map-cons:cachetools.MRUCache(maxsize=3):None",
+     "map-ref:cachetools.RRCache(maxsize=100):None",
+     "map-cons:cachetools.RRCache(maxsize=3):None",
+     "map-ref:cachetools.TLRUCache(maxsize=100, ttu=_far, timer=clock):None",
+     "map-cons:cachetools.TLRUCache(maxsize=3, ttu=_far, timer=clock):None",
+     "map-ref:cachetools.TTLCache(maxsize=100, ttl=10, timer=clock):None",
+     "map-cons:cachetools.TTLCache(maxsize=3, ttl=10, timer=clock):None",
+     "memo:cachetools.cached({}, info=True)(_f)",
+     "memo:cachetools.func.fifo_cache(_f)",
+     "memo:cachetools.func.fifo_cache()(_f)",
+     "memo:cachetools.func.fifo_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.fifo_cache(typed=True)(_f)",
+     "memo:cachetools.func.lfu_cache(_f)",
+     "memo:cachetools.func.lfu_cache()(_f)",
+     "memo:cachetools.func.lfu_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lfu_cache(typed=True)(_f)",
+     "memo:cachetools.func.lru_cache(_f)",
+     "memo:cachetools.func.lru_cache()(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=2)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=3)(_f)",
+     "memo:cachetools.func.lru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.lru_cache(typed=True)(_f)",
+     "memo:cachetools.func.mru_cache(_f)",
+     "memo:cachetools.func.mru_cache()(_f)",
+     "memo:cachetools.func.mru_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.mru_cache(typed=True)(_f)",
+     "memo:cachetools.func.rr_cache(_f)",
+     "memo:cachetools.func.rr_cache()(_f)",
+     "memo:cachetools.func.rr_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.rr_cache(typed=True)(_f)",
+     "memo:cachetools.func.ttl_cache(_f)",
+     "memo:cachetools.func.ttl_cache()(_f)",
+     "memo:cachetools.func.ttl_cache(maxsize=None)(_f)",
+     "memo:cachetools.func.ttl_cache(typed=True)(_f)",
+     "hash:cachetools.keys.hashkey",
+     "hash:cachetools.keys.methodkey",
+     "hash:cachetools.keys.typedkey",
+     "hash:cachetools.keys.typedmethodkey"
+    ],
+    "programs": 177470,
+    "found": {}
+   },
+   "labels": []
+  },
+  {
+   "tag": "units",
+   "units": [
+    [
+     "u08_cachetools_ttlcache",
+     40.5,
+     18
+    ],
+    [
+     "u13_func_funcs",
+     39.0,
+     28
+    ],
+    [
+     "u09_cachetools_tlrucache",
+     32.5,
+     22
+    ],
+    [
+     "u01_cachetools_cache",
+     25.5,
+     17
+    ],
+    [
+     "u10_cachetools_funcs",
+     17.5,
+     15
+    ],
+    [
+     "u03_cachetools_lfucache",
+     9.5,
+     5
+    ],
+    [
+     "u05_cachetools_mrucache",
+     7.5,
+     3
+    ],
+    [
+     "u11_cachetools_funcs",
+     7.5,
+     5
+    ],
+    [
+     "u04_cachetools_lrucache",
+     6.5,
+     2
+    ],
+    [
+     "u07_cachetools__timedcache",
+     6.0,
+     0
+    ],
+    [
+     "u02_cachetools_fifocache",
+     5.0,
+     1
+    ],
+    [
+     "u15_keys_funcs",
+     5.0,
+     3
+    ],
+    [
+     "u00_cachetools__defaultsize",
+     4.5,
+     1
+    ],
+    [
+     "u06_cachetools_rrcache",
+     4.5,
+     1
+    ],
+    [
+     "u12_func__unboundttlcache",
+     1.0,
+     0
+    ],
+    [
+     "u14_keys__hashedtuple",
+     1.0,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "assembled",
+   "files": [
+    "test_contracts_1.py"
+   ],
+   "tests": 8
+  }
+ ]
+}

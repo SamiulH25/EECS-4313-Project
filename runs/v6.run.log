@@ -1,0 +1,24 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+cachetools: Submitted  calls=58  tokens=387703  cost=$0.0375  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u03_cachetools_lfucache_r3.py', 'test_u08_cachetools_ttlcache_r3.py', 'test_u09_cachetools_tlrucache_r2.py', 'test_u09_cachetools_tlrucache_r3.py', 'test_u12_func__unboundttlcache_r1.py']
+sortedcontainers: Submitted  calls=50  tokens=408905  cost=$0.0378  files=['conftest.py', 'test_docs.py', 'test_u08_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r1.py']
+Done. 2 projects, 796608 tokens, $0.0753.

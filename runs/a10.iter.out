@@ -1,0 +1,16 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 502: {"error":{"message":"Provider returned error","code":502,"metadata":{"raw":"{\"code\":50507,\"message\":\"Request failed: Unknown error.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=54  tokens=390665  cost=$0.0402  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_lfu_counter_reset.py', 'test_u03_lfu_setitem_bug.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 502: {"error":{"message":"Provider returned error","code":502,"metadata":{"raw":"{\"code\":50507,\"message\":\"Request failed: Unknown error.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+sortedcontainers: Submitted  calls=52  tokens=392077  cost=$0.0402  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py', 'test_u11_delitem_1.py', 'test_u18_discard_bug.py', 'test_u18_remove_bug.py']
+Done. 2 projects, 782742 tokens, $0.0804.
+cachetools: found 16/20 bugs, 0 false alarms, 27/27 valid tests, score 16.0
+sortedcontainers: found 16/20 bugs, 0 false alarms, 58/58 valid tests, score 16.0
+Total: 32/40 bugs found (rate 0.8), 0 false alarms, score 32.0. Saved to /home/user/EECS-4313-Project/runs/a10/evaluation.json

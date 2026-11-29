@@ -1,0 +1,11 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+sortedcontainers: Submitted  calls=40  tokens=435187  cost=$0.0518  files=['conftest.py', 'test_contracts_1.py', 'test_docs.py', 'test_u08_sortedlist_sortedlist_r2.py', 'test_u08_sortedlist_sortedlist_r3.py', 'test_u09_sortedlist_sortedlist_r2.py', 'test_u14_sortedlist_sortedlist_r2.py', 'test_u16_sortedlist_sortedlist_r2.py', 'test_u18_sortedlist_sortedkeylist_r1.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: Response ended prematurely.
+cachetools: Submitted  calls=43  tokens=401321  cost=$0.0498  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u03_cachetools_lfucache_r3.py', 'test_u08_cachetools_ttlcache_r3.py', 'test_u09_cachetools_tlrucache_r1.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u10_cachetools_funcs_r3.py']
+Done. 2 projects, 836508 tokens, $0.1015.
+cachetools: found 14/20 bugs, 0 false alarms, 56/56 valid tests, score 14.0
+sortedcontainers: found 16/20 bugs, 5 false alarms, 48/53 valid tests, score 13.5
+Total: 30/40 bugs found (rate 0.75), 5 false alarms, score 27.5. Saved to /home/user/EECS-4313-Project/runs/v11-loop/evaluation.json

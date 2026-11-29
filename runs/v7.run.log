@@ -1,0 +1,3 @@
+cachetools: Submitted  calls=58  tokens=400151  cost=$0.0363  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u08_cachetools_ttlcache_r1.py', 'test_u08_cachetools_ttlcache_r2.py', 'test_u09_cachetools_tlrucache_r1.py', 'test_u10_cachetools_funcs_r2.py']
+sortedcontainers: Submitted  calls=45  tokens=379468  cost=$0.0281  files=['conftest.py', 'test_docs.py', 'test_u07_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u16_sortedlist_sortedlist_r1.py', 'test_u18_sortedlist_sortedkeylist_r1.py', 'test_u21_sortedlist_sortedkeylist_r1.py']
+Done. 2 projects, 779619 tokens, $0.0645.

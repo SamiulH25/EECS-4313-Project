@@ -1,0 +1,4 @@
+cachetools: Submitted  calls=57  tokens=391367  cost=$0.0398  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_lfucache_1.py', 'test_u03_lfucache_2.py', 'test_u05_lfu_2.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+sortedcontainers: Submitted  calls=48  tokens=389841  cost=$0.0401  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py', 'test_u18_sortedlist_sortedkeylist_1.py', 'test_u21_sortedlist_sortedkeylist_2.py', 'test_u22_sortedlist_sortedkeylist_1.py']
+Done. 2 projects, 781208 tokens, $0.0798.

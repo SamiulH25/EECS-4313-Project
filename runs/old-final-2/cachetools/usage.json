@@ -1,0 +1,24 @@
+{
+  "project": "cachetools",
+  "exit_status": "Submitted",
+  "seconds": 4009,
+  "model_calls": 49,
+  "prompt_tokens": 204549,
+  "completion_tokens": 198101,
+  "total_tokens": 402650,
+  "token_limit": 400000,
+  "cost_usd": 0.05017,
+  "test_files": [
+    "conftest.py",
+    "test_u03_cachetools_lfucache_r1.py",
+    "test_u03_cachetools_lfucache_r2.py",
+    "test_u08_cachetools_ttlcache_r3.py",
+    "test_u09_cachetools_tlrucache_r1.py",
+    "test_u09_cachetools_tlrucache_r3.py",
+    "test_u10_cachetools_funcs_r1.py",
+    "test_u10_cachetools_funcs_r2.py",
+    "test_u11_cachetools_funcs_r1.py",
+    "test_u12_func__unboundttlcache_r2.py",
+    "test_u13_func_funcs_r1.py"
+  ]
+}

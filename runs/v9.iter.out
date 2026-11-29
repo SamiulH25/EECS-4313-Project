@@ -1,0 +1,13 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+cachetools: Submitted  calls=55  tokens=402905  cost=$0.0381  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u09_cachetools_tlrucache_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u10_cachetools_funcs_r3.py', 'test_u12_func__unboundttlcache_r1.py']
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+Retrying <unknown> in 4 seconds as it raised OpenRouterRateLimitError: Rate limit exceeded.
+sortedcontainers: Submitted  calls=47  tokens=385086  cost=$0.0362  files=['conftest.py', 'test_docs.py', 'test_u07_sortedlist_sortedlist_r1.py', 'test_u08_sortedlist_sortedlist_r1.py', 'test_u10_sortedlist_sortedlist_r2.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r2.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r1.py', 'test_u16_sortedlist_sortedlist_r2.py', 'test_u18_sortedlist_sortedkeylist_r2.py', 'test_u24_sortedset_sortedset_r1.py', 'test_u25_sortedset_sortedset_r1.py']
+Done. 2 projects, 787991 tokens, $0.0743.
+cachetools: found 5/20 bugs, 4 false alarms, 13/17 valid tests, score 3.0
+sortedcontainers: found 20/20 bugs, 0 false alarms, 33/33 valid tests, score 20.0
+Total: 25/40 bugs found (rate 0.625), 4 false alarms, score 23.0. Saved to /home/user/EECS-4313-Project/runs/v9/evaluation.json

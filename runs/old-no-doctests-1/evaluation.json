@@ -1,0 +1,58 @@
+{
+  "run": "no-doctests-1",
+  "bugs": 40,
+  "bugs_found": 14,
+  "false_alarms": 2,
+  "detection_rate": 0.35,
+  "score": 13.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 17,
+      "valid_tests": 16,
+      "false_alarms": 1,
+      "false_alarm_tests": [
+        "tests_new/test_u09_cachetools_tlrucache_r2.py::test_expire_with_none_time"
+      ],
+      "bugs_found": 4,
+      "found": [
+        "__init__-581-4381440f",
+        "__init__-181-efd2101d",
+        "__init__-416-26ae3e21",
+        "__init__-686-c06d53e8"
+      ],
+      "detection_rate": 0.2,
+      "score": 3.5
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 25,
+      "valid_tests": 24,
+      "false_alarms": 1,
+      "false_alarm_tests": [
+        "tests_new/test_u13_sortedlist_sortedlist_r1.py::test_len_agrees_with_sum_count"
+      ],
+      "bugs_found": 10,
+      "found": [
+        "sortedlist-411-908d90ba",
+        "sortedlist-1943-281a9af4",
+        "sortedlist-1422-e3c20c9c",
+        "sortedset-209-e1cd3889",
+        "sortedlist-2226-a8ee6781",
+        "sortedlist-1253-a2aae0c6",
+        "sortedlist-789-eb6b3530",
+        "sortedset-400-0ae45178",
+        "sortedlist-379-f462d251",
+        "sortedlist-1187-1e9807de"
+      ],
+      "detection_rate": 0.5,
+      "score": 9.5
+    }
+  ]
+}

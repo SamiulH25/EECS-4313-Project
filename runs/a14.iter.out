@@ -1,0 +1,6 @@
+cachetools: Submitted  calls=54  tokens=393856  cost=$0.0405  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u09_tlrucache_1.py']
+sortedcontainers: Submitted  calls=56  tokens=395883  cost=$0.0404  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py', 'test_u11_delitem_getitem_1.py']
+Done. 2 projects, 789739 tokens, $0.0809.
+cachetools: found 20/20 bugs, 0 false alarms, 41/41 valid tests, score 20.0
+sortedcontainers: found 18/20 bugs, 0 false alarms, 63/63 valid tests, score 18.0
+Total: 38/40 bugs found (rate 0.95), 0 false alarms, score 38.0. Saved to /home/user/EECS-4313-Project/runs/a14/evaluation.json

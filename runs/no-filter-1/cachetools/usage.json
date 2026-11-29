@@ -1,0 +1,24 @@
+{
+  "project": "cachetools",
+  "exit_status": "Submitted",
+  "seconds": 1635,
+  "model_calls": 58,
+  "prompt_tokens": 375844,
+  "completion_tokens": 18332,
+  "total_tokens": 394176,
+  "token_limit": 400000,
+  "cost_usd": 0.040334,
+  "test_files": [
+    "conftest.py",
+    "test_contracts_1.py",
+    "test_contracts_2.py",
+    "test_contracts_3.py",
+    "test_contracts_4.py",
+    "test_u01_cache_1.py",
+    "test_u07_lru_1.py",
+    "test_u09_tlrucache_boundary.py",
+    "test_u09_tlrucache_bug.py",
+    "test_u13_func_callable_2.py",
+    "test_u13_func_callable_maxsize.py"
+  ]
+}

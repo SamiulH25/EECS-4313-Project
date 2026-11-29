@@ -1,0 +1,17 @@
+{
+  "project": "cachetools",
+  "exit_status": "Submitted",
+  "seconds": 2021,
+  "model_calls": 33,
+  "prompt_tokens": 374652,
+  "completion_tokens": 24267,
+  "total_tokens": 398919,
+  "token_limit": 400000,
+  "cost_usd": 0.041105,
+  "test_files": [
+    "conftest.py",
+    "test_contracts_1.py",
+    "test_contracts_long.py",
+    "test_u13_func_funcs_2.py"
+  ]
+}

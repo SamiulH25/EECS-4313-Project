@@ -1,0 +1,6 @@
+sortedcontainers: Submitted  calls=40  tokens=404004  cost=$0.0478  files=['conftest.py', 'test_u08_sortedlist_sortedlist_r1.py', 'test_u09_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u13_sortedlist_sortedlist_r1.py', 'test_u15_sortedlist_sortedlist_r1.py', 'test_u18_sortedlist_sortedkeylist_r1.py', 'test_u20_sortedlist_sortedkeylist_r1.py', 'test_u24_sortedset_sortedset_r1.py', 'test_u25_sortedset_sortedset_r1.py', 'test_u27_sortedset_sortedset_r1.py']
+cachetools: Submitted  calls=46  tokens=384157  cost=$0.0477  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u08_cachetools_ttlcache_r1.py', 'test_u09_cachetools_tlrucache_r1.py', 'test_u09_cachetools_tlrucache_r2.py', 'test_u10_cachetools_funcs_r1.py', 'test_u10_cachetools_funcs_r2.py', 'test_u12_func__unboundttlcache_r1.py']
+Done. 2 projects, 788161 tokens, $0.0955.
+cachetools: found 4/20 bugs, 1 false alarms, 16/17 valid tests, score 3.5
+sortedcontainers: found 10/20 bugs, 1 false alarms, 24/25 valid tests, score 9.5
+Total: 14/40 bugs found (rate 0.35), 2 false alarms, score 13.0. Saved to /home/user/EECS-4313-Project/runs/no-doctests-1/evaluation.json

@@ -1,0 +1,27 @@
+{
+ "project": "cachetools",
+ "bugs": 20,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 17,
+ "valid_tests": 17,
+ "false_alarms": 0,
+ "false_alarm_tests": [],
+ "bugs_found": 12,
+ "found": [
+  "func-61-577d5c5d",
+  "__init__-574-2c9defcb",
+  "__init__-581-4381440f",
+  "func-106-548ffabe",
+  "func-92-d8aaf991",
+  "__init__-441-60f9fa4c",
+  "func-75-4bdd90c1",
+  "func-119-5ef15507",
+  "func-47-44b07a8a",
+  "__init__-546-1f452b90",
+  "__init__-416-26ae3e21",
+  "__init__-686-c06d53e8"
+ ],
+ "detection_rate": 0.6,
+ "score": 12.0
+}

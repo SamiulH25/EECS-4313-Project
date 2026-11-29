@@ -1,0 +1,20 @@
+{
+ "project": "cachetools",
+ "bugs": 20,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 6,
+ "valid_tests": 4,
+ "false_alarms": 2,
+ "false_alarm_tests": [
+  "tests_new/test_u09_cachetools_tlrucache_r2.py::test_contains_and_getitem_consistency_at_expiry_boundary",
+  "tests_new/test_u09_cachetools_tlrucache_r2.py::test_setitem_expiration_boundary_exact_time_not_skipped"
+ ],
+ "bugs_found": 2,
+ "found": [
+  "__init__-181-efd2101d",
+  "__init__-594-69b2d30b"
+ ],
+ "detection_rate": 0.1,
+ "score": 1.0
+}

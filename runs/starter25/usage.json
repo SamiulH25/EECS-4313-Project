@@ -1,0 +1,35 @@
+{
+  "run": "starter25",
+  "student": "/home/user/EECS-4313-Project/student",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 92,
+      "model_calls": 29,
+      "prompt_tokens": 409228,
+      "completion_tokens": 5583,
+      "total_tokens": 414811,
+      "token_limit": 400000,
+      "cost_usd": 0.032094,
+      "test_files": []
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 122,
+      "model_calls": 34,
+      "prompt_tokens": 401220,
+      "completion_tokens": 4290,
+      "total_tokens": 405510,
+      "token_limit": 400000,
+      "cost_usd": 0.031363,
+      "test_files": [
+        "test_sorteddict_popitem.py",
+        "test_sortedlist_methods.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.063457,
+  "total_tokens": 820321
+}

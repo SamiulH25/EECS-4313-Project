@@ -1,0 +1,5 @@
+This is mini-swe-agent version 2.4.6.
+Check the v2 migration guide at https://klieret.short.gy/mini-v2-migration
+Loading global config from '/root/.config/mini-swe-agent/.env'
+sortedcontainers: found 16/20 ['sortedlist-2047-6a756dd1', 'sortedlist-1665-5b2d934b', 'sorteddict-483-5f5d56d1', 'sortedlist-411-908d90ba', 'sortedlist-1946-a9b457f5', 'sortedlist-1992-14ae0870', 'sortedlist-1943-281a9af4', 'sortedlist-1422-e3c20c9c', 'sortedset-209-e1cd3889', 'sortedlist-2226-a8ee6781', 'sortedlist-1253-a2aae0c6', 'sortedlist-1664-a1fbf26e', 'sortedlist-789-eb6b3530', 'sortedlist-379-f462d251', 'sorteddict-447-a81e8156', 'sortedlist-1187-1e9807de'], false alarms 0, valid 14/14, score 16.0
+TOTAL found 16/20, FA 0, score 16.0

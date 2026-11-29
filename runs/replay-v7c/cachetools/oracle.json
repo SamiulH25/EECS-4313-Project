@@ -1,0 +1,76 @@
+{
+ "valid": 461,
+ "tests": 792,
+ "bugs": {
+  "func-61-577d5c5d": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-574-2c9defcb": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-581-4381440f": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-664-bb4d8d66": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-181-efd2101d": [
+   "KEPT tests_new/test_u03_cachetools_lfucache_r1.py::TestLFUPopitem::test_popitem_returns_least_frequently_used",
+   "KEPT tests_new/test_u03_cachetools_lfucache_r1.py::TestLFUBoundaryConditions::test_eviction_order_with_different_frequencies",
+   "KEPT tests_new/test_u03_cachetools_lfucache_r2.py::TestPopitemLeastFrequentlyUsed::test_popitem_returns_least_used_of_two",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "func-106-548ffabe": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-848-afcec03f": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "func-92-d8aaf991": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-594-69b2d30b": [
+   "KEPT tests_new/test_u09_cachetools_tlrucache_r1.py::test_expire_with_none_time",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-675-f0be1827": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-441-60f9fa4c": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement"
+  ],
+  "func-75-4bdd90c1": [],
+  "func-119-5ef15507": [],
+  "__init__-555-9156bb1d": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "func-47-44b07a8a": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-670-78a2b942": [
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_ints_model_agreement",
+   "drop tests_new/test_u15_keys_funcs_r2.py::test_hashkey_random_kwargs_model_agreement"
+  ],
+  "__init__-823-caf42b63": [],
+  "__init__-546-1f452b90": [],
+  "__init__-416-26ae3e21": [
+   "KEPT tests_new/test_u08_cachetools_ttlcache_r1.py::TestTTLCacheHypothesis::test_contains_getitem_consistency",
+   "KEPT tests_new/test_u08_cachetools_ttlcache_r2.py::test_getitem_at_exact_expiry_boundary",
+   "KEPT tests_new/test_u08_cachetools_ttlcache_r3.py::test_differential_contains_vs_getitem_random"
+  ],
+  "__init__-686-c06d53e8": [
+   "KEPT tests_new/test_u10_cachetools_funcs_r2.py::TestCachedRiskPoints::test_miss_count_increments_on_keyerror",
+   "KEPT tests_new/test_u10_cachetools_funcs_r3.py::test_hit_count_stays_same_on_cache_hit"
+  ]
+ }
+}

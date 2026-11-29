@@ -1,0 +1,1085 @@
+{
+ "calls": [
+  {
+   "tag": "doctests",
+   "mined": 10,
+   "ran": 10,
+   "failing": 6,
+   "kept": [],
+   "collection": []
+  },
+  {
+   "tag": "units",
+   "units": [
+    [
+     "u09_cachetools_tlrucache",
+     27.5,
+     21
+    ],
+    [
+     "u13_func_funcs",
+     25.0,
+     22
+    ],
+    [
+     "u01_cachetools_cache",
+     24.5,
+     16
+    ],
+    [
+     "u08_cachetools_ttlcache",
+     20.5,
+     14
+    ],
+    [
+     "u10_cachetools_funcs",
+     11.5,
+     9
+    ],
+    [
+     "u03_cachetools_lfucache",
+     8.5,
+     4
+    ],
+    [
+     "u05_cachetools_mrucache",
+     7.5,
+     3
+    ],
+    [
+     "u11_cachetools_funcs",
+     7.5,
+     5
+    ],
+    [
+     "u04_cachetools_lrucache",
+     6.5,
+     2
+    ],
+    [
+     "u07_cachetools__timedcache",
+     6.0,
+     0
+    ],
+    [
+     "u02_cachetools_fifocache",
+     5.0,
+     1
+    ],
+    [
+     "u15_keys_funcs",
+     5.0,
+     3
+    ],
+    [
+     "u00_cachetools__defaultsize",
+     4.5,
+     1
+    ],
+    [
+     "u06_cachetools_rrcache",
+     4.5,
+     1
+    ],
+    [
+     "u12_func__unboundttlcache",
+     1.0,
+     0
+    ],
+    [
+     "u14_keys__hashedtuple",
+     1.0,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r1.py",
+   "tests": 12,
+   "passed": 7,
+   "failing": 5,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u01_cachetools_cache_r1.py",
+   "tests": 18,
+   "passed": 16,
+   "failing": 2,
+   "candidates": [
+    "test_setitem_larger_value_evicts_older"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r1.py",
+   "tests": 10,
+   "passed": 3,
+   "failing": 7,
+   "candidates": [
+    "test_multiple_items_expiry_order",
+    "test_contains_vs_getitem_difference",
+    "test_setitem_updates_expiration",
+    "test_iter_at_expiry_boundary",
+    "test_expire_exact_boundary",
+    "test_lru_order_on_access"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_cachetools_funcs_r1.py",
+   "tests": 12,
+   "passed": 2,
+   "failing": 10,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_cachetools_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_cachetools_lfucache_r1.py",
+   "tests": 22,
+   "passed": 6,
+   "failing": 16,
+   "candidates": [
+    "test_lfu_random_sequence_strings",
+    "test_delitem_nonexistent_raises_keyerror",
+    "test_eviction_with_repeated_accesses",
+    "test_eviction_preserves_higher_frequency_items",
+    "test_setitem_exceeds_capacity_evicts",
+    "test_eviction_based_on_frequency_not_recency",
+    "test_lfu_random_sequence_ints"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_cachetools_mrucache_r1.py",
+   "tests": 27,
+   "passed": 14,
+   "failing": 13,
+   "candidates": [
+    "test_eviction_order_determinism[2]",
+    "test_reference_model_roundtrip_small",
+    "test_popitem_returns_mru_pair",
+    "test_eviction_order_determinism[1]",
+    "test_reference_model_random_sequence",
+    "test_update_moves_to_front",
+    "test_getitem_does_not_change_order_when_not_in_cache",
+    "test_popitem_removes_from_cache",
+    "test_evict_with_access",
+    "test_init_with_getsizeof",
+    "test_deterministic_sequence[1]",
+    "test_setitem_updates_order"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u01_cachetools_cache_r1.py",
+   "notes": [
+    "1 failing, 20 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u01_cachetools_cache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_cachetools_funcs_r1.py",
+   "tests": 17,
+   "passed": 11,
+   "failing": 6,
+   "candidates": [
+    "test_cache_replacement_on_full",
+    "test_default_key_function_used",
+    "test_random_operations_match_reference",
+    "test_methodkey_ignores_self"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u03_cachetools_lfucache_r1.py",
+   "notes": [
+    "7 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_cachetools_lfucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_cachetools_mrucache_r1.py",
+   "notes": [
+    "12 failing, 31 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_cachetools_mrucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_cachetools_fifocache_r1.py",
+   "tests": 25,
+   "passed": 16,
+   "failing": 9,
+   "candidates": [
+    "test_fifo_random_operations",
+    "test_setitem_update_existing",
+    "test_popitem_with_getsizeof",
+    "test_popitem_removes_item",
+    "test_popitem_updates_order",
+    "test_repeated_access_does_not_affect_fifo",
+    "test_setitem_with_getsizeof",
+    "test_init_default_getsizeof",
+    "test_many_items_then_pop_all"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_cachetools_funcs_r1.py",
+   "notes": [
+    "4 failing, 31 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_cachetools_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u04_cachetools_lrucache_r1.py",
+   "tests": 15,
+   "passed": 10,
+   "failing": 5,
+   "candidates": [
+    "test_many_operations_consistency",
+    "test_getitem_updates_access_order",
+    "test_setitem_update_existing",
+    "test_differential_random_ops",
+    "test_setitem_with_getsizeof"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_keys_funcs_r1.py",
+   "tests": 15,
+   "passed": 14,
+   "failing": 1,
+   "candidates": [
+    "test_typedkey_full_signature_consistency"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_keys_funcs_r1.py",
+   "notes": [
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_keys_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_cachetools_fifocache_r1.py",
+   "notes": [
+    "9 failing, 27 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_cachetools_fifocache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u00_cachetools__defaultsize_r1.py",
+   "tests": 25,
+   "passed": 20,
+   "failing": 5,
+   "candidates": [
+    "test_sequence_of_operations"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r1.py",
+   "notes": [
+    "6 failing, 58 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u08_cachetools_ttlcache_r1.py::test_contains_vs_getitem_difference": [
+     "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)"
+    ],
+    "_cand/test_u08_cachetools_ttlcache_r1.py::test_expire_exact_boundary": [
+     "cachetools/__init__.py:11350:11377:(self.timer() <= link.expires)"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r1.py",
+   "kept": [
+    "test_contains_vs_getitem_difference",
+    "test_expire_exact_boundary"
+   ],
+   "located": {
+    "test_contains_vs_getitem_difference": "cachetools/__init__.py line 408",
+    "test_expire_exact_boundary": "cachetools/__init__.py line 408"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_keys__hashedtuple_r1.py",
+   "tests": 17,
+   "passed": 15,
+   "failing": 2,
+   "candidates": [
+    "test_hashedtuple_add_random_sequence"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_func__unboundttlcache_r1.py",
+   "tests": 23,
+   "passed": 3,
+   "failing": 20,
+   "candidates": [
+    "test_insertion_order_independence",
+    "test_init_with_default_timer",
+    "test_negative_ttl_behavior",
+    "test_maxsize_does_not_affect_cache_size",
+    "test_ttl_expiration_consistency",
+    "test_same_key_overwrites_preserves_ttl",
+    "test_single_item_insert",
+    "test_ttl_expiration",
+    "test_init_sets_maxsize_to_infinity",
+    "test_init_accepts_valid_ttl",
+    "test_clear_restores_empty_state",
+    "test_multiple_items_no_eviction",
+    "test_empty_cache_len",
+    "test_operations_agreement",
+    "test_exact_ttl_boundary",
+    "test_zero_ttl_immediate_expiry",
+    "test_init_accepts_float_ttl",
+    "test_init_accepts_zero_ttl",
+    "test_set_get_roundtrip",
+    "test_init_accepts_custom_timer"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u00_cachetools__defaultsize_r1.py",
+   "notes": [
+    "1 failing, 7 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u00_cachetools__defaultsize_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r2.py",
+   "tests": 16,
+   "passed": 14,
+   "failing": 2,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_keys__hashedtuple_r1.py",
+   "notes": [
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_keys__hashedtuple_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_func_funcs_r2.py",
+   "tests": 26,
+   "passed": 19,
+   "failing": 7,
+   "candidates": [
+    "test_fifo_cache_differential_with_reference",
+    "test_lru_cache_eviction_order",
+    "test_ttl_cache_with_fake_timer",
+    "test_lfu_cache_eviction_order",
+    "test_mru_cache_deprecation_warning",
+    "test_mru_cache_eviction_order",
+    "test_fifo_cache_eviction_order"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r2.py",
+   "tests": 12,
+   "passed": 5,
+   "failing": 7,
+   "candidates": [
+    "test_metamorphic_insertion_order_independence",
+    "test_contains_at_exact_expiry_boundary",
+    "test_iter_at_exact_expiry_boundary",
+    "test_multiple_sequential_expirations",
+    "test_expire_at_exact_boundary",
+    "test_delitem_with_expired_item"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u12_func__unboundttlcache_r1.py",
+   "notes": [
+    "20 failing, 8 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_func__unboundttlcache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_cachetools_funcs_r2.py",
+   "tests": 25,
+   "passed": 7,
+   "failing": 18,
+   "candidates": [
+    "test_value_too_large_in_dict",
+    "test_hit_miss_consistency",
+    "test_value_too_large_in_lru",
+    "test_sequence_of_calls",
+    "test_basic_functionality_random",
+    "test_locked_cache_prevents_race_conditions",
+    "test_locked_cache_tracks_hits_misses",
+    "test_cache_info_after_clear",
+    "test_hit_count_without_info[None]",
+    "test_hit_after_cache_fill[cache_type0]",
+    "test_hit_count_without_info[cache_type1]",
+    "test_cache_info_with_dict_cache",
+    "test_cache_info_with_lru_cache",
+    "test_hit_count_without_info[cache_type3]",
+    "test_hit_after_cache_fill[cache_type1]",
+    "test_hit_count_without_info[cache_type2]"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u04_cachetools_lrucache_r1.py",
+   "notes": [
+    "5 failing, 28 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u04_cachetools_lrucache_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_cachetools_lfucache_r2.py",
+   "tests": 14,
+   "passed": 8,
+   "failing": 6,
+   "candidates": [
+    "test_setitem_initial_count_is_one",
+    "test_eviction_removes_lowest_frequency_item",
+    "test_setitem_overwrites_preserves_frequency",
+    "test_full_capacity_with_access_pattern",
+    "test_popitem_returns_least_frequent",
+    "test_getitem_increases_counter"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u10_cachetools_funcs_r2.py",
+   "notes": [
+    "16 failing, 34 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u10_cachetools_funcs_r2.py::TestInfoMethod::test_cache_info_after_clear": [
+     "cachetools/__init__.py:20164:20165:(1)"
+    ],
+    "_cand/test_u10_cachetools_funcs_r2.py::TestInfoMethod::test_cache_info_with_dict_cache": [
+     "cachetools/__init__.py:20164:20165:(1)"
+    ],
+    "_cand/test_u10_cachetools_funcs_r2.py::TestInfoMethod::test_cache_info_with_lru_cache": [
+     "cachetools/__init__.py:20164:20165:(1)"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_cachetools_funcs_r2.py",
+   "kept": [
+    "test_cache_info_after_clear",
+    "test_cache_info_with_dict_cache"
+   ],
+   "located": {
+    "test_cache_info_after_clear": "cachetools/__init__.py line 686",
+    "test_cache_info_with_dict_cache": "cachetools/__init__.py line 686"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_cachetools_mrucache_r2.py",
+   "tests": 11,
+   "passed": 4,
+   "failing": 7,
+   "candidates": [
+    "test_setitem_with_same_key_moves_to_end",
+    "test_multiple_updates_move_to_end",
+    "test_popitem_returns_most_recently_used",
+    "test_delitem_removes_from_order"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u03_cachetools_lfucache_r2.py",
+   "notes": [
+    "6 failing, 36 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u03_cachetools_lfucache_r2.py::TestLFUCacheRiskPoints::test_setitem_initial_count_is_one": [
+     "cachetools/__init__.py:4698:4722:self.__counter[key] += 1"
+    ],
+    "_cand/test_u03_cachetools_lfucache_r2.py::TestLFUCacheRiskPoints::test_getitem_increases_counter": [
+     "cachetools/__init__.py:4698:4722:self.__counter[key] += 1"
+    ]
+   },
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_cachetools_lfucache_r2.py",
+   "kept": [
+    "test_getitem_increases_counter",
+    "test_setitem_initial_count_is_one"
+   ],
+   "located": {
+    "test_setitem_initial_count_is_one": "cachetools/__init__.py line 186",
+    "test_getitem_increases_counter": "cachetools/__init__.py line 186"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_cachetools_mrucache_r2.py",
+   "notes": [
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_cachetools_mrucache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_cachetools_funcs_r2.py",
+   "tests": 19,
+   "passed": 13,
+   "failing": 6,
+   "candidates": [
+    "test_multi_arg_different_combinations",
+    "test_none_cache_returns_method_result"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u04_cachetools_lrucache_r2.py",
+   "tests": 11,
+   "passed": 9,
+   "failing": 2,
+   "candidates": [
+    "test_many_insertions_and_deletions",
+    "test_boundary_maxsize_zero"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r2.py",
+   "notes": [
+    "5 failing, 48 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u08_cachetools_ttlcache_r2.py::test_delitem_with_expired_item": [
+     "cachetools/__init__.py:12426:12453:(self.timer() <= link.expires)"
+    ]
+   },
+   "baseline_passing": [
+    "_cand/test_u08_cachetools_ttlcache_r2.py::test_contains_at_exact_expiry_boundary"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r2.py",
+   "kept": [
+    "test_contains_at_exact_expiry_boundary",
+    "test_delitem_with_expired_item"
+   ],
+   "located": {
+    "test_contains_at_exact_expiry_boundary": "(earlier repair)",
+    "test_delitem_with_expired_item": "cachetools/__init__.py line 441"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_cachetools_funcs_r2.py",
+   "notes": [
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_cachetools_funcs_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_func_funcs_r2.py",
+   "notes": [
+    "7 failing, 86 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_func_funcs_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u04_cachetools_lrucache_r2.py",
+   "notes": [
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u04_cachetools_lrucache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_keys_funcs_r2.py",
+   "tests": 29,
+   "passed": 23,
+   "failing": 6,
+   "candidates": [
+    "test_kwargs_with_positional",
+    "test_kwargs_types_included",
+    "test_single_kwarg",
+    "test_mixed_positional_and_keyword",
+    "test_typedkey_empty_all",
+    "test_many_kwargs"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_cachetools_fifocache_r2.py",
+   "tests": 12,
+   "passed": 10,
+   "failing": 2,
+   "candidates": [
+    "test_stress_many_operations",
+    "test_set_same_key_multiple_times_position_at_end"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_cachetools__timedcache_r2.py",
+   "tests": 16,
+   "passed": 3,
+   "failing": 13,
+   "candidates": [
+    "test_currsize_with_expiration[5]",
+    "test_currsize_with_expiration[0]",
+    "test_empty_cache_operations",
+    "test_setdefault_creates_entry",
+    "test_timer_property",
+    "test_currsize_with_expiration[1]",
+    "test_timedcache_operations_differential",
+    "test_repr_with_timer"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_keys_funcs_r2.py",
+   "notes": [
+    "6 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_keys_funcs_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_cachetools_fifocache_r2.py",
+   "notes": [
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_cachetools_fifocache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u07_cachetools__timedcache_r2.py",
+   "notes": [
+    "8 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_cachetools__timedcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_keys__hashedtuple_r2.py",
+   "tests": 36,
+   "passed": 31,
+   "failing": 5,
+   "candidates": [
+    "test_radd_with_string",
+    "test_add_with_none_left",
+    "test_add_with_none_right",
+    "test_radd_with_int",
+    "test_radd_with_float"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u06_cachetools_rrcache_r2.py",
+   "tests": 18,
+   "passed": 14,
+   "failing": 4,
+   "candidates": [
+    "test_maxsize_zero",
+    "test_popitem_removes_item"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_func__unboundttlcache_r2.py",
+   "tests": 11,
+   "passed": 6,
+   "failing": 5,
+   "candidates": [
+    "test_cache_ttl_with_random_values",
+    "test_maxsize_property_returns_math_inf",
+    "test_maxsize_is_unbounded_for_any_ttl",
+    "test_cache_accepts_custom_timer_object"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_keys__hashedtuple_r2.py",
+   "notes": [
+    "5 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_keys__hashedtuple_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u06_cachetools_rrcache_r2.py",
+   "notes": [
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u06_cachetools_rrcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u12_func__unboundttlcache_r2.py",
+   "notes": [
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_func__unboundttlcache_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_cachetools_tlrucache_r3.py",
+   "tests": 15,
+   "passed": 9,
+   "failing": 6,
+   "candidates": [
+    "test_setitem_at_exact_expiration_boundary[True]",
+    "test_expire_returns_correct_items_with_custom_time",
+    "test_expire_cleanup_threshold",
+    "test_expire_with_exact_time_boundaries[after]"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_cachetools_ttlcache_r3.py",
+   "tests": 14,
+   "passed": 9,
+   "failing": 5,
+   "candidates": [
+    "test_iter_at_exact_expiry_boundary_includes_item",
+    "test_multiple_operations_maintain_expiry_consistency"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u01_cachetools_cache_r3.py",
+   "tests": 15,
+   "passed": 11,
+   "failing": 4,
+   "candidates": [
+    "test_remove_then_add_same_key",
+    "test_setitem_value_larger_than_maxsize_raises",
+    "test_many_inserts_random_values"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_cachetools_tlrucache_r3.py",
+   "notes": [
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_cachetools_tlrucache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_cachetools_ttlcache_r3.py",
+   "notes": [
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_cachetools_ttlcache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_cachetools_funcs_r3.py",
+   "tests": 15,
+   "passed": 11,
+   "failing": 4,
+   "candidates": [
+    "test_lambda_key_function"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u01_cachetools_cache_r3.py",
+   "notes": [
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u01_cachetools_cache_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u10_cachetools_funcs_r3.py",
+   "notes": [
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_cachetools_funcs_r3.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u00_cachetools__defaultsize_r2.py",
+   "tests": 29,
+   "passed": 19,
+   "failing": 10,
+   "candidates": [
+    "test_setitem_bool_true_rejected",
+    "test_pop_removes_key",
+    "test_pop_interleaved_operations",
+    "test_pop_returns_stored_value",
+    "test_pop_with_none_value_fails",
+    "test_pop_empty_cache_raises",
+    "test_pop_many_items"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u00_cachetools__defaultsize_r2.py",
+   "notes": [
+    "7 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u00_cachetools__defaultsize_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "assembled",
+   "files": [
+    "test_u03_cachetools_lfucache_r2.py",
+    "test_u08_cachetools_ttlcache_r1.py",
+    "test_u08_cachetools_ttlcache_r2.py",
+    "test_u10_cachetools_funcs_r2.py"
+   ],
+   "tests": 8
+  }
+ ]
+}

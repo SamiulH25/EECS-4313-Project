@@ -1,0 +1,14 @@
+{
+  "project": "sortedcontainers",
+  "exit_status": "Submitted",
+  "seconds": 356,
+  "model_calls": 30,
+  "prompt_tokens": 405688,
+  "completion_tokens": 11095,
+  "total_tokens": 416783,
+  "token_limit": 400000,
+  "cost_usd": 0.042233,
+  "test_files": [
+    "test_sortedlist_pop_negative.py"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "run": "starter",
+  "bugs": 40,
+  "bugs_found": 0,
+  "false_alarms": 4,
+  "detection_rate": 0.0,
+  "score": -2.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 13,
+      "valid_tests": 9,
+      "false_alarms": 4,
+      "false_alarm_tests": [
+        "tests_new/test_ttl_expiry.py::TTLCacheExpiryTest::test_expire_at_exact_time",
+        "tests_new/test_ttl_expiry.py::TTLCacheExpiryTest::test_getitem_at_expiry",
+        "tests_new/test_ttl_expiry.py::TTLCacheExpiryTest::test_iter_at_expiry",
+        "tests_new/test_ttl_expiry.py::TTLCacheExpiryTest::test_setitem_with_existing_key"
+      ],
+      "bugs_found": 0,
+      "found": [],
+      "detection_rate": 0.0,
+      "score": -2.0
+    },
+    {
+      "project": "sortedcontainers",
+      "bugs": 20,
+      "warnings": [
+        "no test files to measure"
+      ],
+      "rejected_files": {},
+      "tests": 0,
+      "valid_tests": 0,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 0,
+      "found": [],
+      "detection_rate": 0.0,
+      "score": 0.0
+    }
+  ]
+}

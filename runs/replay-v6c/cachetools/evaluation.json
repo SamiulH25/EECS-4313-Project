@@ -1,0 +1,18 @@
+{
+ "project": "cachetools",
+ "bugs": 20,
+ "warnings": [],
+ "rejected_files": {},
+ "tests": 10,
+ "valid_tests": 10,
+ "false_alarms": 0,
+ "false_alarm_tests": [],
+ "bugs_found": 3,
+ "found": [
+  "__init__-581-4381440f",
+  "__init__-181-efd2101d",
+  "__init__-416-26ae3e21"
+ ],
+ "detection_rate": 0.15,
+ "score": 3.0
+}

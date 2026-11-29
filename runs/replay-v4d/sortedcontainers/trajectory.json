@@ -1,0 +1,2513 @@
+{
+ "calls": [
+  {
+   "tag": "repair",
+   "file": "_cand/test_docs.py",
+   "notes": [
+    "106 guards",
+    "5 failing, 128 mutations on covered lines",
+    "deadline reached during mutation runs",
+    "106 guards",
+    "5 failing, 137 mutations on covered lines",
+    "106 guards",
+    "1 failing, 58 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_docs.py::test_doc_016_contains_01": [
+     "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)"
+    ],
+    "_cand/test_docs.py::test_doc_000_sortedcontainers_04": [
+     "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_docs.py::test_doc_025_count_01": [
+     "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_docs.py::test_doc_050_contains_01": [
+     "sortedcontainers/sortedset.py:6330:6352:(value in self._set)"
+    ],
+    "_cand/test_docs.py::test_doc_017_discard_03": [
+     "sortedcontainers/sortedlist.py:10988:10994:(not _maxes)"
+    ],
+    "_cand/test_docs.py::test_doc_052_delitem_04": [
+     "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))",
+     "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))",
+     "sortedcontainers/sortedlist.py:21785:21794:(step != 1)",
+     "sortedcontainers/sortedlist.py:21799:21811:(start > stop)",
+     "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)",
+     "sortedcontainers/sortedlist.py:21793:21794:(2)",
+     "sortedcontainers/sortedlist.py:21793:21794:(0)",
+     "sortedcontainers/sortedlist.py:21832:21842:(start != 0)",
+     "sortedcontainers/sortedlist.py:21841:21842:(1)",
+     "sortedcontainers/sortedlist.py:21841:21842:(-1)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_docs.py::test_doc_066_rst_04": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_019_delitem_04": "AssertionError: documented output differs\n--- expected ---\nSortedList(['d', 'e'])\n--- got ---\nSortedList([])\n",
+    "_cand/test_docs.py::test_doc_005_popitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('a', 1)\n",
+    "_cand/test_docs.py::test_doc_006_peekitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('b', 2)\n",
+    "_cand/test_docs.py::test_doc_016_contains_01": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_050_contains_01": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_000_sortedcontainers_04": "AssertionError: documented output differs\n--- expected ---\n1000000\n--- got ---\n0\n",
+    "_cand/test_docs.py::test_doc_052_delitem_04": "AssertionError: documented output differs\n--- expected ---\nSortedSet(['d', 'e'])\n--- got ---\nSortedSet([])\n",
+    "_cand/test_docs.py::test_doc_017_discard_03": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_025_count_01": "AssertionError: documented output differs\n--- expected ---\n3\n--- got ---\n0\n",
+    "_cand/test_docs.py::test_doc_005_popitem_02": "AssertionError: documented output differs\n--- expected ---\n('a', 1)\n--- got ---\n('b', 2)\n"
+   },
+   "guard_errors": {
+    "_cand/test_docs.py::test_doc_005_popitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('a', 1)\n",
+    "_cand/test_docs.py::test_doc_006_peekitem_01": "AssertionError: documented output differs\n--- expected ---\n('c', 3)\n--- got ---\n('b', 2)\n",
+    "_cand/test_docs.py::test_doc_016_contains_01": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_052_delitem_04": "AssertionError: documented output differs\n--- expected ---\nSortedSet(['d', 'e'])\n--- got ---\nSortedSet([])\n",
+    "_cand/test_docs.py::test_doc_017_discard_03": "AssertionError: documented output differs\n--- expected ---\nTrue\n--- got ---\nFalse\n",
+    "_cand/test_docs.py::test_doc_025_count_01": "AssertionError: documented output differs\n--- expected ---\n3\n--- got ---\n0\n",
+    "_cand/test_docs.py::test_doc_005_popitem_02": "AssertionError: documented output differs\n--- expected ---\n('a', 1)\n--- got ---\n('b', 2)\n"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedset.py:5328:5348:(not iterable is not None)": [
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_051_getitem_03",
+     "_cand/test_docs.py::test_doc_055_discard_03",
+     "_cand/test_docs.py::test_doc_053_add_04"
+    ],
+    "sortedcontainers/sortedset.py:5328:5348:(iterable is None)": [
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_051_getitem_03",
+     "_cand/test_docs.py::test_doc_055_discard_03",
+     "_cand/test_docs.py::test_doc_053_add_04"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:10283:10289:(not _maxes)": true,
+    "sortedcontainers/sortedlist.py:36019:36042:(not pos_left != len(_maxes))": true,
+    "sortedcontainers/sortedlist.py:36019:36042:(pos_left == len(_maxes))": true,
+    "sortedcontainers/sortedset.py:6330:6352:(value in self._set)": true,
+    "sortedcontainers/sortedlist.py:10988:10994:(not _maxes)": true,
+    "sortedcontainers/sortedlist.py:21785:21811:(not (step == 1 and start < stop))": true,
+    "sortedcontainers/sortedlist.py:21832:21863:(not (start == 0 or stop == self._len))": true,
+    "sortedcontainers/sortedlist.py:21785:21794:(step != 1)": true,
+    "sortedcontainers/sortedlist.py:21799:21811:(start > stop)": true,
+    "sortedcontainers/sortedlist.py:21832:21863:(start == 0 and stop == self._len)": true,
+    "sortedcontainers/sortedlist.py:21793:21794:(2)": true,
+    "sortedcontainers/sortedlist.py:21793:21794:(0)": true,
+    "sortedcontainers/sortedlist.py:21832:21842:(start != 0)": true,
+    "sortedcontainers/sortedlist.py:43981:43986:(True)": false,
+    "sortedcontainers/sortedlist.py:21841:21842:(1)": true,
+    "sortedcontainers/sortedlist.py:21841:21842:(-1)": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:13024:13057:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:25302:25303:(2)",
+    "sortedcontainers/sortedlist.py:25302:25303:(0)",
+    "sortedcontainers/sortedlist.py:13692:13693:(2)",
+    "sortedcontainers/sortedlist.py:13692:13693:(0)",
+    "sortedcontainers/sortedlist.py:13024:13057:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:18647:18663:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:13692:13693:(2)",
+    "sortedcontainers/sortedlist.py:13692:13693:(0)",
+    "sortedcontainers/sortedlist.py:13024:13057:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:13692:13693:(2)",
+    "sortedcontainers/sortedlist.py:13692:13693:(0)"
+   ]
+  },
+  {
+   "tag": "doctests",
+   "mined": 122,
+   "ran": 122,
+   "failing": 11,
+   "kept": [
+    "test_doc_000_sortedcontainers_04",
+    "test_doc_005_popitem_01",
+    "test_doc_005_popitem_02",
+    "test_doc_006_peekitem_01",
+    "test_doc_016_contains_01",
+    "test_doc_017_discard_03",
+    "test_doc_019_delitem_04",
+    "test_doc_025_count_01",
+    "test_doc_050_contains_01",
+    "test_doc_052_delitem_04",
+    "test_doc_066_rst_04"
+   ],
+   "collection": []
+  },
+  {
+   "tag": "units",
+   "units": [
+    [
+     "u16_sortedlist_sortedlist",
+     76.0,
+     50
+    ],
+    [
+     "u22_sortedlist_sortedkeylist",
+     68.0,
+     46
+    ],
+    [
+     "u11_sortedlist_sortedlist",
+     64.0,
+     48
+    ],
+    [
+     "u10_sortedlist_sortedlist",
+     52.0,
+     42
+    ],
+    [
+     "u17_sortedlist_sortedkeylist",
+     45.5,
+     37
+    ],
+    [
+     "u21_sortedlist_sortedkeylist",
+     40.0,
+     36
+    ],
+    [
+     "u18_sortedlist_sortedkeylist",
+     38.5,
+     31
+    ],
+    [
+     "u07_sortedlist_sortedlist",
+     37.0,
+     29
+    ],
+    [
+     "u09_sortedlist_sortedlist",
+     37.0,
+     31
+    ],
+    [
+     "u14_sortedlist_sortedlist",
+     29.0,
+     20
+    ],
+    [
+     "u15_sortedlist_sortedlist",
+     28.5,
+     22
+    ],
+    [
+     "u19_sortedlist_sortedkeylist",
+     27.5,
+     21
+    ],
+    [
+     "u08_sortedlist_sortedlist",
+     24.0,
+     16
+    ],
+    [
+     "u13_sortedlist_sortedlist",
+     20.0,
+     16
+    ],
+    [
+     "u20_sortedlist_sortedkeylist",
+     18.0,
+     14
+    ],
+    [
+     "u12_sortedlist_sortedlist",
+     17.0,
+     10
+    ],
+    [
+     "u02_sorteddict_sorteddict",
+     15.5,
+     12
+    ],
+    [
+     "u01_sorteddict_sorteddict",
+     12.0,
+     6
+    ],
+    [
+     "u00_sorteddict_sorteddict",
+     11.0,
+     6
+    ],
+    [
+     "u25_sortedset_sortedset",
+     9.0,
+     3
+    ],
+    [
+     "u27_sortedset_sortedset",
+     9.0,
+     6
+    ],
+    [
+     "u24_sortedset_sortedset",
+     8.5,
+     4
+    ],
+    [
+     "u26_sortedset_sortedset",
+     8.5,
+     3
+    ],
+    [
+     "u03_sorteddict_sortedkeysview",
+     2.5,
+     0
+    ],
+    [
+     "u04_sorteddict_sorteditemsview",
+     2.5,
+     0
+    ],
+    [
+     "u05_sorteddict_sortedvaluesview",
+     2.5,
+     0
+    ],
+    [
+     "u23_sortedlist_funcs",
+     2.0,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r1.py",
+   "tests": 31,
+   "passed": 28,
+   "failing": 3,
+   "candidates": [
+    "test_reduce_roundtrip",
+    "test_empty_list_comparisons",
+    "test_non_sequence_input_returns_not_implemented"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r1.py",
+   "tests": 14,
+   "passed": 13,
+   "failing": 1,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r1.py",
+   "tests": 21,
+   "passed": 18,
+   "failing": 3,
+   "candidates": [
+    "test_mul_consistency_with_reference",
+    "test_add_empty_right_side"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r1.py",
+   "tests": 36,
+   "passed": 30,
+   "failing": 6,
+   "candidates": [
+    "test_delete_suffix_slice",
+    "test_get_out_of_range_negative",
+    "test_delete_prefix_slice",
+    "test_delete_step_negative",
+    "test_delete_empty_list"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r1.py",
+   "tests": 37,
+   "passed": 30,
+   "failing": 7,
+   "candidates": [
+    "test_with_duplicates",
+    "test_single_element",
+    "test_index_first",
+    "test_index_last",
+    "test_index_value_at_boundary",
+    "test_boundary_exact_match",
+    "test_random_values"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "131 guards",
+    "2 failing, 12 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u22_sortedlist_sortedkeylist_r1.py::test_mul_consistency_with_reference": "HypothesisException: Using example() inside a test function is a bad idea. Instead consider using hypothesis.strategies.data() to draw more values during testing. See https://hypothesis.readthedocs.io",
+    "_cand/test_u22_sortedlist_sortedkeylist_r1.py::test_add_empty_right_side": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u22_sortedlist_sortedkeylist_r1.py::test_mul_consistency_with_reference": "HypothesisException: Using example() inside a test function is a bad idea. Instead consider using hypothesis.strategies.data() to draw more values during testing. See https://hypothesis.readthedocs.io",
+    "_cand/test_u22_sortedlist_sortedkeylist_r1.py::test_add_empty_right_side": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "134 guards",
+    "3 failing, 25 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u16_sortedlist_sortedlist_r1.py::TestReduce::test_reduce_roundtrip": "AssertionError: ",
+    "_cand/test_u16_sortedlist_sortedlist_r1.py::TestMakeCmp::test_empty_list_comparisons": "AssertionError: ",
+    "_cand/test_u16_sortedlist_sortedlist_r1.py::TestMakeCmp::test_non_sequence_input_returns_not_implemented": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u16_sortedlist_sortedlist_r1.py::TestReduce::test_reduce_roundtrip": "AssertionError: ",
+    "_cand/test_u16_sortedlist_sortedlist_r1.py::TestMakeCmp::test_empty_list_comparisons": "AssertionError: ",
+    "_cand/test_u16_sortedlist_sortedlist_r1.py::TestMakeCmp::test_non_sequence_input_returns_not_implemented": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:44018:44030:(not seq_op is ne)": false,
+    "sortedcontainers/sortedlist.py:44018:44030:(seq_op is not ne)": false
+   },
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r1.py",
+   "tests": 27,
+   "passed": 21,
+   "failing": 6,
+   "candidates": [
+    "test_contains_after_remove",
+    "test_remove_discard_difference",
+    "test_contains_discard_remove_consistency",
+    "test_discard_then_contains",
+    "test_discard_multiple_times",
+    "test_discard_nonexistent_with_key_function"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r1.py",
+   "tests": 24,
+   "passed": 17,
+   "failing": 7,
+   "candidates": [
+    "test_bisect_right_boundary",
+    "test_add_existing_value",
+    "test_discard_safely",
+    "test_count_correct_occurrences",
+    "test_mul_repeats_values",
+    "test_contains_works"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "146 guards",
+    "5 failing, 108 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_suffix_slice": [
+     "sortedcontainers/sortedlist.py:21797:21823:(not (step == 1 and start < stop))",
+     "sortedcontainers/sortedlist.py:21844:21875:(not (start == 0 or stop == self._len))",
+     "sortedcontainers/sortedlist.py:21797:21806:(step != 1)",
+     "sortedcontainers/sortedlist.py:21811:21823:(start > stop)",
+     "sortedcontainers/sortedlist.py:21844:21875:(start == 0 and stop == self._len)",
+     "sortedcontainers/sortedlist.py:21805:21806:(2)",
+     "sortedcontainers/sortedlist.py:21805:21806:(0)",
+     "sortedcontainers/sortedlist.py:21858:21875:(stop != self._len)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_suffix_slice": "AssertionError: ",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_GetItem_Index::test_get_out_of_range_negative": "Failed: DID NOT RAISE IndexError",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_prefix_slice": "AssertionError: ",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_step_negative": "AssertionError: ",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_empty_list": "Failed: DID NOT RAISE IndexError"
+   },
+   "guard_errors": {
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_prefix_slice": "AssertionError: ",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_step_negative": "AssertionError: ",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_DelItem_Slice::test_delete_empty_list": "Failed: DID NOT RAISE IndexError",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:4651:4671:(not iterable is not None)": [
+     "_cand/test_docs.py::test_doc_018_remove_03",
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09",
+     "_cand/test_docs.py::test_doc_026_pop_01"
+    ],
+    "sortedcontainers/sortedlist.py:4651:4671:(iterable is None)": [
+     "_cand/test_docs.py::test_doc_018_remove_03",
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09",
+     "_cand/test_docs.py::test_doc_026_pop_01"
+    ],
+    "sortedcontainers/sortedlist.py:24957:24966:(not self._len)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_051_getitem_03",
+     "_cand/test_docs.py::test_doc_010_getitem_03",
+     "_cand/test_docs.py::test_doc_011_getitem_02",
+     "_cand/test_docs.py::test_doc_011_getitem_04"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:21797:21823:(not (step == 1 and start < stop))": true,
+    "sortedcontainers/sortedlist.py:21844:21875:(not (start == 0 or stop == self._len))": true,
+    "sortedcontainers/sortedlist.py:21797:21806:(step != 1)": true,
+    "sortedcontainers/sortedlist.py:21811:21823:(start > stop)": true,
+    "sortedcontainers/sortedlist.py:21844:21875:(start == 0 and stop == self._len)": true,
+    "sortedcontainers/sortedlist.py:18494:18514:(len(self._lists) + 1)": false,
+    "sortedcontainers/sortedlist.py:18516:18530:(last_len - idx)": false,
+    "sortedcontainers/sortedlist.py:21805:21806:(2)": true,
+    "sortedcontainers/sortedlist.py:21805:21806:(0)": true,
+    "sortedcontainers/sortedlist.py:21858:21875:(stop != self._len)": true,
+    "sortedcontainers/sortedlist.py:18431:18432:(2)": false,
+    "sortedcontainers/sortedlist.py:18513:18514:(0)": false
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:13036:13069:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:18659:18675:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:25314:25315:(2)",
+    "sortedcontainers/sortedlist.py:25314:25315:(0)",
+    "sortedcontainers/sortedlist.py:13704:13705:(2)",
+    "sortedcontainers/sortedlist.py:13704:13705:(0)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_delete_suffix_slice"
+   ],
+   "located": {
+    "test_delete_suffix_slice": "sortedcontainers/sortedlist.py line 788"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r1.py",
+   "tests": 13,
+   "passed": 10,
+   "failing": 3,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r1.py",
+   "tests": 14,
+   "passed": 8,
+   "failing": 6,
+   "candidates": [
+    "test_pop_strings_consistency",
+    "test_count_consistency_with_reference",
+    "test_count_single_element",
+    "test_pop_positive_index_boundary",
+    "test_count_multiple_occurrences"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "136 guards",
+    "5 failing, 60 mutations on covered lines",
+    "146 guards",
+    "2 failing, 16 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestBisectKeyRight::test_with_duplicates": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestBisectKeyRight::test_single_element": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestIndex::test_index_first": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestIndex::test_index_last": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestIndex::test_index_value_at_boundary": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestBisectKeyRight::test_boundary_exact_match": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestBisectKeyRight::test_random_values": "AssertionError: bisect_key_right(0) failed"
+   },
+   "guard_errors": {
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestIndex::test_index_first": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestIndex::test_index_last": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestIndex::test_index_value_at_boundary": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestBisectKeyRight::test_boundary_exact_match": "AssertionError: ",
+    "_cand/test_u21_sortedlist_sortedkeylist_r1.py::TestBisectKeyRight::test_random_values": "AssertionError: bisect_key_right(0) failed"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:53976:53977:(-1)": [
+     "_cand/test_docs.py::test_doc_048_mul_02",
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_043_bisect_key_left_02",
+     "_cand/test_docs.py::test_doc_038_remove_03",
+     "_cand/test_docs.py::test_doc_041_bisect_left_02"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:67194:67212:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:70434:70452:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:67194:67212:(pos != len(_maxes))"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r1.py",
+   "tests": 15,
+   "passed": 12,
+   "failing": 3,
+   "candidates": [
+    "test_imul_large_multiplier",
+    "test_index_differential_random",
+    "test_index_negative_indices"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "146 guards",
+    "5 failing, 60 mutations on covered lines",
+    "151 guards",
+    "1 failing, 19 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_contains_after_remove": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_remove_discard_difference": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_contains_discard_remove_consistency": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_discard_then_contains": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_discard_multiple_times": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_discard_nonexistent_with_key_function": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_contains_discard_remove_consistency": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_discard_then_contains": "AssertionError: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_discard_multiple_times": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_u18_sortedlist_sortedkeylist_r1.py::test_discard_nonexistent_with_key_function": "AssertionError: "
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:50084:50104:(not iterable is not None)": [
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_048_mul_02",
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_044_bisect_key_right_02",
+     "_cand/test_docs.py::test_doc_043_bisect_key_left_02"
+    ],
+    "sortedcontainers/sortedlist.py:55061:55065:(not True)": [
+     "_cand/test_docs.py::test_doc_036_contains_02"
+    ],
+    "sortedcontainers/sortedlist.py:50084:50104:(iterable is None)": [
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_048_mul_02",
+     "_cand/test_docs.py::test_doc_038_remove_04",
+     "_cand/test_docs.py::test_doc_044_bisect_key_right_02",
+     "_cand/test_docs.py::test_doc_043_bisect_key_left_02"
+    ],
+    "sortedcontainers/sortedlist.py:54711:54721:(_maxes)": [
+     "_cand/test_docs.py::test_doc_036_contains_02"
+    ],
+    "sortedcontainers/sortedlist.py:55061:55065:(False)": [
+     "_cand/test_docs.py::test_doc_036_contains_02"
+    ],
+    "sortedcontainers/sortedlist.py:55200:55204:(False)": [
+     "_cand/test_docs.py::test_doc_036_contains_02"
+    ]
+   },
+   "suite_ok": {},
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:54831:54849:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:56055:56073:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:57504:57522:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:59031:59063:(len_keys_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:59761:59762:(2)",
+    "sortedcontainers/sortedlist.py:59761:59762:(0)",
+    "sortedcontainers/sortedlist.py:56055:56073:(pos != len(_maxes))"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "146 guards",
+    "4 failing, 43 mutations on covered lines",
+    "151 guards",
+    "0 failing, 0 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_add_existing_value": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_count_correct_occurrences": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ]
+   },
+   "baseline_passing": [
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_discard_safely",
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_contains_works"
+   ],
+   "errors": {
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_bisect_right_boundary": "AssertionError: ",
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_add_existing_value": "AssertionError: ",
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_count_correct_occurrences": "AssertionError: ",
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_mul_repeats_values": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_add_existing_value": "AssertionError: ",
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_count_correct_occurrences": "AssertionError: ",
+    "_cand/test_u07_sortedlist_sortedlist_r1.py::test_mul_repeats_values": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))": true,
+    "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:35359:35377:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:7452:7470:(pos != len(_maxes))"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_add_existing_value",
+    "test_contains_works",
+    "test_count_correct_occurrences",
+    "test_discard_safely"
+   ],
+   "located": {
+    "test_add_existing_value": "sortedcontainers/sortedlist.py line 1253",
+    "test_discard_safely": "(earlier repair)",
+    "test_count_correct_occurrences": "sortedcontainers/sortedlist.py line 1253",
+    "test_contains_works": "(earlier repair)"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r1.py",
+   "tests": 13,
+   "passed": 9,
+   "failing": 4,
+   "candidates": [
+    "test_irange_reverse_order",
+    "test_delete_boundary_load_factor",
+    "test_delete_last_sublist"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r1.py",
+   "tests": 16,
+   "passed": 10,
+   "failing": 6,
+   "candidates": [
+    "test_differential_operations_sequence",
+    "test_remove_value_in_list",
+    "test_contains_with_maxes_multi_sublist",
+    "test_contains_with_maxes_empty",
+    "test_discard_multiple_occurrences_removes_one",
+    "test_discard_value_in_list"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "155 guards",
+    "5 failing, 81 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_consistency_with_reference": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_single_element": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_multiple_occurrences": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_pop_strings_consistency": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_consistency_with_reference": "AssertionError: ",
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_single_element": "AssertionError: ",
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_pop_positive_index_boundary": "IndexError: list index out of range",
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_multiple_occurrences": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_single_element": "AssertionError: ",
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_pop_positive_index_boundary": "IndexError: list index out of range",
+    "_cand/test_u14_sortedlist_sortedlist_r1.py::test_count_multiple_occurrences": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:38509:38520:(not index == -1)": [
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_005_popitem_03",
+     "_cand/test_docs.py::test_doc_056_pop_02",
+     "_cand/test_docs.py::test_doc_026_pop_02",
+     "_cand/test_docs.py::test_doc_026_pop_03"
+    ],
+    "sortedcontainers/sortedlist.py:38509:38520:(index != -1)": [
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_005_popitem_03",
+     "_cand/test_docs.py::test_doc_056_pop_02",
+     "_cand/test_docs.py::test_doc_026_pop_02",
+     "_cand/test_docs.py::test_doc_026_pop_03"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:4651:4671:(not iterable is not None)": [
+     "_cand/test_docs.py::test_doc_018_remove_03",
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09",
+     "_cand/test_docs.py::test_doc_026_pop_01"
+    ],
+    "sortedcontainers/sortedlist.py:4651:4671:(iterable is None)": [
+     "_cand/test_docs.py::test_doc_018_remove_03",
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09",
+     "_cand/test_docs.py::test_doc_026_pop_01"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))": true,
+    "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:18659:18675:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:38854:38855:(2)",
+    "sortedcontainers/sortedlist.py:38854:38855:(0)",
+    "sortedcontainers/sortedlist.py:13704:13705:(2)",
+    "sortedcontainers/sortedlist.py:13704:13705:(0)",
+    "sortedcontainers/sortedlist.py:13036:13069:(len_lists_pos >= self._load >> 1)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r1.py",
+   "tests": 38,
+   "passed": 34,
+   "failing": 4,
+   "candidates": [
+    "test_multiple_elements_boundary",
+    "test_empty_list",
+    "test_random_values",
+    "test_irange_boundaries_match"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "151 guards",
+    "3 failing, 68 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_index_negative_indices": [
+     "sortedcontainers/sortedlist.py:40460:40472:stop += _len"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_imul_large_multiplier": "AssertionError: ",
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_index_differential_random": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_index_negative_indices": "ValueError: 'c' is not in list"
+   },
+   "guard_errors": {
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_imul_large_multiplier": "AssertionError: ",
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_index_differential_random": "ExceptionGroup: Hypothesis found 2 distinct failures. (2 sub-exceptions)",
+    "_cand/test_u15_sortedlist_sortedlist_r1.py::test_index_negative_indices": "ValueError: 'c' is not in list",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:40484:40495:(not stop > _len)": false,
+    "sortedcontainers/sortedlist.py:40484:40495:(stop < _len)": false,
+    "sortedcontainers/sortedlist.py:40460:40472:stop += _len": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:40703:40726:(pos_left != len(_maxes))"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_index_negative_indices"
+   ],
+   "located": {
+    "test_index_negative_indices": "sortedcontainers/sortedlist.py line 1422"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r1.py",
+   "tests": 16,
+   "passed": 13,
+   "failing": 3,
+   "candidates": [
+    "test_irange_key_with_large_data",
+    "test_bisect_key_random_lists"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_irange_key_with_large_data": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_bisect_key_random_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_irange_key_both_keys_inclusive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_bisect_key_right_with_duplicates": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_bisect_key_left_with_duplicates": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_bisect_key_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_irange_key_with_neg_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_irange_key_min_only_inclusive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_bisect_key_left_boundary_at_end": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u20_sortedlist_sortedkeylist_r1.py::test_irange_key_exclusive_min": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u20_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r1.py",
+   "tests": 16,
+   "passed": 13,
+   "failing": 3,
+   "candidates": [
+    "test_islice_boundary_stop_equals_len",
+    "test_islice_reverse_single_sublist"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_boundary_stop_equals_len": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_reverse_single_sublist": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_multi_sublist_reverse": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_single_element_slice[1-1]": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_large_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_default_args": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_single_element_slice[2-2]": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_single_element_slice[3-3]": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_min_pos_greater_than_max_pos": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u12_sortedlist_sortedlist_r1.py::test_islice_negative_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r1.py",
+   "tests": 16,
+   "passed": 11,
+   "failing": 5,
+   "candidates": [
+    "test_peekitem_default_index",
+    "test_cross_method_consistency_at_boundary",
+    "test_repr_with_key_function",
+    "test_update_large_vs_small_threshold"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r1.py",
+   "notes": [
+    "172 guards",
+    "3 failing, 82 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u19_sortedlist_sortedkeylist_r1.py::test_irange_reverse_order": "AssertionError: ",
+    "_cand/test_u19_sortedlist_sortedkeylist_r1.py::test_delete_boundary_load_factor": "AssertionError: ",
+    "_cand/test_u19_sortedlist_sortedkeylist_r1.py::test_delete_last_sublist": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u19_sortedlist_sortedkeylist_r1.py::test_delete_boundary_load_factor": "AssertionError: ",
+    "_cand/test_u19_sortedlist_sortedkeylist_r1.py::test_delete_last_sublist": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_u11_sortedlist_sortedlist_r1.py::TestSortedList_Consistency_Model::test_slice_consistency": "_Timeout: "
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:29017:29035:(min_pos != max_pos)",
+    "sortedcontainers/sortedlist.py:59031:59063:(len_keys_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:18659:18675:(idx > self._len)",
+    "sortedcontainers/sortedlist.py:62929:62951:(min_pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:63623:63645:(max_pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:59761:59762:(2)",
+    "sortedcontainers/sortedlist.py:59761:59762:(0)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r1.py",
+   "notes": [
+    "0 guards",
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_peekitem_default_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_cross_method_consistency_at_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_repr_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_update_large_vs_small_threshold": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_setdefault_key_missing": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_peekitem_out_of_range": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_update_multiple_args_and_kwargs": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_update_nonempty_with_dict_arg": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_reduce_pickle_roundtrip": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_peekitem_index_zero": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_repr_without_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u02_sorteddict_sorteddict_r1.py::test_setdefault_key_exists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u02_sorteddict_sorteddict_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u01_sorteddict_sorteddict_r1.py",
+   "tests": 22,
+   "passed": 17,
+   "failing": 5,
+   "candidates": [
+    "test_differential_popitem_strings",
+    "test_popitem_last_by_default",
+    "test_differential_popitem"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u00_sorteddict_sorteddict_r1.py",
+   "tests": 12,
+   "passed": 9,
+   "failing": 3,
+   "candidates": [
+    "test_clear_removes_all_items",
+    "test_init_with_callable_key"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u01_sorteddict_sorteddict_r1.py",
+   "notes": [
+    "0 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_differential_popitem_strings": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_popitem_last_by_default": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_differential_popitem": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_ror_with_mapping": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_pop_present_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_ior_update_self": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_popitem_first_with_index_zero": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_or_with_mapping": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_copy_returns_sorted_dict": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_setitem_order_preserved": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u01_sorteddict_sorteddict_r1.py::test_or_with_sorteddict": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u01_sorteddict_sorteddict_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u00_sorteddict_sorteddict_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_clear_removes_all_items": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_init_with_callable_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_differential_clear_with_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_init_with_none_first_arg": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_iter_returns_sorted_keys": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_delitem_removes_from_both_dict_and_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_init_with_kwargs_only": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_init_mixed_args_kwargs_last_wins": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_reversed_returns_reverse_sorted_keys": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u00_sorteddict_sorteddict_r1.py::test_init_with_list_of_pairs": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u00_sorteddict_sorteddict_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u27_sortedset_sortedset_r1.py",
+   "tests": 13,
+   "passed": 10,
+   "failing": 3,
+   "candidates": [
+    "test_update_random_ints",
+    "test_update_strings"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u25_sortedset_sortedset_r1.py",
+   "tests": 15,
+   "passed": 9,
+   "failing": 6,
+   "candidates": [
+    "test_add_absent_value",
+    "test_count_with_large_values",
+    "test_discard_when_absent_no_error",
+    "test_count_returns_zero_for_absent",
+    "test_discard_when_present",
+    "test_add_present_value_no_duplicate"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u27_sortedset_sortedset_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_update_random_ints": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_update_strings": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_update_empty_iterable": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_check_len_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_repr_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_check_contains_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_update_threshold_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_union_multiple_iterables": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_repr_without_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u27_sortedset_sortedset_r1.py::test_update_inplace": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u27_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u24_sortedset_sortedset_r1.py",
+   "tests": 19,
+   "passed": 10,
+   "failing": 9,
+   "candidates": [
+    "test_init_with_iterable_not_none",
+    "test_boundary_empty_operations",
+    "test_contains_bug_value_not_in_set",
+    "test_delitem_slice",
+    "test_contains_true",
+    "test_contains_false"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u25_sortedset_sortedset_r1.py",
+   "notes": [
+    "0 guards",
+    "5 failing, 0 mutations on covered lines",
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_add_absent_value": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_count_with_large_values": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_discard_when_absent_no_error": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_count_returns_zero_for_absent": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_discard_when_present": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_add_present_value_no_duplicate": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_pop_out_of_bounds_raises_indexerror": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_discard_non_member_does_not_change_set": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_pop_negative_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_pop_default_index_removes_last": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_init_and_operations_consistency_positive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_init_and_operations_consistency_negative": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_pop_empty_raises_indexerror": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u25_sortedset_sortedset_r1.py::test_count_returns_one_for_present": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u25_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u26_sortedset_sortedset_r1.py",
+   "tests": 13,
+   "passed": 12,
+   "failing": 1,
+   "candidates": [
+    "test_difference_with_key_function"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "159 guards",
+    "3 failing, 58 mutations on covered lines",
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_differential_operations_sequence": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ],
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_discard_multiple_occurrences_removes_one": [
+     "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))",
+     "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))"
+    ]
+   },
+   "baseline_passing": [
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_contains_with_maxes_multi_sublist",
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_contains_with_maxes_empty"
+   ],
+   "errors": {
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_differential_operations_sequence": "_Timeout: ",
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_remove_value_in_list": "AssertionError: ",
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_discard_multiple_occurrences_removes_one": "AssertionError: ",
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_discard_value_in_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_differential_operations_sequence": "_Timeout: ",
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_remove_value_in_list": "AssertionError: ",
+    "_cand/test_u08_sortedlist_sortedlist_r1.py::test_discard_multiple_occurrences_removes_one": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: ",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_with_iterable": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_fromset": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_getitem_positive_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_delitem_single": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_getitem_slice": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_key_absent": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_key_present": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_with_iterable_none": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:36031:36054:(not pos_left != len(_maxes))": true,
+    "sortedcontainers/sortedlist.py:36031:36054:(pos_left == len(_maxes))": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:10376:10394:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:11081:11099:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:12017:12035:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:13036:13069:(len_lists_pos >= self._load >> 1)",
+    "sortedcontainers/sortedlist.py:13704:13705:(2)",
+    "sortedcontainers/sortedlist.py:13704:13705:(0)"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r1.py",
+   "notes": [
+    "159 guards",
+    "4 failing, 46 mutations on covered lines"
+   ],
+   "explained": {
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectLeft::test_empty_list": [
+     "sortedcontainers/sortedlist.py:34471:34472:(0)"
+    ],
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectLeft::test_random_values": [
+     "sortedcontainers/sortedlist.py:34471:34472:(0)"
+    ]
+   },
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectRight::test_multiple_elements_boundary": "AssertionError: ",
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectLeft::test_empty_list": "AssertionError: ",
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectLeft::test_random_values": "AssertionError: ",
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestConsistency::test_irange_boundaries_match": "AssertionError: "
+   },
+   "guard_errors": {
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectLeft::test_empty_list": "AssertionError: ",
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestBisectLeft::test_random_values": "AssertionError: ",
+    "_cand/test_u13_sortedlist_sortedlist_r1.py::TestConsistency::test_irange_boundaries_match": "AssertionError: ",
+    "_cand/test_docs.py::test_doc_066_rst_13": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_08": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_12": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_09": "_Timeout: ",
+    "_cand/test_docs.py::test_doc_066_rst_05": "_Timeout: "
+   },
+   "guard_rejected": {
+    "sortedcontainers/sortedlist.py:4651:4671:(not iterable is not None)": [
+     "_cand/test_docs.py::test_doc_018_remove_03",
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09",
+     "_cand/test_docs.py::test_doc_026_pop_01"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(not key is None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:4651:4671:(iterable is None)": [
+     "_cand/test_docs.py::test_doc_018_remove_03",
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09",
+     "_cand/test_docs.py::test_doc_026_pop_01"
+    ],
+    "sortedcontainers/sortedlist.py:5411:5422:(key is not None)": [
+     "_cand/test_docs.py::test_doc_006_peekitem_02",
+     "_cand/test_docs.py::test_doc_061_intersection_update_02",
+     "_cand/test_docs.py::test_doc_056_pop_03",
+     "_cand/test_docs.py::test_doc_013_new_03",
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_09"
+    ],
+    "sortedcontainers/sortedlist.py:34440:34450:(_maxes)": [
+     "_cand/test_docs.py::test_doc_000_sortedcontainers_13",
+     "_cand/test_docs.py::test_doc_023_bisect_left_01"
+    ]
+   },
+   "suite_ok": {
+    "sortedcontainers/sortedlist.py:34471:34472:(0)": true
+   },
+   "sibling_rejected": [
+    "sortedcontainers/sortedlist.py:29017:29035:(min_pos != max_pos)",
+    "sortedcontainers/sortedlist.py:34527:34545:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:35359:35377:(pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:32408:32430:(min_pos != len(_maxes))",
+    "sortedcontainers/sortedlist.py:33105:33127:(max_pos != len(_maxes))"
+   ]
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r1.py",
+   "kept": [
+    "test_empty_list",
+    "test_random_values"
+   ],
+   "located": {
+    "test_empty_list": "sortedcontainers/sortedlist.py line 1187",
+    "test_random_values": "sortedcontainers/sortedlist.py line 1187"
+   },
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u04_sorteddict_sorteditemsview_r1.py",
+   "tests": 13,
+   "passed": 12,
+   "failing": 1,
+   "candidates": [
+    "test_differential_random_operations"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u03_sorteddict_sortedkeysview_r1.py",
+   "tests": 19,
+   "passed": 13,
+   "failing": 6,
+   "candidates": [
+    "test_getitem_consistency_random_ints",
+    "test_getitem_consistency_random_strings"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u26_sortedset_sortedset_r1.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_difference_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_remove_single_element_set": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_difference_update_multiple_iterables": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_intersection_update_threshold_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_differential_random_operations": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_difference_update_threshold_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_remove_first_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_intersection_empty_result": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u26_sortedset_sortedset_r1.py::test_remove_last_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u26_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u24_sortedset_sortedset_r1.py",
+   "notes": [
+    "0 guards",
+    "5 failing, 0 mutations on covered lines",
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_with_iterable_not_none": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_boundary_empty_operations": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_contains_bug_value_not_in_set": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_delitem_slice": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_contains_true": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_contains_false": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_errors": {
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_with_iterable": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_fromset": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_getitem_positive_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_delitem_single": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_getitem_slice": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_key_absent": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_key_present": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)",
+    "_cand/test_u24_sortedset_sortedset_r1.py::test_init_with_iterable_none": "import: SyntaxError: invalid syntax (sortedlist.py, line 1422)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u24_sortedset_sortedset_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u04_sorteddict_sorteditemsview_r1.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_differential_random_operations": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_getitem_boundary_first": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_getitem_slice_partial": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_getitem_out_of_range_raises": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_metamorphic_insert_remove_order": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_getitem_boundary_last": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_getitem_positive_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_cross_method_consistency_at_boundaries": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u04_sorteddict_sorteditemsview_r1.py::test_getitem_negative_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u04_sorteddict_sorteditemsview_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u05_sorteddict_sortedvaluesview_r1.py",
+   "tests": 13,
+   "passed": 11,
+   "failing": 2,
+   "candidates": [
+    "test_random_values_vs_reference",
+    "test_single_element"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u23_sortedlist_funcs_r1.py",
+   "tests": 12,
+   "passed": 10,
+   "failing": 2,
+   "candidates": [
+    "test_identity_returns_same_value"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u03_sorteddict_sortedkeysview_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::test_getitem_consistency_random_ints": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::test_getitem_consistency_random_strings": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_empty_view": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_first_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_slice_all": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_out_of_range_positive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_out_of_range_negative": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_slice_with_step": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestGetItem::test_getitem_middle_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u03_sorteddict_sortedkeysview_r1.py::TestFromIterable::test_from_iterable_strings": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u03_sorteddict_sortedkeysview_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r2.py",
+   "tests": 27,
+   "passed": 22,
+   "failing": 5,
+   "candidates": [
+    "test_non_sequence_returns_not_implemented",
+    "test_repr_mixed_types_comparable"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u05_sorteddict_sortedvaluesview_r1.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_random_values_vs_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_single_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_empty_dict": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_out_of_range_positive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_slice_returns_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_reverse_slice": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_out_of_range_negative": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_last_element_negative_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_step_slice": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u05_sorteddict_sortedvaluesview_r1.py::test_middle_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u05_sorteddict_sortedvaluesview_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u23_sortedlist_funcs_r1.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_identity_returns_same_value": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_recursive_repr_decorator_applies": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_identity_with_hypothesis": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_identity_preserves_type": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_recursive_repr_default_fillvalue": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_identity_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_identity_no_side_effects": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_recursive_repr_wraps_function_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u23_sortedlist_funcs_r1.py::test_identity_integers": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u23_sortedlist_funcs_r1.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r2.py",
+   "tests": 19,
+   "passed": 14,
+   "failing": 5,
+   "candidates": [
+    "test_mul_zero_empty_result",
+    "test_repr_non_empty_with_key"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r2.py",
+   "tests": 16,
+   "passed": 15,
+   "failing": 1,
+   "candidates": [
+    "test_delete_empty_slice_with_step"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r2.py",
+   "tests": 15,
+   "passed": 7,
+   "failing": 8,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u10_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestMakeCmpComparison::test_non_sequence_returns_not_implemented": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestReprVariations::test_repr_mixed_types_comparable": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestReprVariations::test_repr_single_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestReprVariations::test_repr_duplicates": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestMakeCmpComparison::test_eq_comparison_equal_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestMakeCmpComparison::test_le_comparison_equal": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestCheckIndexAndMaxes::test_check_index_branch_nodes": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestCheckWithHypothesis::test_check_strings_random_data": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestCheckInvariants::test_check_load_factor_boundary_high": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u16_sortedlist_sortedlist_r2.py::TestMakeCmpComparison::test_ne_comparison_different_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u16_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_mul_zero_empty_result": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_repr_non_empty_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_check_half_load_factor_boundary_equal": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_mul_consistency_with_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_mul_one_identity": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_add_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_add_empty_right_side": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_check_load_factor_boundary_above_minimum": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_index_structure_with_populated_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u22_sortedlist_sortedkeylist_r2.py::test_check_load_factor_boundary_at_minimum": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u22_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_delete_empty_slice_with_step": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_delete_single_element_from_middle": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_differential_random_operations": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_getitem_at_exact_boundaries": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_slice_at_boundary_where_len_plus_one_exceeds_limit": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_cross_method_consistency_at_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_slice_with_step_positive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_delete_all_elements_using_slice": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u11_sortedlist_sortedlist_r2.py::TestUnexercisedRiskPoints::test_getitem_slice_reaches_last_element_in_middle_chunk": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u11_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u17_sortedlist_sortedkeylist_r2.py",
+   "tests": 16,
+   "passed": 5,
+   "failing": 11,
+   "candidates": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u17_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r2.py",
+   "tests": 46,
+   "passed": 42,
+   "failing": 4,
+   "candidates": [
+    "test_random_values",
+    "test_index_model_consistency",
+    "test_copy_preserves_key",
+    "test_bisect_model_consistency"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r2.py",
+   "tests": 16,
+   "passed": 14,
+   "failing": 2,
+   "candidates": [
+    "test_discard_removes_correctly_random",
+    "test_remove_removes_correctly_random"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r2.py",
+   "tests": 12,
+   "passed": 9,
+   "failing": 3,
+   "candidates": [
+    "test_large_list_deletion_performance",
+    "test_delete_single_element_then_count"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r2.py",
+   "tests": 29,
+   "passed": 20,
+   "failing": 9,
+   "candidates": [
+    "test_add_many_values_maintains_order",
+    "test_count_vs_reference",
+    "test_add_equal_value",
+    "test_pop_vs_reference"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestBisectKeyRight::test_random_values": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestDifferentialModelBased::test_index_model_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCopy::test_copy_preserves_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestDifferentialModelBased::test_bisect_model_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestIndex::test_index_stop_default": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCopy::test_copy_with_duplicates": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCopy::test_copy_empty": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCopy::test_copy_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCount::test_all_same": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestIndex::test_equal_start_stop_raises": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCount::test_single_occurrence": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u21_sortedlist_sortedkeylist_r2.py::TestCount::test_random_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u21_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_discard_removes_correctly_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_remove_removes_correctly_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_discard_preserves_sort_order_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_remove_preserves_sort_order_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_remove_middle_element_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_discard_one_of_multiple_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_remove_last_element_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_discard_last_element_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_contains_consistency_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u18_sortedlist_sortedkeylist_r2.py::test_remove_not_found_raises_with_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u18_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_large_list_deletion_performance": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_single_element_then_count": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_and_access_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_first_sublist_then_length": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_differential_delete_vs_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_loc_root_index_zero_returns_idx": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_all_elements": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_last_sublist_then_length": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u09_sortedlist_sortedlist_r2.py::test_delete_middle_then_check_order": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u09_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "4 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestAddMultipleValues::test_add_many_values_maintains_order": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestDifferentialModelBased::test_count_vs_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestBoundaryConditions::test_add_equal_value": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestDifferentialModelBased::test_pop_vs_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestExpandSplitLogic::test_split_updates_maxes_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestDifferentialModelBased::test_clear_vs_reference": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestResetLoadFactor::test_reset_changes_load_factor": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestResetLoadFactor::test_reset_preserves_all_values": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestInitWithKey::test_init_with_key_returns_sorted_key_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestClearImplementation::test_clear_multiple_sublists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestExpandThreshold::test_expand_above_threshold": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestBoundaryConditions::test_add_second_value_larger": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u07_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r2.py",
+   "tests": 13,
+   "passed": 5,
+   "failing": 8,
+   "candidates": [
+    "test_pop_large_list",
+    "test_count_deterministic_random_lists",
+    "test_count_single_value_at_boundary",
+    "test_pop_index_0_and_last",
+    "test_count_value_not_in_list",
+    "test_pop_middle_elements",
+    "test_count_multiple_values_across_sublists",
+    "test_count_with_duplicates"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r2.py",
+   "tests": 21,
+   "passed": 17,
+   "failing": 4,
+   "candidates": [
+    "test_index_negative_stop_clamps_correctly",
+    "test_mul_vs_reference_model",
+    "test_index_start_just_outside_left"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r2.py",
+   "tests": 14,
+   "passed": 7,
+   "failing": 7,
+   "candidates": [
+    "test_differential_contains"
+   ]
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r2.py",
+   "tests": 14,
+   "passed": 7,
+   "failing": 7,
+   "candidates": [
+    "test_irange_default_bounds",
+    "test_irange_with_negative_values_and_key",
+    "test_delete_from_middle_preserves_structure",
+    "test_delete_last_sublist_merges_correctly",
+    "test_irange_with_inclusive_false",
+    "test_delete_load_factor_boundary"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_negative_stop_clamps_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_mul_vs_reference_model": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_start_just_outside_left": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_duplicate_values_first_occurrence": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_add_combines_all_elements_sorted": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_empty_other_in_iadd": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_with_both_start_and_stop_duplicates": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_mul_repeats_all_sublists_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_start_equals_leftmost": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_imul_single_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_stop_just_before_value": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u15_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_differential_contains": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u15_sortedlist_sortedlist_r2.py::test_index_stop_just_before_value": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_update_empty_iterable": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_update_does_not_clear_when_len_less_than_4_times_load": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_discard_nonexistent_value_no_error": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_discard_with_maxes_true_branch": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_remove_value_not_in_list_raises": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_differential_update_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_contains_with_maxes_false_branch": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u08_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r2.py",
+   "tests": 30,
+   "passed": 23,
+   "failing": 7,
+   "candidates": [
+    "test_irange_random",
+    "test_count_consistency",
+    "test_irange_duplicates_random",
+    "test_contains_vs_index",
+    "test_bisect_random"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "5 failing, 0 mutations on covered lines",
+    "0 guards",
+    "3 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_pop_large_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_count_deterministic_random_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_count_single_value_at_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_pop_index_0_and_last": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_count_value_not_in_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_pop_middle_elements": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_count_multiple_values_across_sublists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_count_with_duplicates": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestClearImplementation::test_clear_multiple_sublists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestExpandThreshold::test_expand_above_threshold": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u07_sortedlist_sortedlist_r2.py::TestBoundaryConditions::test_add_second_value_larger": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_pop_deterministic_random_lists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_pop_negative_index_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_pop_consistency_after_operations": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_copy_preserves_all_properties": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u14_sortedlist_sortedlist_r2.py::test_count_empty_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_contains_with_maxes_false_branch": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_all_elements": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_preserves_order_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_irange_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_index_tracking_after_multiple_deletes": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_first_sublist_merges_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_single_element_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_empty_list_raises": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u14_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "ran",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r2.py",
+   "tests": 11,
+   "passed": 9,
+   "failing": 2,
+   "candidates": [
+    "test_islice_large_span_across_many_sublists",
+    "test_islice_cross_multiple_sublists_reverse"
+   ]
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r2.py",
+   "notes": [
+    "0 guards",
+    "5 failing, 0 mutations on covered lines",
+    "0 guards",
+    "1 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_irange_default_bounds": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_irange_with_negative_values_and_key": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_from_middle_preserves_structure": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_last_sublist_merges_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_irange_with_inclusive_false": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_load_factor_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u08_sortedlist_sortedlist_r2.py::test_contains_with_maxes_false_branch": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_all_elements": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_preserves_order_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_irange_with_key_function": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_index_tracking_after_multiple_deletes": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_first_sublist_merges_correctly": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_single_element_list": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u19_sortedlist_sortedkeylist_r2.py::test_delete_empty_list_raises": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u19_sortedlist_sortedkeylist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "5 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestHypothesisDriven::test_irange_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestCrossMethodConsistency::test_count_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestHypothesisDriven::test_irange_duplicates_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestCrossMethodConsistency::test_contains_vs_index": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestHypothesisDriven::test_bisect_random": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestLenConsistency::test_len_after_remove": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestLenConsistency::test_len_after_clear": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestIrangeBoundaryConditions::test_irange_both_none": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestBisectEdgeCases::test_bisect_left_at_end": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestIrangeBoundaryConditions::test_irange_max_exclusive_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestCrossMethodConsistency::test_bisect_bounds_consistency": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestIrangeWithDuplicates::test_irange_with_duplicates_inclusive": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u13_sortedlist_sortedlist_r2.py::TestIrangeBoundaryConditions::test_irange_single_element": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u13_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "repair",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r2.py",
+   "notes": [
+    "0 guards",
+    "2 failing, 0 mutations on covered lines"
+   ],
+   "explained": {},
+   "baseline_passing": [],
+   "errors": {
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_large_span_across_many_sublists": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_cross_multiple_sublists_reverse": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_errors": {
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_random_reversed_slices": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_with_key_function_split": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_start_stop_equal": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_multi_sublist_reverse_boundary": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_min_pos_equals_max_pos": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_min_pos_greater_than_max_pos": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_random_slices": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)",
+    "_cand/test_u12_sortedlist_sortedlist_r2.py::test_islice_single_sublist_reverse": "import: SyntaxError: invalid syntax (sortedlist.py, line 1189)"
+   },
+   "guard_rejected": {},
+   "suite_ok": {},
+   "sibling_rejected": []
+  },
+  {
+   "tag": "kept",
+   "file": "_cand/test_u12_sortedlist_sortedlist_r2.py",
+   "kept": [],
+   "located": {},
+   "verdicts": {}
+  },
+  {
+   "tag": "assembled",
+   "files": [
+    "test_docs.py",
+    "test_u07_sortedlist_sortedlist_r1.py",
+    "test_u11_sortedlist_sortedlist_r1.py",
+    "test_u13_sortedlist_sortedlist_r1.py",
+    "test_u15_sortedlist_sortedlist_r1.py"
+   ],
+   "tests": 19
+  }
+ ]
+}

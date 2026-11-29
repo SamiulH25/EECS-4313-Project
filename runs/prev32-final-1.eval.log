@@ -1,0 +1,3 @@
+cachetools: found 16/20 bugs, 0 false alarms, 31/31 valid tests, score 16.0
+sortedcontainers: found 16/20 bugs, 0 false alarms, 62/62 valid tests, score 16.0
+Total: 32/40 bugs found (rate 0.8), 0 false alarms, score 32.0. Saved to /home/user/EECS-4313-Project/runs/final-1/evaluation.json

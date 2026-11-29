@@ -1,0 +1,9 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: HTTP 503: {"error":{"message":"Provider returned error","code":503,"metadata":{"raw":"{\"code\":50508,\"message\":\"System is too busy now. Please try again later.\",\"data\":null}","provider_name":"SiliconFlow","is_byok":false}},"user_id":"user_3BhFHqQqtk3kH7OFXdSgGXv5HGV"}.
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=52  tokens=392131  cost=$0.0404  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_long.py', 'test_u03_lfu_counter_bug.py', 'test_u10_cached_info_bug.py']
+sortedcontainers: Submitted  calls=61  tokens=394931  cost=$0.0402  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py']
+Done. 2 projects, 787062 tokens, $0.0806.
+cachetools: found 19/20 bugs, 0 false alarms, 40/40 valid tests, score 19.0
+sortedcontainers: found 18/20 bugs, 0 false alarms, 57/57 valid tests, score 18.0
+Total: 37/40 bugs found (rate 0.925), 0 false alarms, score 37.0. Saved to /home/user/EECS-4313-Project/runs/final-2/evaluation.json

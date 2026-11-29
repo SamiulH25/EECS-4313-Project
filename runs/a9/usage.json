@@ -1,0 +1,47 @@
+{
+  "run": "a9",
+  "student": "/home/user/EECS-4313-Project/student_variants/agentic",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 2442,
+      "model_calls": 55,
+      "prompt_tokens": 374241,
+      "completion_tokens": 20208,
+      "total_tokens": 394449,
+      "token_limit": 400000,
+      "cost_usd": 0.040455,
+      "test_files": [
+        "conftest.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_contracts_long.py",
+        "test_u03_cachetools_lfucache_1.py",
+        "test_u09_tlrucache_inconsistency.py"
+      ]
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 2588,
+      "model_calls": 58,
+      "prompt_tokens": 373010,
+      "completion_tokens": 15877,
+      "total_tokens": 388887,
+      "token_limit": 400000,
+      "cost_usd": 0.039683,
+      "test_files": [
+        "conftest.py",
+        "test_bisect_empty.py",
+        "test_bisect_left_empty.py",
+        "test_contracts_1.py",
+        "test_contracts_2.py",
+        "test_docs.py",
+        "test_u22_discard_bug.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.080138,
+  "total_tokens": 783336
+}

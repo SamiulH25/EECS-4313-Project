@@ -1,0 +1,21 @@
+first-run keys: 12 []
+func-61-577d5c5d 2 detectors; 0 kept
+__init__-574-2c9defcb 0 detectors; 0 kept
+__init__-581-4381440f 6 detectors; 0 kept
+__init__-664-bb4d8d66 0 detectors; 0 kept
+__init__-181-efd2101d 0 detectors; 0 kept
+func-106-548ffabe 2 detectors; 0 kept
+__init__-848-afcec03f 0 detectors; 0 kept
+func-92-d8aaf991 0 detectors; 0 kept
+__init__-594-69b2d30b 0 detectors; 0 kept
+__init__-675-f0be1827 0 detectors; 0 kept
+__init__-441-60f9fa4c 0 detectors; 0 kept
+func-75-4bdd90c1 0 detectors; 0 kept
+func-119-5ef15507 0 detectors; 0 kept
+__init__-555-9156bb1d 0 detectors; 0 kept
+func-47-44b07a8a 0 detectors; 0 kept
+__init__-670-78a2b942 0 detectors; 0 kept
+__init__-823-caf42b63 0 detectors; 0 kept
+__init__-546-1f452b90 0 detectors; 0 kept
+__init__-416-26ae3e21 0 detectors; 0 kept
+__init__-686-c06d53e8 2 detectors; 0 kept

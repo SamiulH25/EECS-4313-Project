@@ -1,0 +1,3 @@
+cachetools: found 15/20 bugs, 10 false alarms, 61/71 valid tests, score 10.0
+sortedcontainers: found 15/20 bugs, 12 false alarms, 114/126 valid tests, score 9.0
+Total: 30/40 bugs found (rate 0.75), 22 false alarms, score 19.0. Saved to /home/user/EECS-4313-Project/runs/no-filter-2/evaluation.json

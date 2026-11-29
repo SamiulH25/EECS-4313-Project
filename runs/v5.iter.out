@@ -1,0 +1,6 @@
+cachetools: Submitted  calls=55  tokens=396130  cost=$0.0332  files=['conftest.py', 'test_u03_cachetools_lfucache_r1.py', 'test_u03_cachetools_lfucache_r2.py', 'test_u09_cachetools_tlrucache_r3.py', 'test_u09_cachetools_tlrucache_r4.py', 'test_u12_func__unboundttlcache_r1.py']
+sortedcontainers: Submitted  calls=46  tokens=402640  cost=$0.0315  files=['conftest.py', 'test_docs.py', 'test_u08_sortedlist_sortedlist_r1.py', 'test_u09_sortedlist_sortedlist_r1.py', 'test_u10_sortedlist_sortedlist_r1.py', 'test_u11_sortedlist_sortedlist_r1.py', 'test_u25_sortedset_sortedset_r1.py']
+Done. 2 projects, 798770 tokens, $0.0648.
+cachetools: found 4/20 bugs, 0 false alarms, 6/6 valid tests, score 4.0
+sortedcontainers: found 20/20 bugs, 0 false alarms, 19/19 valid tests, score 20.0
+Total: 24/40 bugs found (rate 0.6), 0 false alarms, score 24.0. Saved to /home/user/EECS-4313-Project/runs/v5/evaluation.json

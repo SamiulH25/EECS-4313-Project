@@ -1,0 +1,20 @@
+{
+  "project": "sortedcontainers",
+  "exit_status": "Submitted",
+  "seconds": 2588,
+  "model_calls": 58,
+  "prompt_tokens": 373010,
+  "completion_tokens": 15877,
+  "total_tokens": 388887,
+  "token_limit": 400000,
+  "cost_usd": 0.039683,
+  "test_files": [
+    "conftest.py",
+    "test_bisect_empty.py",
+    "test_bisect_left_empty.py",
+    "test_contracts_1.py",
+    "test_contracts_2.py",
+    "test_docs.py",
+    "test_u22_discard_bug.py"
+  ]
+}

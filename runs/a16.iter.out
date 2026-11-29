@@ -1,0 +1,7 @@
+Retrying <unknown> in 4 seconds as it raised OpenRouterAPIError: Request failed: HTTPSConnectionPool(host='openrouter.ai', port=443): Read timed out. (read timeout=60).
+cachetools: Submitted  calls=51  tokens=388989  cost=$0.0403  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_long.py', 'test_u03_lfucache_1.py']
+sortedcontainers: Submitted  calls=56  tokens=394423  cost=$0.0404  files=['conftest.py', 'test_contracts_1.py', 'test_contracts_2.py', 'test_contracts_3.py', 'test_contracts_4.py', 'test_contracts_long.py', 'test_docs.py']
+Done. 2 projects, 783412 tokens, $0.0807.
+cachetools: found 20/20 bugs, 0 false alarms, 44/44 valid tests, score 20.0
+sortedcontainers: found 18/20 bugs, 0 false alarms, 45/45 valid tests, score 18.0
+Total: 38/40 bugs found (rate 0.95), 0 false alarms, score 38.0. Saved to /home/user/EECS-4313-Project/runs/a16/evaluation.json

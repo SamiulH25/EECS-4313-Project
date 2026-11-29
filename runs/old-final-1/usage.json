@@ -1,0 +1,52 @@
+{
+  "run": "final-1",
+  "student": "/home/user/EECS-4313-Project/student",
+  "projects": [
+    {
+      "project": "cachetools",
+      "exit_status": "Submitted",
+      "seconds": 4148,
+      "model_calls": 47,
+      "prompt_tokens": 202925,
+      "completion_tokens": 314406,
+      "total_tokens": 517331,
+      "token_limit": 400000,
+      "cost_usd": 0.067453,
+      "test_files": [
+        "conftest.py",
+        "test_u03_cachetools_lfucache_r1.py",
+        "test_u03_cachetools_lfucache_r2.py",
+        "test_u10_cachetools_funcs_r1.py",
+        "test_u10_cachetools_funcs_r2.py",
+        "test_u12_func__unboundttlcache_r1.py"
+      ]
+    },
+    {
+      "project": "sortedcontainers",
+      "exit_status": "Submitted",
+      "seconds": 2715,
+      "model_calls": 41,
+      "prompt_tokens": 262195,
+      "completion_tokens": 151543,
+      "total_tokens": 413738,
+      "token_limit": 400000,
+      "cost_usd": 0.048951,
+      "test_files": [
+        "conftest.py",
+        "test_docs.py",
+        "test_u07_sortedlist_sortedlist_r1.py",
+        "test_u08_sortedlist_sortedlist_r1.py",
+        "test_u11_sortedlist_sortedlist_r1.py",
+        "test_u11_sortedlist_sortedlist_r2.py",
+        "test_u13_sortedlist_sortedlist_r1.py",
+        "test_u18_sortedlist_sortedkeylist_r2.py",
+        "test_u21_sortedlist_sortedkeylist_r2.py",
+        "test_u24_sortedset_sortedset_r1.py",
+        "test_u25_sortedset_sortedset_r1.py",
+        "test_u27_sortedset_sortedset_r1.py"
+      ]
+    }
+  ],
+  "cost_usd": 0.116404,
+  "total_tokens": 931069
+}

@@ -1,0 +1,27 @@
+{
+  "project": "sortedcontainers",
+  "exit_status": "Submitted",
+  "seconds": 1142,
+  "model_calls": 44,
+  "prompt_tokens": 287048,
+  "completion_tokens": 94908,
+  "total_tokens": 381956,
+  "token_limit": 400000,
+  "cost_usd": 0.032916,
+  "test_files": [
+    "conftest.py",
+    "test_docs.py",
+    "test_u07_sortedlist_sortedlist_r2.py",
+    "test_u08_sortedlist_sortedlist_r1.py",
+    "test_u09_sortedlist_sortedlist_r1.py",
+    "test_u10_sortedlist_sortedlist_r2.py",
+    "test_u13_sortedlist_sortedlist_r1.py",
+    "test_u15_sortedlist_sortedlist_r1.py",
+    "test_u15_sortedlist_sortedlist_r2.py",
+    "test_u18_sortedlist_sortedkeylist_r1.py",
+    "test_u18_sortedlist_sortedkeylist_r2.py",
+    "test_u24_sortedset_sortedset_r1.py",
+    "test_u25_sortedset_sortedset_r1.py",
+    "test_u26_sortedset_sortedset_r1.py"
+  ]
+}

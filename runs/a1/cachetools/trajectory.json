@@ -1,0 +1,562 @@
+{
+ "steps": [
+  {
+   "tag": "step",
+   "t": 3.5,
+   "tokens_used_total": 2305,
+   "command": "survey",
+   "output": "Project cachetools (cachetools): 16 units, highest risk first.\nunit id | what | risk points | fuzzer | your rounds / confirmed tests | uncovered branches\nu08_cachetools_ttlcache | cachetools: TTLCache.__init__, __contains__, __getitem_ | 18 | not driven | 0 / 0 | 18\nu13_func_funcs | cachetools.func: _cache, fifo_cache, lfu_cache, lru_cac | 28 | not driven | 0 / 0 | 28\nu09_cachetools_tlrucache | cachetools: TLRUCache.__init__, __contains__, __getitem | 22 | not driven | 0 / 0 | 22\nu01_cachetools_cache | cachetools: Cache.__init__, __repr__, __getitem__, __se | 17 | not driven | 0 / 0 | 17\nu10_cachetools_funcs | cachetools: cached | 15 | not driven | 0 / 0 | 15\nu03_cachetools_lfucache | cachetools: LFUCache.__init__, __getitem__, __setitem__ | 5 | not driven | 0 / 0 | 5\nu05_cachetools_mrucache | cachetools: MRUCache.__init__, __getitem__, __setitem__ | 3 | not driven | 0 / 0 | 3\nu11_cachetools_funcs | cachetools: cachedmethod | 5 | not driven | 0 / 0 | 5\nu04_cachetools_lrucache | cachetools: LRUCache.__init__, __getitem__, __setitem__ | 2 | not driven | 0 / 0 | 2\nu07_cachetools__timedcache | cachetools: _TimedCache.__init__, __repr__, __len__, cu | 0 | not driven | 0 / 0 | 0\nu02_cachetools_fifocache | cachetools: FIFOCache.__init__, __setitem__, __delitem_ | 1 | not driven | 0 / 0 | 1\nu15_keys_funcs | cachetools.keys: hashkey, methodkey, typedkey, typedmet | 3 | not driven | 0 / 0 | 3\nu00_cachetools__defaultsize | cachetools: _DefaultSize.__getitem__, __setitem__, pop | 1 | not driven | 0 / 0 | 1\nu06_cachetools_rrcache | cachetools: RRCache.__init__, choice, popitem | 1 | not driven | 0 / 0 | 1\nu12_func__unboundttlcache | cachetools.func: _UnboundTTLCache.__init__, maxsize | 0 | not driven | 0 / 0 | 0\nu14_keys__hashedtuple | cachetools.keys: _HashedTuple.__hash__, __add__, __radd | 1 | not driven | 0 / 0 | 1\n\nConfirmed bug-revealing tests so far: 0 in 0 files; distinct repaired code sites: 0.\nRepair-check queue: empty.\nUse `unit <unit id>` to see a unit's docs, code, risk points and what is still untested.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 9.9,
+   "tokens_used_total": 2305
+  },
+  {
+   "tag": "step",
+   "t": 46.2,
+   "tokens_used_total": 5554,
+   "command": "doc_examples",
+   "output": "Mined 10 documentation examples into _cand/test_docs.py: 10 ran, 4 pass, 0 fail on this code (documented results the code does not produce: strong bug evidence).\nConfirmed bug-revealing tests so far: 0 in 0 files; distinct repaired code sites: 0.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 49.3,
+   "tokens_used_total": 5554
+  },
+  {
+   "tag": "step",
+   "t": 96.4,
+   "tokens_used_total": 8421,
+   "command": "fuzz",
+   "output": "Fuzzer pass 1: drove 48 targets (hash, map-cons, map-ref, memo) against reference models.\nWrote _cand/test_contracts_1.py: 60 shrunk programs, 60 fail on this code (by target: map-cons:TLRUCache x22, map-cons:TTLCache x10, map-ref:TLRUCache x8, memo:cachetools.cached x4, memo:cachetools.func.lfu_cache x4, memo:cachetools.func.rr_cache x4, memo:cachetools.func.fifo_cache x2, memo:cachetools.func.lru_cache x2). 15 queued for the repair check.\n  CONFIRMED _cand/test_contracts_1.py::test_contract_tlrucache_26  (bug near cachetools/__init__.py line 599)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_tlrucache_59  (bug near cachetools/__init__.py line 574)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_tlrucache_23  (bug near cachetools/__init__.py line 599)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_cached_09  (bug near cachetools/__init__.py line 686)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_rr_cache_18  (bug near cachetools/func.py line 106)\nConfirmed bug-revealing tests so far: 5 in 1 files; distinct repaired code sites: 3.\nRepair-check queue: 10 failing tests still waiting (_cand/test_contracts_1.py: 10). Run `confirm` to check them.\nMore fuzzing passes are available (`fuzz`); each builds on the repairs confirmed so far.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 123.1,
+   "tokens_used_total": 8421,
+   "output": "  CONFIRMED _cand/test_contracts_1.py::test_contract_tlrucache_43  (bug near cachetools/__init__.py line 546)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_rr_cache_19  (bug near (earlier repair))\n  CONFIRMED _cand/test_contracts_1.py::test_contract_fifo_cache_10  (bug near cachetools/func.py line 47)\n  rejected  _cand/test_contracts_1.py::test_contract_tlrucache_29  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_mru_cache_37  (bug near cachetools/func.py line 92)\nConfirmed bug-revealing tests so far: 9 in 1 files; distinct repaired code sites: 6.\nRepair-check queue: 5 failing tests still waiting (_cand/test_contracts_1.py: 5). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 146.1,
+   "tokens_used_total": 8421,
+   "output": "  CONFIRMED _cand/test_contracts_1.py::test_contract_lru_cache_15  (bug near cachetools/func.py line 75)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_lfu_cache_35  (bug near cachetools/func.py line 61)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_ttlcache_53  (bug near cachetools/__init__.py line 416)\n  CONFIRMED _cand/test_contracts_1.py::test_contract_ttlcache_40  (bug near cachetools/__init__.py line 416)\n  rejected  _cand/test_contracts_1.py::test_contract_cached_34  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 13 in 1 files; distinct repaired code sites: 9.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "format-error",
+   "t": 149.5,
+   "tokens_used_total": 8421
+  },
+  {
+   "tag": "step",
+   "t": 203.5,
+   "tokens_used_total": 12308,
+   "command": "fuzz",
+   "output": "Fuzzer pass 2: drove 48 targets (hash, map-cons, map-ref, memo) against reference models.\nWrote _cand/test_contracts_2.py: 8 shrunk programs, 8 fail on this code (by target: memo:cachetools.cached x4, memo:cachetools.func.ttl_cache x2, map-cons:TTLCache x2). 8 queued for the repair check.\nConfirmed bug-revealing tests so far: 13 in 1 files; distinct repaired code sites: 9.\nRepair-check queue: 8 failing tests still waiting (_cand/test_contracts_2.py: 8). Run `confirm` to check them.\nMore fuzzing passes are available (`fuzz`); each builds on the repairs confirmed so far.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 223.8,
+   "tokens_used_total": 12308,
+   "output": "  CONFIRMED _cand/test_contracts_2.py::test_contract_ttl_cache_03  (bug near cachetools/func.py line 119)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_ttlcache_06  (bug near cachetools/__init__.py line 441)\n  rejected  _cand/test_contracts_2.py::test_contract_cached_01  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_2.py::test_contract_cached_05  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  CONFIRMED _cand/test_contracts_2.py::test_contract_ttl_cache_02  (bug near cachetools/func.py line 119)\nConfirmed bug-revealing tests so far: 16 in 2 files; distinct repaired code sites: 11.\nRepair-check queue: 3 failing tests still waiting (_cand/test_contracts_2.py: 3). Run `confirm` to check them.\n"
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 226.4,
+   "tokens_used_total": 12308,
+   "output": "  CONFIRMED _cand/test_contracts_2.py::test_contract_ttlcache_07  (bug near (earlier repair))\n  rejected  _cand/test_contracts_2.py::test_contract_cached_00  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_2.py::test_contract_cached_04  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 17 in 2 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "step",
+   "t": 285.0,
+   "tokens_used_total": 16808,
+   "command": "fuzz",
+   "output": "Fuzzer pass 3: drove 48 targets (hash, map-cons, map-ref, memo) against reference models.\nWrote _cand/test_contracts_3.py: 4 shrunk programs, 4 fail on this code (by target: memo:cachetools.cached x4). 4 queued for the repair check.\nConfirmed bug-revealing tests so far: 17 in 2 files; distinct repaired code sites: 11.\nRepair-check queue: 4 failing tests still waiting (_cand/test_contracts_3.py: 4). Run `confirm` to check them.\nMore fuzzing passes are available (`fuzz`); each builds on the repairs confirmed so far.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 287.6,
+   "tokens_used_total": 16808,
+   "output": "  rejected  _cand/test_contracts_3.py::test_contract_cached_03  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_3.py::test_contract_cached_00  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_3.py::test_contract_cached_02  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_3.py::test_contract_cached_01  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 17 in 2 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "step",
+   "t": 341.4,
+   "tokens_used_total": 21072,
+   "command": "fuzz",
+   "output": "Fuzzer pass 4: drove 48 targets (hash, map-cons, map-ref, memo) against reference models.\nWrote _cand/test_contracts_4.py: 4 shrunk programs, 4 fail on this code (by target: memo:cachetools.cached x4). 4 queued for the repair check.\nConfirmed bug-revealing tests so far: 17 in 2 files; distinct repaired code sites: 11.\nRepair-check queue: 4 failing tests still waiting (_cand/test_contracts_4.py: 4). Run `confirm` to check them.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 344.1,
+   "tokens_used_total": 21072,
+   "output": "  rejected  _cand/test_contracts_4.py::test_contract_cached_03  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_4.py::test_contract_cached_00  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_4.py::test_contract_cached_02  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_contracts_4.py::test_contract_cached_01  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 17 in 2 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "step",
+   "t": 365.5,
+   "tokens_used_total": 25788,
+   "command": "fuzz --long",
+   "output": "Fuzzer pass long: drove 48 targets (hash, map-cons, map-ref, memo) against reference models.\nWrote _cand/test_contracts_long.py: 73 shrunk programs, 4 fail on this code (by target: map-ref:Cache x4, map-cons:Cache x4, map-ref:FIFOCache x4, map-cons:FIFOCache x4, map-ref:LFUCache x4, map-cons:LFUCache x4, map-ref:LRUCache x4, map-cons:LRUCache x4). 4 queued for the repair check.\n  CONFIRMED _cand/test_contracts_long.py::test_contract_ttlcache_54  (bug near (earlier repair))\n  CONFIRMED _cand/test_contracts_long.py::test_contract_tlrucache_48  (bug near (earlier repair))\n  CONFIRMED _cand/test_contracts_long.py::test_contract_ttlcache_56  (bug near (earlier repair))\n  CONFIRMED _cand/test_contracts_long.py::test_contract_ttlcache_53  (bug near (earlier repair))\nConfirmed bug-revealing tests so far: 21 in 3 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 368.9,
+   "tokens_used_total": 25788
+  },
+  {
+   "tag": "step",
+   "t": 373.0,
+   "tokens_used_total": 30348,
+   "command": "survey",
+   "output": "Project cachetools (cachetools): 16 units, highest risk first.\nunit id | what | risk points | fuzzer | your rounds / confirmed tests | uncovered branches\nu08_cachetools_ttlcache | cachetools: TTLCache.__init__, __contains__, __getitem_ | 18 | hash,map-cons,map-ref,memo | 0 / 0 | 18\nu13_func_funcs | cachetools.func: _cache, fifo_cache, lfu_cache, lru_cac | 28 | hash,map-cons,map-ref,memo | 0 / 0 | 28\nu09_cachetools_tlrucache | cachetools: TLRUCache.__init__, __contains__, __getitem | 22 | hash,map-cons,map-ref,memo | 0 / 0 | 22\nu01_cachetools_cache | cachetools: Cache.__init__, __repr__, __getitem__, __se | 17 | hash,map-cons,map-ref,memo | 0 / 0 | 17\nu10_cachetools_funcs | cachetools: cached | 15 | hash,map-cons,map-ref,memo | 0 / 0 | 15\nu03_cachetools_lfucache | cachetools: LFUCache.__init__, __getitem__, __setitem__ | 5 | hash,map-cons,map-ref,memo | 0 / 0 | 5\nu05_cachetools_mrucache | cachetools: MRUCache.__init__, __getitem__, __setitem__ | 3 | hash,map-cons,map-ref,memo | 0 / 0 | 3\nu11_cachetools_funcs | cachetools: cachedmethod | 5 | hash,map-cons,map-ref,memo | 0 / 0 | 5\nu04_cachetools_lrucache | cachetools: LRUCache.__init__, __getitem__, __setitem__ | 2 | hash,map-cons,map-ref,memo | 0 / 0 | 2\nu07_cachetools__timedcache | cachetools: _TimedCache.__init__, __repr__, __len__, cu | 0 | hash,map-cons,map-ref,memo | 0 / 0 | 0\nu02_cachetools_fifocache | cachetools: FIFOCache.__init__, __setitem__, __delitem_ | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\nu15_keys_funcs | cachetools.keys: hashkey, methodkey, typedkey, typedmet | 3 | hash,map-cons,map-ref,memo | 0 / 0 | 3\nu00_cachetools__defaultsize | cachetools: _DefaultSize.__getitem__, __setitem__, pop | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\nu06_cachetools_rrcache | cachetools: RRCache.__init__, choice, popitem | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\nu12_func__unboundttlcache | cachetools.func: _UnboundTTLCache.__init__, maxsize | 0 | hash,map-cons,map-ref,memo | 0 / 0 | 0\nu14_keys__hashedtuple | cachetools.keys: _HashedTuple.__hash__, __add__, __radd | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\n\nConfirmed bug-revealing tests so far: 21 in 3 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\nUse `unit <unit id>` to see a unit's docs, code, risk points and what is still untested.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 376.3,
+   "tokens_used_total": 30348
+  },
+  {
+   "tag": "step",
+   "t": 393.1,
+   "tokens_used_total": 35660,
+   "command": "ls -la tests/",
+   "output": "total 84\ndrwxr-xr-x 2 root root 4096 Nov 13 05:30 .\ndrwxr-xr-x 8 root root 4096 Nov 14 03:46 ..\n-rw-r--r-- 1 root root 9743 Nov 13 03:22 __init__.py\n-rw-r--r-- 1 root root  148 Nov 13 03:22 test_cache.py\n-rw-r--r-- 1 root root 6685 Nov 13 03:22 test_cached.py\n-rw-r--r-- 1 root root 6509 Nov 13 03:22 test_cachedmethod.py\n-rw-r--r-- 1 root root 1376 Nov 13 03:22 test_fifo.py\n-rw-r--r-- 1 root root 4847 Nov 13 03:22 test_func.py\n-rw-r--r-- 1 root root 4768 Nov 13 03:22 test_keys.py\n-rw-r--r-- 1 root root  740 Nov 13 03:22 test_lfu.py\n-rw-r--r-- 1 root root 1370 Nov 13 03:22 test_lru.py\n-rw-r--r-- 1 root root 1917 Nov 13 03:22 test_mru.py\n-rw-r--r-- 1 root root  831 Nov 13 03:22 test_rr.py\n-rw-r--r-- 1 root root 2047 Nov 13 03:22 test_tlru.py\n-rw-r--r-- 1 root root 3981 Nov 13 03:22 test_ttl.py\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 397.4,
+   "tokens_used_total": 35660
+  },
+  {
+   "tag": "step",
+   "t": 400.3,
+   "tokens_used_total": 40865,
+   "command": "cat tests/test_ttl.py",
+   "output": "import math\nimport unittest\n\nfrom cachetools import TTLCache\n\nfrom . import CacheTestMixin\n\n\nclass Timer:\n    def __init__(self, auto=False):\n        self.auto = auto\n        self.time = 0\n\n    def __call__(self):\n        if self.auto:\n            self.time += 1\n        return self.time\n\n    def tick(self):\n        self.time += 1\n\n\nclass TTLTestCache(TTLCache):\n    def __init__(self, maxsize, ttl=math.inf, **kwargs):\n        TTLCache.__init__(self, maxsize, ttl=ttl, timer=Timer(), **kwargs)\n\n\nclass TTLCacheTest(unittest.TestCase, CacheTestMixin):\n    Cache = TTLTestCache\n\n    pass\n\n    def test_ttl_lru(self):\n        cache = TTLCache(maxsize=2, ttl=1, timer=Timer())\n\n        cache[1] = 1\n        cache[2] = 2\n        cache[3] = 3\n\n        self.assertEqual(len(cache), 2)\n        self.assertNotIn(1, cache)\n        self.assertEqual(cache[2], 2)\n        self.assertEqual(cache[3], 3)\n\n        cache[2]\n        cache[4] = 4\n        self.assertEqual(len(cache), 2)\n        self.assertNotIn(1, cache)\n        self.assertEqual(cache[2], 2)\n        self.assertNotIn(3, cache)\n        self.assertEqual(cache[4], 4)\n\n        cache[5] = 5\n        self.assertEqual(len(cache), 2)\n        self.assertNotIn(1, cache)\n        self.assertNotIn(2, cache)\n        self.assertNotIn(3, cache)\n        self.assertEqual(cache[4], 4)\n        self.assertEqual(cache[5], 5)\n\n    def test_ttl_expire(self):\n        cache = TTLCache(maxsize=3, ttl=3, timer=Timer())\n        with cache.timer as time:\n            self.assertEqual(time, cache.timer())\n        self.assertEqual(3, cache.ttl)\n\n        cache[1] = 1\n        cache.timer.tick()\n        cache[2] = 2\n        cache.timer.tick()\n        cache[3] = 3\n        self.assertEqual(2, cache.timer())\n\n        self.assertEqual({1, 2, 3}, set(cache))\n        self.assertEqual(3, len(cache))\n        self.assertEqual(1, cache[1])\n        self.assertEqual(2, cache[2])\n        self.assertEqual(3, cache[3])\n\n        items = cache.expire()\n        self.assertEqual(set(), set(items))\n        self.assertEqual({1, 2, 3}, set(cache))\n        self.assertEqual(3, len(cache))\n        self.assertEqual(1, cache[1])\n        self.assertEqual(2, cache[2])\n        self.assertEqual(3, cache[3])\n\n        items = cache.expire(3)\n        self.assertEqual({(1, 1)}, set(items))\n        self.assertEqual({2, 3}, set(cache))\n        self.assertEqual(2, len(cache))\n        self.assertNotIn(1, cache)\n        self.assertEqual(2, cache[2])\n        self.assertEqual(3, cache[3])\n\n        items = cache.expire(4)\n        self.assertEqual({(2, 2)}, set(items))\n        self.assertEqual({3}, set(cache))\n        self.assertEqual(1, len(cache))\n        self.assertNotIn(1, cache)\n        self.assertNotIn(2, cache)\n        self.assertEqual(3, cache[3])\n\n        items = cache.expire(5)\n        self.assertEqual({(3, 3)}, set(items))\n        self.assertEqual(set(), set(cache))\n        self.assertEqual(0, len(cache))\n        self.assertNotIn(1, cache)\n        self.assertNotIn(2, cache)\n      ",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 403.6,
+   "tokens_used_total": 40865
+  },
+  {
+   "tag": "step",
+   "t": 406.7,
+   "tokens_used_total": 47200,
+   "command": "cat cachetools/ttlcache.py",
+   "output": "cat: cachetools/ttlcache.py: No such file or directory\n",
+   "returncode": 1
+  },
+  {
+   "tag": "format-error",
+   "t": 411.6,
+   "tokens_used_total": 47200
+  },
+  {
+   "tag": "step",
+   "t": 415.2,
+   "tokens_used_total": 52728,
+   "command": "ls -la cachetools/",
+   "output": "total 44\ndrwxr-xr-x 2 root root  4096 Nov 13 05:30 .\ndrwxr-xr-x 8 root root  4096 Nov 14 03:46 ..\n-rw-r--r-- 1 root root 25557 Nov 14 03:40 __init__.py\n-rw-r--r-- 1 root root  3719 Nov 14 03:40 func.py\n-rw-r--r-- 1 root root  1777 Nov 13 03:22 keys.py\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 418.1,
+   "tokens_used_total": 52728
+  },
+  {
+   "tag": "step",
+   "t": 421.9,
+   "tokens_used_total": 58567,
+   "command": "cat cachetools/__init__.py",
+   "output": "\"\"\"Extensible memoizing collections and decorators.\"\"\"\n\n__all__ = (\n    \"Cache\",\n    \"FIFOCache\",\n    \"LFUCache\",\n    \"LRUCache\",\n    \"MRUCache\",\n    \"RRCache\",\n    \"TLRUCache\",\n    \"TTLCache\",\n    \"cached\",\n    \"cachedmethod\",\n)\n\n__version__ = \"5.5.0\"\n\nimport collections\nimport collections.abc\nimport functools\nimport heapq\nimport random\nimport time\n\nfrom . import keys\n\n\nclass _DefaultSize:\n    __slots__ = ()\n\n    def __getitem__(self, _):\n        return 1\n\n    def __setitem__(self, _, value):\n        assert value == 1\n\n    def pop(self, _):\n        return 1\n\n\nclass Cache(collections.abc.MutableMapping):\n    \"\"\"Mutable mapping to serve as a simple cache or cache base class.\"\"\"\n\n    __marker = object()\n\n    __size = _DefaultSize()\n\n    def __init__(self, maxsize, getsizeof=None):\n        if getsizeof:\n            self.getsizeof = getsizeof\n        if self.getsizeof is not Cache.getsizeof:\n            self.__size = dict()\n        self.__data = dict()\n        self.__currsize = 0\n        self.__maxsize = maxsize\n\n    def __repr__(self):\n        return \"%s(%s, maxsize=%r, currsize=%r)\" % (\n            self.__class__.__name__,\n            repr(self.__data),\n            self.__maxsize,\n            self.__currsize,\n        )\n\n    def __getitem__(self, key):\n        try:\n            return self.__data[key]\n        except KeyError:\n            return self.__missing__(key)\n\n    def __setitem__(self, key, value):\n        maxsize = self.__maxsize\n        size = self.getsizeof(value)\n        if size > maxsize:\n            raise ValueError(\"value too large\")\n        if key not in self.__data or self.__size[key] < size:\n            while self.__currsize + size > maxsize:\n                self.popitem()\n        if key in self.__data:\n            diffsize = size - self.__size[key]\n        else:\n            diffsize = size\n        self.__data[key] = value\n        self.__size[key] = size\n        self.__currsize += diffsize\n\n    def __delitem__(self, key):\n        size = self.__size.pop(key)\n        del self.__data[key]\n        self.__currsize -= size\n\n    def __contains__(self, key):\n        return key in self.__data\n\n    def __missing__(self, key):\n        raise KeyError(key)\n\n    def __iter__(self):\n        return iter(self.__data)\n\n    def __len__(self):\n        return len(self.__data)\n\n    def get(self, key, default=None):\n        if key in self:\n            return self[key]\n        else:\n            return default\n\n    def pop(self, key, default=__marker):\n        if key in self:\n            value = self[key]\n            del self[key]\n        elif default is self.__marker:\n            raise KeyError(key)\n        else:\n            value = default\n        return value\n\n    def setdefault(self, key, default=None):\n        if key in self:\n            value = self[key]\n        else:\n            self[key] = value = default\n        return value\n\n    @property\n    def maxsize(self):\n        \"\"\"The maximum size of the cache.\"\"\"\n        return self.__maxsize\n\n    @propert",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 425.1,
+   "tokens_used_total": 58567
+  },
+  {
+   "tag": "step",
+   "t": 431.5,
+   "tokens_used_total": 66218,
+   "command": "ls -la _cand/",
+   "output": "total 600\ndrwxr-xr-x 2 root root   4096 Nov 14 03:45 .\ndrwxr-xr-x 8 root root   4096 Nov 14 03:46 ..\n-rw-r--r-- 1 root root    349 Nov 14 03:46 conftest.py\n-rw-r--r-- 1 root root  27745 Nov 14 03:41 test_contracts_1.py\n-rw-r--r-- 1 root root  10075 Nov 14 03:43 test_contracts_2.py\n-rw-r--r-- 1 root root   8515 Nov 14 03:44 test_contracts_3.py\n-rw-r--r-- 1 root root   8515 Nov 14 03:45 test_contracts_4.py\n-rw-r--r-- 1 root root 518638 Nov 14 03:45 test_contracts_long.py\n-rw-r--r-- 1 root root  14418 Nov 14 03:40 test_docs.py\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 436.0,
+   "tokens_used_total": 66218
+  },
+  {
+   "tag": "step",
+   "t": 439.9,
+   "tokens_used_total": 72832,
+   "command": "head -100 _cand/test_contracts_1.py",
+   "output": "# Generated by the contract fuzzer: random operation sequences checked against a reference\n# model or protocol contracts, shrunk with delta debugging.\nimport cachetools\nimport cachetools.func\nimport bisect\nimport functools\nimport itertools\n\n\nclass _Clock:\n    def __init__(self):\n        self.t = 0\n\n    def __call__(self):\n        return self.t\n\n\ndef _neg(x):\n    return -x\n\ndef _half(x):\n    return x // 2\n\n\ndef _far(*args):\n    nums = [a for a in args if isinstance(a, (int, float)) and not isinstance(a, bool)]\n    return (nums[-1] if nums else 0) + 10\n\n\n_MISS = object()\n\n\ndef _outcome(f):\n    try:\n        return (\"ok\", f())\n    except Exception as e:  # noqa: BLE001\n        return (\"raises\", type(e).__name__)\n\n\ndef _same(f, g, what):\n    a, b = _outcome(f), _outcome(g)\n    assert a == b, f\"{what}: got {a!r}, reference {b!r}\"\n\n\ndef _same_effect(f, g, what):\n    a, b = _outcome(f), _outcome(g)\n    assert a[0] == b[0] and (a[0] == \"ok\" or a == b), f\"{what}: got {a!r}, reference {b!r}\"\n\n\ndef _sorted(xs, key):\n    return sorted(xs, key=key)\n\n\ndef _ins(ref, key, *xs):\n    ref.extend(xs)\n    ref.sort(key=key)\n\n\ndef _disc(ref, x):\n    if x in ref:\n        ref.remove(x)\n\n\ndef _rem(ref, x):\n    ref.remove(x)\n\n\ndef _bis(ref, key, x, side):\n    keys = [key(v) if key else v for v in ref]\n    k = key(x) if key else x\n    return bisect.bisect_left(keys, k) if side == \"left\" else bisect.bisect_right(keys, k)\n\n\ndef _check_map(m, ref, key, ordered, probe):\n    assert len(m) == len(ref), f\"len {len(m)} != {len(ref)}\"\n    ks = list(m)\n    if ordered:\n        assert ks == sorted(ref, key=key), f\"iteration order {ks}\"\n    else:\n        assert sorted(ks) == sorted(ref), f\"iteration {ks}\"\n    assert sorted(m.keys()) == sorted(ref.keys()), \"keys()\"\n    assert sorted(m.values()) == sorted(ref.values()), \"values()\"\n    assert sorted(m.items()) == sorted(ref.items()), \"items()\"\n    for k in probe:\n        assert (k in m) == (k in ref), f\"{k} in m\"\n        assert m.get(k, \"?\") == ref.get(k, \"?\"), f\"get({k})\"\n\n\ndef _cons_map(m, probe):\n    # per-key observers first: aggregate ones (len, currsize) may clean up stale entries\n    for k in probe:\n        a = k in m\n        r = _outcome(lambda: m[k])\n        assert (r[0] == \"ok\") == a, f\"{k} in m is {a} but m[{k}] gives {r}\"\n        b = m.get(k, _MISS) is not _MISS\n        assert a == b, f\"{k} in m is {a} but get() says {b}\"\n    ks = list(m)\n    assert len(ks) == len(set(ks)), f\"duplicate keys {ks}\"\n    for k in ks:\n        assert k in m, f\"iterated key {k} not in m\"\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 444.1,
+   "tokens_used_total": 72832
+  },
+  {
+   "tag": "step",
+   "t": 450.4,
+   "tokens_used_total": 80452,
+   "command": "grep -n \"test_contract_ttlcache\" _cand/test_contracts_long.py | head -20",
+   "output": "6715:def test_contract_ttlcache_49():\n6880:def test_contract_ttlcache_50():\n7101:def test_contract_ttlcache_51():\n7300:def test_contract_ttlcache_52():\n7497:def test_contract_ttlcache_53():\n7610:def test_contract_ttlcache_54():\n7696:def test_contract_ttlcache_55():\n7793:def test_contract_ttlcache_56():\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 454.3,
+   "tokens_used_total": 80452
+  },
+  {
+   "tag": "step",
+   "t": 459.1,
+   "tokens_used_total": 87699,
+   "command": "sed -n '7497,7600p' _cand/test_contracts_long.py",
+   "output": "def test_contract_ttlcache_53():\n    clock = _Clock()\n    m = cachetools.TTLCache(maxsize=3, ttl=10, timer=clock)\n    _c_set(m, 5, 44, range(8))\n    _c_get(m, 1, range(8))\n    _outcome(lambda: m.setdefault())\n    _cons_map(m, range(8))\n    _outcome(lambda: m.expire())\n    _cons_map(m, range(8))\n    clock.t += 1\n    _c_popitem(m, range(8))\n    _c_pop(m, 0, range(8))\n    _c_get(m, 7, range(8))\n    _c_popitem(m, range(8))\n    _c_del(m, 2, range(8))\n    _c_set(m, 0, 27, range(8))\n    _c_set(m, 6, 45, range(8))\n    _c_get(m, 4, range(8))\n    _c_set(m, 0, 58, range(8))\n    _c_set(m, 2, 1, range(8))\n    _c_setdefault(m, 7, 0, range(8))\n    clock.t += 1\n    _outcome(lambda: m.get())\n    _cons_map(m, range(8))\n    _c_popitem(m, range(8))\n    clock.t += 10\n    _c_setdefault(m, 2, 40, range(8))\n    _c_setdefault(m, 4, 89, range(8))\n    clock.t += 1\n    _c_pop(m, 6, range(8))\n    _c_pop(m, 2, range(8))\n    clock.t += 4\n    clock.t += 1\n    _c_set(m, 2, 41, range(8))\n    clock.t += 4\n    _outcome(lambda: m.setdefault())\n    _cons_map(m, range(8))\n    _c_set(m, 7, 85, range(8))\n    _c_del(m, 3, range(8))\n    clock.t += 10\n    clock.t += 1\n    _c_get(m, 2, range(8))\n    _outcome(lambda: m.get())\n    _cons_map(m, range(8))\n    clock.t += 1\n    clock.t += 5\n    _c_popitem(m, range(8))\n    _c_clear(m, range(8))\n    _c_set(m, 5, 61, range(8))\n    clock.t += 10\n    _c_popitem(m, range(8))\n    _c_popitem(m, range(8))\n    _outcome(lambda: m.get())\n    _cons_map(m, range(8))\n    _outcome(lambda: m.pop())\n    _cons_map(m, range(8))\n    _outcome(lambda: m.pop())\n    _cons_map(m, range(8))\n    _c_popitem(m, range(8))\n    _c_set(m, 4, 34, range(8))\n    _c_set(m, 0, 69, range(8))\n    _c_del(m, 5, range(8))\n    _c_set(m, 4, 99, range(8))\n    _c_clear(m, range(8))\n    clock.t += 10\n    _outcome(lambda: m.expire())\n    _cons_map(m, range(8))\n    clock.t += 10\n    _c_get(m, 3, range(8))\n    _c_popitem(m, range(8))\n    clock.t += 5\n    _c_del(m, 7, range(8))\n    _c_set(m, 6, 40, range(8))\n    clock.t += 4\n    _c_del(m, 4, range(8))\n    _c_set(m, 7, 69, range(8))\n    clock.t += 1\n    _outcome(lambda: m.setdefault())\n    _cons_map(m, range(8))\n    _c_set(m, 7, 17, range(8))\n    _c_set(m, 0, 51, range(8))\n    clock.t += 1\n    clock.t += 1\n    _c_get(m, 1, range(8))\n    _c_setdefault(m, 4, 28, range(8))\n    _c_setdefault(m, 4, 37, range(8))\n    _c_del(m, 2, range(8))\n    _c_setdefault(m, 3, 74, range(8))\n    clock.t += 10\n    _c_get(m, 4, range(8))\n    clock.t += 1\n    _c_set(m, 6, 39, range(8))\n    _c_setdefault(m, 3, 51, range(8))\n    _c_del(m, 7, range(8))\n    _c_set(m, 4, 10, range(8))\n    _c_set(m, 7, 17, range(8))\n    _c_del(m, 5, range(8))\n    _c_get(m, 2, range(8))\n    _c_set(m, 0, 3, range(8))\n    _outcome(lambda: m.setdefault())\n    _cons_map(m, range(8))\n    clock.t += 10\n    _c_set(m, 5, 87, range(8))\n    _c_set(m, 3, 3, range(8))\n",
+   "returncode": 0
+  },
+  {
+   "tag": "step",
+   "t": 463.9,
+   "tokens_used_total": 96337,
+   "command": "unit 08",
+   "output": "Unknown unit 08. Run `survey` for the list.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "step",
+   "t": 467.1,
+   "tokens_used_total": 105072,
+   "command": "survey 2>&1 | head -30",
+   "output": "Project cachetools (cachetools): 16 units, highest risk first.\nunit id | what | risk points | fuzzer | your rounds / confirmed tests | uncovered branches\nu08_cachetools_ttlcache | cachetools: TTLCache.__init__, __contains__, __getitem_ | 18 | hash,map-cons,map-ref,memo | 0 / 0 | 18\nu13_func_funcs | cachetools.func: _cache, fifo_cache, lfu_cache, lru_cac | 28 | hash,map-cons,map-ref,memo | 0 / 0 | 28\nu09_cachetools_tlrucache | cachetools: TLRUCache.__init__, __contains__, __getitem | 22 | hash,map-cons,map-ref,memo | 0 / 0 | 22\nu01_cachetools_cache | cachetools: Cache.__init__, __repr__, __getitem__, __se | 17 | hash,map-cons,map-ref,memo | 0 / 0 | 17\nu10_cachetools_funcs | cachetools: cached | 15 | hash,map-cons,map-ref,memo | 0 / 0 | 15\nu03_cachetools_lfucache | cachetools: LFUCache.__init__, __getitem__, __setitem__ | 5 | hash,map-cons,map-ref,memo | 0 / 0 | 5\nu05_cachetools_mrucache | cachetools: MRUCache.__init__, __getitem__, __setitem__ | 3 | hash,map-cons,map-ref,memo | 0 / 0 | 3\nu11_cachetools_funcs | cachetools: cachedmethod | 5 | hash,map-cons,map-ref,memo | 0 / 0 | 5\nu04_cachetools_lrucache | cachetools: LRUCache.__init__, __getitem__, __setitem__ | 2 | hash,map-cons,map-ref,memo | 0 / 0 | 2\nu07_cachetools__timedcache | cachetools: _TimedCache.__init__, __repr__, __len__, cu | 0 | hash,map-cons,map-ref,memo | 0 / 0 | 0\nu02_cachetools_fifocache | cachetools: FIFOCache.__init__, __setitem__, __delitem_ | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\nu15_keys_funcs | cachetools.keys: hashkey, methodkey, typedkey, typedmet | 3 | hash,map-cons,map-ref,memo | 0 / 0 | 3\nu00_cachetools__defaultsize | cachetools: _DefaultSize.__getitem__, __setitem__, pop | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\nu06_cachetools_rrcache | cachetools: RRCache.__init__, choice, popitem | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\nu12_func__unboundttlcache | cachetools.func: _UnboundTTLCache.__init__, maxsize | 0 | hash,map-cons,map-ref,memo | 0 / 0 | 0\nu14_keys__hashedtuple | cachetools.keys: _HashedTuple.__hash__, __add__, __radd | 1 | hash,map-cons,map-ref,memo | 0 / 0 | 1\n\nConfirmed bug-revealing tests so far: 21 in 3 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\nUse `unit <unit id>` to see a unit's docs, code, risk points and what is still untested.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "step",
+   "t": 471.7,
+   "tokens_used_total": 114771,
+   "command": "grep -n \"class TTLCache\" cachetools/__init__.py",
+   "output": "376:class TTLCache(_TimedCache):\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 474.7,
+   "tokens_used_total": 114771
+  },
+  {
+   "tag": "step",
+   "t": 479.1,
+   "tokens_used_total": 123568,
+   "command": "sed -n '376,500p' cachetools/__init__.py",
+   "output": "class TTLCache(_TimedCache):\n    \"\"\"LRU Cache implementation with per-item time-to-live (TTL) value.\"\"\"\n\n    class _Link:\n        __slots__ = (\"key\", \"expires\", \"next\", \"prev\")\n\n        def __init__(self, key=None, expires=None):\n            self.key = key\n            self.expires = expires\n\n        def __reduce__(self):\n            return TTLCache._Link, (self.key, self.expires)\n\n        def unlink(self):\n            next = self.next\n            prev = self.prev\n            prev.next = next\n            next.prev = prev\n\n    def __init__(self, maxsize, ttl, timer=time.monotonic, getsizeof=None):\n        _TimedCache.__init__(self, maxsize, timer, getsizeof)\n        self.__root = root = TTLCache._Link()\n        root.prev = root.next = root\n        self.__links = collections.OrderedDict()\n        self.__ttl = ttl\n\n    def __contains__(self, key):\n        try:\n            link = self.__links[key]  # no reordering\n        except KeyError:\n            return False\n        else:\n            return self.timer() < link.expires\n\n    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n\n    def __setitem__(self, key, value, cache_setitem=Cache.__setitem__):\n        with self.timer as time:\n            self.expire(time)\n            cache_setitem(self, key, value)\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            self.__links[key] = link = TTLCache._Link(key)\n        else:\n            link.unlink()\n        link.expires = time + self.__ttl\n        link.next = root = self.__root\n        link.prev = prev = root.prev\n        prev.next = root.prev = link\n\n    def __delitem__(self, key, cache_delitem=Cache.__delitem__):\n        cache_delitem(self, key)\n        link = self.__links.pop(key)\n        link.unlink()\n        if not (self.timer() <= link.expires):\n            raise KeyError(key)\n\n    def __iter__(self):\n        root = self.__root\n        curr = root.next\n        while curr is not root:\n            # \"freeze\" time for iterator access\n            with self.timer as time:\n                if time < curr.expires:\n                    yield curr.key\n            curr = curr.next\n\n    def __setstate__(self, state):\n        self.__dict__.update(state)\n        root = self.__root\n        root.prev = root.next = root\n        for link in sorted(self.__links.values(), key=lambda obj: obj.expires):\n            link.next = root\n            link.prev = prev = root.prev\n            prev.next = root.prev = link\n        self.expire(self.timer())\n\n    @property\n    def ttl(self):\n        \"\"\"The time-to-live value of the cache's items.\"\"\"\n        return self.__ttl\n\n    def expire(self, time=None):\n        \"\"\"Remove expired items from the cache",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 507.6,
+   "tokens_used_total": 123568
+  },
+  {
+   "tag": "model-error",
+   "t": 517.3,
+   "tokens_used_total": 123568,
+   "error": "RuntimeError: No valid cost information available from OpenRouter API for model qwen/qwen3.5-9b: Usage {'prompt_tokens': 9185, 'completion_tokens': 256, 'total_tokens': 9441, 'cost': 0, 'is_byok': False, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video"
+  },
+  {
+   "tag": "step",
+   "t": 594.7,
+   "tokens_used_total": 134559,
+   "command": "cat > _cand/test_ttl_boundary.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\n\ndef test_ttl_expire_boundary_inclusive():\n    \"\"\"Test that expire() uses the same boundary as __contains__ and __getitem__.\n    \n    According to the code:\n    - __contains__ uses: timer() < link.expires (exclusive)\n    - __getitem__ uses: timer() <= link.expires (inclusive)\n    - __delitem__ uses: timer() <= link.expires (inclusive)\n    - expire() uses: time < curr.expires (exclusive)\n    \n    This is inconsistent! expire() should use <= to match the others.\n    \"\"\"\n    from cachetools import TTLCache\n    \n    class MockTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n        def __enter__(self):\n            return self\n        def __exit__(self, *args):\n            pass\n    \n    timer = MockTimer()\n    cache = TTLCache(maxsize=10, ttl=100, timer=timer)\n    \n    # Set an item with TTL=100, so it expires at time 100\n    cache[1] = \"value1\"\n    \n    # At time 100, the item should still be valid (<= 100)\n    timer.t = 100\n    assert 1 in cache, \"Item should be in cache at time 100\"\n    assert cache[1] == \"value1\", \"Item should be accessible at time 100\"\n    \n    # But expire() with time=100 might remove it due to < comparison\n    # Let's check what expire returns\n    expired = list(cache.expire(100))\n    # If the bug exists, expire() would remove the item (because 100 < 100 is False,\n    # so the while loop should NOT enter... wait, let me re-read)\n    \n    # Actually, looking at expire():\n    # while curr is not root and not (time < curr.expires):\n    # This means: while not expired, continue\n    # So if time=100 and expires=100, then time < expires is False,\n    # so not(False) is True, so the loop enters and removes the item!\n    # That's the bug!\n    \n    # At time 100, the item should NOT be expired\n    # But expire(100) will remove it because 100 < 100 is False, so not(False)=True\n    # This is wrong - it should use <= so that at time=100, 100 <= 100 is True,\n    # so the item is considered expired and removed.\n    \n    # Hmm wait, let me re-read the logic more carefully\n    # expire() removes items that are expired\n    # An item is expired when timer() >= expires (or timer() > expires?)\n    \n    # Looking at __contains__:\n    # return self.timer() < link.expires  # True means NOT expired\n    # So expired when timer() >= link.expires\n    \n    # Looking at __getitem__:\n    # expired = not (self.timer() <= link.expires)\n    # So expired when timer() > link.expires\n    \n    # There's an inconsistency between __contains__ and __getitem__!\n    # __contains__ says expired when timer() >= expires\n    # __getitem__ says expired when timer() > expires\n    \n    # Let me test this inconsistency\n    pass\n\n\ndef test_contains_vs_getitem_boundary():\n    \"\"\"Test the inconsistency between __contains__ and __getitem__.\n    \n    __contains__ uses: timer() < link.expires (so item is in cache when timer < expires",
+   "output": "Ran _cand/test_ttl_boundary.py: 2 tests, 1 pass (no bug shown there), 1 fail.\n  FAILS test_ttl_expire_boundary_inclusive: E   assert 1 in TTLCache({}, maxsize=10, currsize=0)\n1 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_boundary.py::test_ttl_expire_boundary_inclusive  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 21 in 3 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 614.8,
+   "tokens_used_total": 134559
+  },
+  {
+   "tag": "step",
+   "t": 618.8,
+   "tokens_used_total": 144883,
+   "command": "sed -n '376,480p' cachetools/__init__.py",
+   "output": "class TTLCache(_TimedCache):\n    \"\"\"LRU Cache implementation with per-item time-to-live (TTL) value.\"\"\"\n\n    class _Link:\n        __slots__ = (\"key\", \"expires\", \"next\", \"prev\")\n\n        def __init__(self, key=None, expires=None):\n            self.key = key\n            self.expires = expires\n\n        def __reduce__(self):\n            return TTLCache._Link, (self.key, self.expires)\n\n        def unlink(self):\n            next = self.next\n            prev = self.prev\n            prev.next = next\n            next.prev = prev\n\n    def __init__(self, maxsize, ttl, timer=time.monotonic, getsizeof=None):\n        _TimedCache.__init__(self, maxsize, timer, getsizeof)\n        self.__root = root = TTLCache._Link()\n        root.prev = root.next = root\n        self.__links = collections.OrderedDict()\n        self.__ttl = ttl\n\n    def __contains__(self, key):\n        try:\n            link = self.__links[key]  # no reordering\n        except KeyError:\n            return False\n        else:\n            return self.timer() < link.expires\n\n    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n\n    def __setitem__(self, key, value, cache_setitem=Cache.__setitem__):\n        with self.timer as time:\n            self.expire(time)\n            cache_setitem(self, key, value)\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            self.__links[key] = link = TTLCache._Link(key)\n        else:\n            link.unlink()\n        link.expires = time + self.__ttl\n        link.next = root = self.__root\n        link.prev = prev = root.prev\n        prev.next = root.prev = link\n\n    def __delitem__(self, key, cache_delitem=Cache.__delitem__):\n        cache_delitem(self, key)\n        link = self.__links.pop(key)\n        link.unlink()\n        if not (self.timer() <= link.expires):\n            raise KeyError(key)\n\n    def __iter__(self):\n        root = self.__root\n        curr = root.next\n        while curr is not root:\n            # \"freeze\" time for iterator access\n            with self.timer as time:\n                if time < curr.expires:\n                    yield curr.key\n            curr = curr.next\n\n    def __setstate__(self, state):\n        self.__dict__.update(state)\n        root = self.__root\n        root.prev = root.next = root\n        for link in sorted(self.__links.values(), key=lambda obj: obj.expires):\n            link.next = root\n            link.prev = prev = root.prev\n            prev.next = root.prev = link\n        self.expire(self.timer())\n\n    @property\n    def ttl(self):\n        \"\"\"The time-to-live value of the cache's items.\"\"\"\n        return self.__ttl\n\n    def expire(self, time=None):\n        \"\"\"Remove expired items from the cache",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 623.0,
+   "tokens_used_total": 144883
+  },
+  {
+   "tag": "step",
+   "t": 627.5,
+   "tokens_used_total": 154668,
+   "command": "sed -n '480,520p' cachetools/__init__.py",
+   "output": "        cache_delitem = Cache.__delitem__\n        cache_getitem = Cache.__getitem__\n        while curr is not root and not (time < curr.expires):\n            expired.append((curr.key, cache_getitem(self, curr.key)))\n            cache_delitem(self, curr.key)\n            del links[curr.key]\n            next = curr.next\n            curr.unlink()\n            curr = next\n        return expired\n\n    def popitem(self):\n        \"\"\"Remove and return the `(key, value)` pair least recently used that\n        has not already expired.\n\n        \"\"\"\n        with self.timer as time:\n            self.expire(time)\n            try:\n                key = next(iter(self.__links))\n            except StopIteration:\n                raise KeyError(\"%s is empty\" % type(self).__name__) from None\n            else:\n                return (key, self.pop(key))\n\n    def __getlink(self, key):\n        value = self.__links[key]\n        self.__links.move_to_end(key)\n        return value\n\n\nclass TLRUCache(_TimedCache):\n    \"\"\"Time aware Least Recently Used (TLRU) cache implementation.\"\"\"\n\n    @functools.total_ordering\n    class _Item:\n        __slots__ = (\"key\", \"expires\", \"removed\")\n\n        def __init__(self, key=None, expires=None):\n            self.key = key\n            self.expires = expires\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 653.4,
+   "tokens_used_total": 154668
+  },
+  {
+   "tag": "step",
+   "t": 658.3,
+   "tokens_used_total": 164332,
+   "command": "sed -n '376,490p' cachetools/__init__.py",
+   "output": "class TTLCache(_TimedCache):\n    \"\"\"LRU Cache implementation with per-item time-to-live (TTL) value.\"\"\"\n\n    class _Link:\n        __slots__ = (\"key\", \"expires\", \"next\", \"prev\")\n\n        def __init__(self, key=None, expires=None):\n            self.key = key\n            self.expires = expires\n\n        def __reduce__(self):\n            return TTLCache._Link, (self.key, self.expires)\n\n        def unlink(self):\n            next = self.next\n            prev = self.prev\n            prev.next = next\n            next.prev = prev\n\n    def __init__(self, maxsize, ttl, timer=time.monotonic, getsizeof=None):\n        _TimedCache.__init__(self, maxsize, timer, getsizeof)\n        self.__root = root = TTLCache._Link()\n        root.prev = root.next = root\n        self.__links = collections.OrderedDict()\n        self.__ttl = ttl\n\n    def __contains__(self, key):\n        try:\n            link = self.__links[key]  # no reordering\n        except KeyError:\n            return False\n        else:\n            return self.timer() < link.expires\n\n    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n\n    def __setitem__(self, key, value, cache_setitem=Cache.__setitem__):\n        with self.timer as time:\n            self.expire(time)\n            cache_setitem(self, key, value)\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            self.__links[key] = link = TTLCache._Link(key)\n        else:\n            link.unlink()\n        link.expires = time + self.__ttl\n        link.next = root = self.__root\n        link.prev = prev = root.prev\n        prev.next = root.prev = link\n\n    def __delitem__(self, key, cache_delitem=Cache.__delitem__):\n        cache_delitem(self, key)\n        link = self.__links.pop(key)\n        link.unlink()\n        if not (self.timer() <= link.expires):\n            raise KeyError(key)\n\n    def __iter__(self):\n        root = self.__root\n        curr = root.next\n        while curr is not root:\n            # \"freeze\" time for iterator access\n            with self.timer as time:\n                if time < curr.expires:\n                    yield curr.key\n            curr = curr.next\n\n    def __setstate__(self, state):\n        self.__dict__.update(state)\n        root = self.__root\n        root.prev = root.next = root\n        for link in sorted(self.__links.values(), key=lambda obj: obj.expires):\n            link.next = root\n            link.prev = prev = root.prev\n            prev.next = root.prev = link\n        self.expire(self.timer())\n\n    @property\n    def ttl(self):\n        \"\"\"The time-to-live value of the cache's items.\"\"\"\n        return self.__ttl\n\n    def expire(self, time=None):\n        \"\"\"Remove expired items from the cache",
+   "returncode": 0
+  },
+  {
+   "tag": "step",
+   "t": 703.9,
+   "tokens_used_total": 176251,
+   "command": "cat > _cand/test_ttl_consistency.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\nclass FakeTimer:\n    def __init__(self, start=0):\n        self.t = start\n    \n    def __call__(self):\n        return self.t\n\ndef test_contains_vs_getitem_at_exact_expiry():\n    \"\"\"Test that __contains__ and __getitem__ agree at exact expiry boundary.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # At exact expiry time, item should be expired\n    timer.t = 10  # exactly at expiry (0 + 10 = 10)\n    \n    # __contains__ should return False at exact expiry\n    assert 1 not in cache, f\"__contains__ should return False at exact expiry, got {1 in cache}\"\n    \n    # __getitem__ should also raise KeyError at exact expiry (not return value)\n    with pytest.raises(KeyError):\n        cache[1]\n\ndef test_contains_vs_expire_at_exact_expiry():\n    \"\"\"Test that __contains__ and expire agree at exact expiry boundary.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # At exact expiry time\n    timer.t = 10\n    \n    # expire() should remove the item at exact expiry\n    expired = cache.expire(10)\n    assert expired == [(1, \"value1\")], f\"expire should remove item at exact expiry, got {expired}\"\n    \n    # After expire, __contains__ should return False\n    assert 1 not in cache, f\"After expire, __contains__ should return False, got {1 in cache}\"\n\ndef test_getitem_vs_expire_at_exact_expiry():\n    \"\"\"Test that __getitem__ and expire agree at exact expiry boundary.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # At exact expiry time\n    timer.t = 10\n    \n    # expire() should remove the item at exact expiry\n    expired = cache.expire(10)\n    assert expired == [(1, \"value1\")], f\"expire should remove item at exact expiry, got {expired}\"\n    \n    # After expire, __getitem__ should raise KeyError\n    with pytest.raises(KeyError):\n        cache[1]\nEOF\nrun_tests _cand/test_ttl_consistency.py",
+   "output": "Ran _cand/test_ttl_consistency.py: 3 tests, 2 pass (no bug shown there), 1 fail.\n  FAILS test_contains_vs_getitem_at_exact_expiry: E   Failed: DID NOT RAISE KeyError\n1 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  CONFIRMED _cand/test_ttl_consistency.py::test_contains_vs_getitem_at_exact_expiry  (bug near (earlier repair))\nConfirmed bug-revealing tests so far: 22 in 4 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 707.9,
+   "tokens_used_total": 176251
+  },
+  {
+   "tag": "step",
+   "t": 751.9,
+   "tokens_used_total": 188831,
+   "command": "cat > _cand/test_ttl_boundary2.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\nclass FakeTimer:\n    def __init__(self, start=0):\n        self.t = start\n    \n    def __call__(self):\n        return self.t\n\ndef test_expire_at_exact_boundary():\n    \"\"\"Test expire() behavior at exact expiry boundary.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # At exact expiry time, item should be expired\n    timer.t = 10\n    \n    # expire() should remove the item at exact expiry\n    expired = cache.expire(10)\n    assert expired == [(1, \"value1\")], f\"expire should remove item at exact expiry, got {expired}\"\n\ndef test_expire_one_second_before():\n    \"\"\"Test expire() one second before expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # One second before expiry\n    timer.t = 9\n    \n    # expire() should NOT remove the item\n    expired = cache.expire(9)\n    assert expired == [], f\"expire should NOT remove item before expiry, got {expired}\"\n    assert 1 in cache, \"Item should still be in cache\"\n\ndef test_expire_one_second_after():\n    \"\"\"Test expire() one second after expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # One second after expiry\n    timer.t = 11\n    \n    # expire() should remove the item\n    expired = cache.expire(11)\n    assert expired == [(1, \"value1\")], f\"expire should remove item after expiry, got {expired}\"\n\ndef test_getitem_before_expiry():\n    \"\"\"Test __getitem__ before expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # Before expiry\n    timer.t = 5\n    \n    # Should return value\n    assert cache[1] == \"value1\", f\"__getitem__ should return value before expiry, got {cache[1]}\"\n\ndef test_getitem_at_exact_expiry():\n    \"\"\"Test __getitem__ at exact expiry - should raise KeyError.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # At exact expiry\n    timer.t = 10\n    \n    # Should raise KeyError\n    with pytest.raises(KeyError):\n        cache[1]\n\ndef test_getitem_after_expiry():\n    \"\"\"Test __getitem__ after expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # After expiry\n    timer.t = 11\n    \n    # Should raise KeyError\n    with pytest.raises(KeyError):\n        cache[1]\n\ndef test_contains_before_expiry():\n    \"\"\"Test __contains__ before expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache[1] = \"value1\"\n    \n    # Before expiry\n    timer.t = 5\n    \n    # Should return True\n    assert 1 in cache, f\"__contains__ should return True before expiry, got {1 in cache}\"\n\ndef test_contains_at_exact_expiry():\n    \"\"\"Test __contains__ at exact expiry - should return False.\"\"\"\n    timer = F",
+   "output": "Ran _cand/test_ttl_boundary2.py: 9 tests, 8 pass (no bug shown there), 1 fail.\n  FAILS test_getitem_at_exact_expiry: E   Failed: DID NOT RAISE KeyError\n1 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  CONFIRMED _cand/test_ttl_boundary2.py::test_getitem_at_exact_expiry  (bug near (earlier repair))\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 756.6,
+   "tokens_used_total": 188831
+  },
+  {
+   "tag": "step",
+   "t": 760.9,
+   "tokens_used_total": 200260,
+   "command": "sed -n '410,450p' cachetools/__init__.py",
+   "output": "    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n\n    def __setitem__(self, key, value, cache_setitem=Cache.__setitem__):\n        with self.timer as time:\n            self.expire(time)\n            cache_setitem(self, key, value)\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            self.__links[key] = link = TTLCache._Link(key)\n        else:\n            link.unlink()\n        link.expires = time + self.__ttl\n        link.next = root = self.__root\n        link.prev = prev = root.prev\n        prev.next = root.prev = link\n\n    def __delitem__(self, key, cache_delitem=Cache.__delitem__):\n        cache_delitem(self, key)\n        link = self.__links.pop(key)\n        link.unlink()\n        if not (self.timer() <= link.expires):\n            raise KeyError(key)\n\n    def __iter__(self):\n        root = self.__root\n        curr = root.next\n        while curr is not root:\n            # \"freeze\" time for iterator access\n            with self.timer as time:\n                if time < curr.expires:\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 768.1,
+   "tokens_used_total": 200260
+  },
+  {
+   "tag": "step",
+   "t": 802.5,
+   "tokens_used_total": 212181,
+   "command": "cat > _cand/test_ttl_iter_consistency.py << 'EOF'\nimport pytest\nimport cachetools\n\nclass _Clock:\n    def __init__(self):\n        self.t = 0\n    def __call__(self):\n        return self.t\n    def __enter__(self):\n        return self\n    def __exit__(self, *args):\n        pass\n\ndef test_iter_vs_getitem_at_exact_expiry():\n    \"\"\"When time == expires, __iter__ should exclude item but __getitem__ should include it.\"\"\"\n    clock = _Clock()\n    m = cachetools.TTLCache(maxsize=10, ttl=10, timer=clock)\n    m[1] = \"value1\"\n    \n    # Advance time to exactly at expiry\n    clock.t = 10\n    \n    # Check what __iter__ sees\n    iter_items = list(m)\n    # Check what __getitem__ sees\n    try:\n        getitem_val = m[1]\n        getitem_ok = True\n    except KeyError:\n        getitem_ok = False\n    \n    # The bug: __iter__ uses < while __getitem__ uses <=\n    # So at exact expiry, __iter__ excludes but __getitem__ includes\n    # This is inconsistent behavior\n    print(f\"iter_items: {iter_items}\")\n    print(f\"getitem_ok: {getitem_ok}\")\n    \n    # At exact expiry, __iter__ should NOT include the item (uses <)\n    # but __getitem__ SHOULD include it (uses <=)\n    # The expected behavior is that they should be consistent\n    # If __iter__ excludes, __getitem__ should also raise KeyError\n    \n    # Check that they're consistent\n    assert (1 in m) == (1 in iter_items), f\"1 in m is {1 in m} but 1 in iter_items is {1 in iter_items}\"\n\ndef test_iter_vs_getitem_before_expiry():\n    \"\"\"Before expiry, both __iter__ and __getitem__ should include the item.\"\"\"\n    clock = _Clock()\n    m = cachetools.TTLCache(maxsize=10, ttl=10, timer=clock)\n    m[1] = \"value1\"\n    \n    # Before expiry\n    clock.t = 5\n    \n    iter_items = list(m)\n    try:\n        m[1]\n        getitem_ok = True\n    except KeyError:\n        getitem_ok = False\n    \n    assert 1 in iter_items, \"1 should be in iter_items before expiry\"\n    assert getitem_ok, \"1 should be gettable before expiry\"\n    assert (1 in m) == (1 in iter_items), f\"1 in m is {1 in m} but 1 in iter_items is {1 in iter_items}\"\n\ndef test_iter_vs_getitem_after_expiry():\n    \"\"\"After expiry, both __iter__ and __getitem__ should exclude the item.\"\"\"\n    clock = _Clock()\n    m = cachetools.TTLCache(maxsize=10, ttl=10, timer=clock)\n    m[1] = \"value1\"\n    \n    # After expiry\n    clock.t = 15\n    \n    iter_items = list(m)\n    try:\n        m[1]\n        getitem_ok = True\n    except KeyError:\n        getitem_ok = False\n    \n    assert 1 not in iter_items, \"1 should not be in iter_items after expiry\"\n    assert not getitem_ok, \"1 should not be gettable after expiry\"\n    assert (1 in m) == (1 in iter_items), f\"1 in m is {1 in m} but 1 in iter_items is {1 in iter_items}\"\nEOF\nrun_tests _cand/test_ttl_iter_consistency.py",
+   "output": "Ran _cand/test_ttl_iter_consistency.py: 3 tests, 3 pass (no bug shown there), 0 fail.\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 821.4,
+   "tokens_used_total": 212181
+  },
+  {
+   "tag": "step",
+   "t": 827.6,
+   "tokens_used_total": 224006,
+   "command": "sed -n '376,440p' cachetools/__init__.py",
+   "output": "class TTLCache(_TimedCache):\n    \"\"\"LRU Cache implementation with per-item time-to-live (TTL) value.\"\"\"\n\n    class _Link:\n        __slots__ = (\"key\", \"expires\", \"next\", \"prev\")\n\n        def __init__(self, key=None, expires=None):\n            self.key = key\n            self.expires = expires\n\n        def __reduce__(self):\n            return TTLCache._Link, (self.key, self.expires)\n\n        def unlink(self):\n            next = self.next\n            prev = self.prev\n            prev.next = next\n            next.prev = prev\n\n    def __init__(self, maxsize, ttl, timer=time.monotonic, getsizeof=None):\n        _TimedCache.__init__(self, maxsize, timer, getsizeof)\n        self.__root = root = TTLCache._Link()\n        root.prev = root.next = root\n        self.__links = collections.OrderedDict()\n        self.__ttl = ttl\n\n    def __contains__(self, key):\n        try:\n            link = self.__links[key]  # no reordering\n        except KeyError:\n            return False\n        else:\n            return self.timer() < link.expires\n\n    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n\n    def __setitem__(self, key, value, cache_setitem=Cache.__setitem__):\n        with self.timer as time:\n            self.expire(time)\n            cache_setitem(self, key, value)\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            self.__links[key] = link = TTLCache._Link(key)\n        else:\n            link.unlink()\n        link.expires = time + self.__ttl\n        link.next = root = self.__root\n        link.prev = prev = root.prev\n        prev.next = root.prev = link\n\n    def __delitem__(self, key, cache_delitem=Cache.__delitem__):\n        cache_delitem(self, key)\n        link = self.__links.pop(key)\n        link.unlink()\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 850.4,
+   "tokens_used_total": 224006
+  },
+  {
+   "tag": "step",
+   "t": 890.7,
+   "tokens_used_total": 236526,
+   "command": "cat > _cand/test_ttl_contains_bug.py << 'EOF'\nimport pytest\nimport time\nfrom cachetools import TTLCache\n\nclass FakeTimer:\n    def __init__(self, start=0):\n        self.t = start\n    def __call__(self):\n        return self.t\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    __contains__ should return True when time equals expires,\n    matching __getitem__ behavior.\n    \"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At time 10 (exact expiry), __contains__ should return True\n    # (matching __getitem__ which doesn't raise KeyError at exact expiry)\n    assert timer() == 10\n    assert 'key' in cache, f\"__contains__ returned False at exact expiry time, but __getitem__ doesn't raise KeyError\"\n\ndef test_contains_before_expiry():\n    \"\"\"__contains__ should return True before expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 5\n    assert 'key' in cache\n\ndef test_contains_after_expiry():\n    \"\"\"__contains__ should return False after expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 11\n    assert 'key' not in cache\n\ndef test_contains_vs_getitem_at_exact_boundary():\n    \"\"\"\n    __contains__ and __getitem__ should agree at exact expiry boundary.\n    \"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry (time == 10), both should work\n    assert timer() == 10\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_before_expiry():\n    \"\"\"Both __contains__ and __getitem__ should work just before expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 9\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_after_expiry():\n    \"\"\"Both __contains__ and __getitem__ should fail just after expiry.\"\"\"\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 11\n    assert 'key' not in cache\n    with pytest.raises(KeyError):\n        _ = cache['key']\nEOF\nrun_tests _cand/test_ttl_contains_bug.py",
+   "output": "Ran _cand/test_ttl_contains_bug.py: 6 tests, 0 pass (no bug shown there), 6 fail.\n  FAILS test_contains_after_expiry: E    +  where 0 = <test_ttl_contains_bug.FakeTimer object at 0x7f27e73b0a70>()\n  FAILS test_contains_vs_getitem_at_exact_boundary: E    +  where 0 = <test_ttl_contains_bug.FakeTimer object at 0x7f27e7389f10>()\n  FAILS test_contains_vs_getitem_just_after_expiry: E    +  where 0 = <test_ttl_contains_bug.FakeTimer object at 0x7f27e73b20c0>()\n  FAILS test_contains_at_exact_expiry: E    +  where 0 = <test_ttl_contains_bug.FakeTimer object at 0x7f27e73b35c0>()\n  FAILS test_contains_vs_getitem_just_before_expiry: E    +  where 0 = <test_ttl_contains_bug.FakeTimer object at 0x7f27e73b3f20>()\n  FAILS test_contains_before_expiry: E    +  where 0 = <test_ttl_contains_bug.FakeTimer object at 0x7f27e73b3b30>()\n6 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_contains_bug.py::test_contains_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug.py::test_contains_vs_getitem_at_exact_boundary  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug.py::test_contains_vs_getitem_just_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug.py::test_contains_at_exact_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug.py::test_contains_vs_getitem_just_before_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: 1 failing tests still waiting (_cand/test_ttl_contains_bug.py: 1). Run `confirm` to check them.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 909.1,
+   "tokens_used_total": 236526,
+   "output": "  rejected  _cand/test_ttl_contains_bug.py::test_contains_before_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "format-error",
+   "t": 913.8,
+   "tokens_used_total": 236526
+  },
+  {
+   "tag": "step",
+   "t": 955.6,
+   "tokens_used_total": 250401,
+   "command": "cat > _cand/test_ttl_contains_bug2.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    __contains__ should return True when time equals expires,\n    matching __getitem__ behavior.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At time 10 (exact expiry), __contains__ should return True\n    # (matching __getitem__ which doesn't raise KeyError at exact expiry)\n    assert timer() == 10\n    assert 'key' in cache, f\"__contains__ returned False at exact expiry time, but __getitem__ doesn't raise KeyError\"\n\ndef test_contains_before_expiry():\n    \"\"\"__contains__ should return True before expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 5\n    assert 'key' in cache\n\ndef test_contains_after_expiry():\n    \"\"\"__contains__ should return False after expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 11\n    assert 'key' not in cache\n\ndef test_contains_vs_getitem_at_exact_boundary():\n    \"\"\"\n    __contains__ and __getitem__ should agree at exact expiry boundary.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry (time == 10), both should work\n    assert timer() == 10\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_before_expiry():\n    \"\"\"Both __contains__ and __getitem__ should work just before expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 9\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_after_expiry():\n    \"\"\"Both __contains__ and __getitem__ should fail just after expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = ",
+   "output": "Ran _cand/test_ttl_contains_bug2.py: 6 tests, 0 pass (no bug shown there), 6 fail.\n  FAILS test_contains_after_expiry: E    +  where 0 = <test_ttl_contains_bug2.test_contains_after_expiry.<locals>.FakeTimer object at 0x7f276ab10e30>()\n  FAILS test_contains_vs_getitem_at_exact_boundary: E    +  where 0 = <test_ttl_contains_bug2.test_contains_vs_getitem_at_exact_boundary.<locals>.FakeTimer object at 0x7f276ab11f10>()\n  FAILS test_contains_vs_getitem_just_after_expiry: E    +  where 0 = <test_ttl_contains_bug2.test_contains_vs_getitem_just_after_expiry.<locals>.FakeTimer object at 0x7f276ab13e60>()\n  FAILS test_contains_at_exact_expiry: E    +  where 0 = <test_ttl_contains_bug2.test_contains_at_exact_expiry.<locals>.FakeTimer object at 0x7f276ab11cd0>()\n  FAILS test_contains_vs_getitem_just_before_expiry: E    +  where 0 = <test_ttl_contains_bug2.test_contains_vs_getitem_just_before_expiry.<locals>.FakeTimer object at 0x7f276ab11730>()\n  FAILS test_contains_before_expiry: E    +  where 0 = <test_ttl_contains_bug2.test_contains_before_expiry.<locals>.FakeTimer object at 0x7f276ab13590>()\n6 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_contains_bug2.py::test_contains_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug2.py::test_contains_vs_getitem_at_exact_boundary  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug2.py::test_contains_vs_getitem_just_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug2.py::test_contains_at_exact_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug2.py::test_contains_vs_getitem_just_before_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: 1 failing tests still waiting (_cand/test_ttl_contains_bug2.py: 1). Run `confirm` to check them.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "auto-confirm",
+   "t": 975.5,
+   "tokens_used_total": 250401,
+   "output": "  rejected  _cand/test_ttl_contains_bug2.py::test_contains_before_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n"
+  },
+  {
+   "tag": "format-error",
+   "t": 980.1,
+   "tokens_used_total": 250401
+  },
+  {
+   "tag": "step",
+   "t": 986.6,
+   "tokens_used_total": 264007,
+   "command": "cat _cand/test_ttl_contains_bug2.py",
+   "output": "import pytest\nfrom cachetools import TTLCache\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    __contains__ should return True when time equals expires,\n    matching __getitem__ behavior.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At time 10 (exact expiry), __contains__ should return True\n    # (matching __getitem__ which doesn't raise KeyError at exact expiry)\n    assert timer() == 10\n    assert 'key' in cache, f\"__contains__ returned False at exact expiry time, but __getitem__ doesn't raise KeyError\"\n\ndef test_contains_before_expiry():\n    \"\"\"__contains__ should return True before expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 5\n    assert 'key' in cache\n\ndef test_contains_after_expiry():\n    \"\"\"__contains__ should return False after expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 11\n    assert 'key' not in cache\n\ndef test_contains_vs_getitem_at_exact_boundary():\n    \"\"\"\n    __contains__ and __getitem__ should agree at exact expiry boundary.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry (time == 10), both should work\n    assert timer() == 10\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_before_expiry():\n    \"\"\"Both __contains__ and __getitem__ should work just before expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 9\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_after_expiry():\n    \"\"\"Both __contains__ and __getitem__ should fail just after expiry.\"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n    \n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    c",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 997.1,
+   "tokens_used_total": 264007
+  },
+  {
+   "tag": "step",
+   "t": 1001.4,
+   "tokens_used_total": 277184,
+   "command": "sed -n '400,420p' cachetools/__init__.py",
+   "output": "        self.__ttl = ttl\n\n    def __contains__(self, key):\n        try:\n            link = self.__links[key]  # no reordering\n        except KeyError:\n            return False\n        else:\n            return self.timer() < link.expires\n\n    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 1023.4,
+   "tokens_used_total": 277184
+  },
+  {
+   "tag": "step",
+   "t": 1077.9,
+   "tokens_used_total": 291005,
+   "command": "cat > _cand/test_ttl_contains_bug3.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    __contains__ should return True when time equals expires,\n    matching __getitem__ behavior.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 10\n    assert 'key' in cache  # Should be True (not expired yet)\n    assert cache['key'] == 'value'  # Should not raise KeyError\n\ndef test_contains_vs_getitem_at_exact_expiry():\n    \"\"\"\n    __contains__ and __getitem__ should have consistent behavior at exact expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry time, both should behave the same\n    assert ('key' in cache) == (cache['key'] is not None)\n\ndef test_contains_before_expiry():\n    \"\"\"\n    __contains__ should return True before expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 9\n    assert 'key' in cache\n\ndef test_contains_after_expiry():\n    \"\"\"\n    __contains__ should return False after expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 11\n    assert 'key' not in cache\n\ndef test_contains_vs_getitem_just_before_expiry():\n    \"\"\"\n    __contains__ and __getitem__ should both work just before expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 9\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_after_expiry():\n    \"\"\"\n    __contains__ and __getitem__ should both fail just after expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    assert timer() == 11\n    assert '",
+   "output": "Ran _cand/test_ttl_contains_bug3.py: 6 tests, 1 pass (no bug shown there), 5 fail.\n  FAILS test_contains_before_expiry: E    +  where 0 = <test_ttl_contains_bug3.test_contains_before_expiry.<locals>.FakeTimer object at 0x7fc4c7b48e00>()\n  FAILS test_contains_after_expiry: E    +  where 0 = <test_ttl_contains_bug3.test_contains_after_expiry.<locals>.FakeTimer object at 0x7fc4c7b4baa0>()\n  FAILS test_contains_vs_getitem_just_after_expiry: E    +  where 0 = <test_ttl_contains_bug3.test_contains_vs_getitem_just_after_expiry.<locals>.FakeTimer object at 0x7fc4c7b4bfb0>()\n  FAILS test_contains_at_exact_expiry: E    +  where 0 = <test_ttl_contains_bug3.test_contains_at_exact_expiry.<locals>.FakeTimer object at 0x7fc4c7b49d60>()\n  FAILS test_contains_vs_getitem_just_before_expiry: E    +  where 0 = <test_ttl_contains_bug3.test_contains_vs_getitem_just_before_expiry.<locals>.FakeTimer object at 0x7fc4c7b4a4e0>()\n5 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_contains_bug3.py::test_contains_before_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug3.py::test_contains_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug3.py::test_contains_vs_getitem_just_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug3.py::test_contains_at_exact_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug3.py::test_contains_vs_getitem_just_before_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 1107.2,
+   "tokens_used_total": 291005
+  },
+  {
+   "tag": "step",
+   "t": 1184.2,
+   "tokens_used_total": 306348,
+   "command": "cat > _cand/test_ttl_contains_bug4.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    __contains__ should return True when time equals expires,\n    matching __getitem__ behavior.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry time (time == expires), __contains__ should return True\n    # because __getitem__ uses <= comparison\n    assert 'key' in cache\n\ndef test_contains_vs_getitem_at_exact_expiry():\n    \"\"\"\n    __contains__ and __getitem__ should have consistent behavior at exact expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry time, both should behave the same (return True/raise KeyError)\n    result_contains = 'key' in cache\n    try:\n        result_getitem = cache['key']\n        result_getitem_success = True\n    except KeyError:\n        result_getitem_success = False\n    \n    assert result_contains == result_getitem_success\n\ndef test_contains_before_expiry():\n    \"\"\"\n    __contains__ should return True before expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # Before expiry (time < expires)\n    assert 'key' in cache\n\ndef test_contains_after_expiry():\n    \"\"\"\n    __contains__ should return False after expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # After expiry (time > expires)\n    assert 'key' not in cache\n\ndef test_contains_vs_getitem_just_before_expiry():\n    \"\"\"\n    __contains__ and __getitem__ should both work just before expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # Just before expiry (time = expires - 1)\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n\ndef test_contains_vs_getitem_just_after_expiry():\n    \"\"\"\n    __contains__ and __getitem__ should both fail just after expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0",
+   "output": "Ran _cand/test_ttl_contains_bug4.py: 6 tests, 4 pass (no bug shown there), 2 fail.\n  FAILS test_contains_after_expiry: E   AssertionError: assert 'key' not in TTLCache({'key': 'value'}, maxsize=10, currsize=1)\n  FAILS test_contains_vs_getitem_just_after_expiry: E   AssertionError: assert 'key' not in TTLCache({'key': 'value'}, maxsize=10, currsize=1)\n2 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_contains_bug4.py::test_contains_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_bug4.py::test_contains_vs_getitem_just_after_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "step",
+   "t": 1235.7,
+   "tokens_used_total": 322879,
+   "command": "cat > _cand/test_ttl_contains_simple.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\ndef test_contains_simple():\n    \"\"\"\n    Simple test: __contains__ should return False after expiry.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    print(f\"Timer at 0: timer()={timer()}, 'key' in cache={('key' in cache)}\")\n    assert timer() == 0\n    assert 'key' in cache\n    \n    print(f\"Timer at 10: timer()={timer()}, 'key' in cache={('key' in cache)}\")\n    timer.t = 10\n    assert 'key' in cache  # At exact expiry, should still be in cache\n    \n    print(f\"Timer at 11: timer()={timer()}, 'key' in cache={('key' in cache)}\")\n    timer.t = 11\n    assert 'key' not in cache  # After expiry, should NOT be in cache\n\ndef test_contains_vs_getitem_simple():\n    \"\"\"\n    __contains__ and __getitem__ should have consistent behavior.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self, start=0):\n            self.t = start\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer(0)\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # Before expiry\n    assert timer() == 9\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n    \n    # At exact expiry\n    timer.t = 10\n    assert timer() == 10\n    assert 'key' in cache\n    assert cache['key'] == 'value'\n    \n    # After expiry\n    timer.t = 11\n    assert timer() == 11\n    assert 'key' not in cache\n    with pytest.raises(KeyError):\n        _ = cache['key']\nEOF\nrun_tests _cand/test_ttl_contains_simple.py",
+   "output": "Ran _cand/test_ttl_contains_simple.py: 2 tests, 0 pass (no bug shown there), 2 fail.\n  FAILS test_contains_vs_getitem_simple: E    +  where 0 = <test_ttl_contains_simple.test_contains_vs_getitem_simple.<locals>.FakeTimer object at 0x7fbc4a28bbc0>()\n  FAILS test_contains_simple: E   AssertionError: assert 'key' in TTLCache({}, maxsize=10, currsize=0)\n2 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_contains_simple.py::test_contains_vs_getitem_simple  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\n  rejected  _cand/test_ttl_contains_simple.py::test_contains_simple  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 1254.0,
+   "tokens_used_total": 322879
+  },
+  {
+   "tag": "step",
+   "t": 1302.5,
+   "tokens_used_total": 339023,
+   "command": "cat > _cand/test_ttl_bug_contains.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    Bug: __contains__ uses < comparison while __getitem__ uses <=.\n    At exact expiry time, __contains__ returns False but __getitem__ returns value.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer()\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry time (timer returns 10, expires is 10)\n    timer.t = 10\n    # __contains__ uses: timer() < link.expires  =>  10 < 10  =>  False\n    # __getitem__ uses: timer() <= link.expires  =>  10 <= 10  =>  True\n    # So they are inconsistent!\n    assert 'key' in cache, \"__contains__ should return True at exact expiry (consistency with __getitem__)\"\n\ndef test_contains_after_expiry():\n    \"\"\"\n    After expiry, both __contains__ and __getitem__ should return False/raise KeyError.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer()\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # After expiry (timer returns 11, expires is 10)\n    timer.t = 11\n    assert 'key' not in cache, \"__contains__ should return False after expiry\"\n    with pytest.raises(KeyError):\n        _ = cache['key']\n\ndef test_contains_before_expiry():\n    \"\"\"\n    Before expiry, both __contains__ and __getitem__ should work.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer()\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # Before expiry (timer returns 9, expires is 10)\n    timer.t = 9\n    assert 'key' in cache, \"__contains__ should return True before expiry\"\n    assert cache['key'] == 'value'\nEOF\nrun_tests _cand/test_ttl_bug_contains.py",
+   "output": "Ran _cand/test_ttl_bug_contains.py: 3 tests, 2 pass (no bug shown there), 1 fail.\n  FAILS test_contains_at_exact_expiry: E   assert 'key' in TTLCache({}, maxsize=10, currsize=0)\n1 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_bug_contains.py::test_contains_at_exact_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 1311.8,
+   "tokens_used_total": 339023
+  },
+  {
+   "tag": "step",
+   "t": 1365.6,
+   "tokens_used_total": 354468,
+   "command": "cat > _cand/test_ttl_bug_contains2.py << 'EOF'\nimport pytest\nfrom cachetools import TTLCache\n\ndef test_contains_at_exact_expiry():\n    \"\"\"\n    Bug: __contains__ uses < comparison while __getitem__ uses <=.\n    At exact expiry time, __contains__ returns False but __getitem__ returns value.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer()\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    \n    # Set the value\n    cache['key'] = 'value'  # expires at time 10\n    \n    # At exact expiry time (timer returns 10, expires is 10)\n    timer.t = 10\n    # __contains__ uses: timer() < link.expires  =>  10 < 10  =>  False\n    # __getitem__ uses: timer() <= link.expires  =>  10 <= 10  =>  True\n    # So they are inconsistent!\n    assert 'key' in cache, \"__contains__ should return True at exact expiry (consistency with __getitem__)\"\n\ndef test_contains_after_expiry():\n    \"\"\"\n    After expiry, both __contains__ and __getitem__ should return False/raise KeyError.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer()\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # After expiry (timer returns 11, expires is 10)\n    timer.t = 11\n    assert 'key' not in cache, \"__contains__ should return False after expiry\"\n    with pytest.raises(KeyError):\n        _ = cache['key']\n\ndef test_contains_before_expiry():\n    \"\"\"\n    Before expiry, both __contains__ and __getitem__ should work.\n    \"\"\"\n    class FakeTimer:\n        def __init__(self):\n            self.t = 0\n        def __call__(self):\n            return self.t\n\n    timer = FakeTimer()\n    cache = TTLCache(maxsize=10, ttl=10, timer=timer)\n    cache['key'] = 'value'  # expires at time 10\n    \n    # Before expiry (timer returns 9, expires is 10)\n    timer.t = 9\n    assert 'key' in cache, \"__contains__ should return True before expiry\"\n    assert cache['key'] == 'value'\nEOF\nrun_tests _cand/test_ttl_bug_contains2.py",
+   "output": "Ran _cand/test_ttl_bug_contains2.py: 3 tests, 2 pass (no bug shown there), 1 fail.\n  FAILS test_contains_at_exact_expiry: E   assert 'key' in TTLCache({}, maxsize=10, currsize=0)\n1 failing tests queued for the repair check (a test is kept only if one small change to the library code makes it pass without breaking passing tests).\n  rejected  _cand/test_ttl_bug_contains2.py::test_contains_at_exact_expiry  (no single small code repair explains it, or that place already has enough tests: its expectation is probably wrong)\nConfirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\nRepair-check queue: empty.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 1371.3,
+   "tokens_used_total": 354468
+  },
+  {
+   "tag": "step",
+   "t": 1377.0,
+   "tokens_used_total": 369649,
+   "command": "sed -n '400,430p' cachetools/__init__.py",
+   "output": "        self.__ttl = ttl\n\n    def __contains__(self, key):\n        try:\n            link = self.__links[key]  # no reordering\n        except KeyError:\n            return False\n        else:\n            return self.timer() < link.expires\n\n    def __getitem__(self, key, cache_getitem=Cache.__getitem__):\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            expired = False\n        else:\n            expired = not (self.timer() <= link.expires)\n        if expired:\n            return self.__missing__(key)\n        else:\n            return cache_getitem(self, key)\n\n    def __setitem__(self, key, value, cache_setitem=Cache.__setitem__):\n        with self.timer as time:\n            self.expire(time)\n            cache_setitem(self, key, value)\n        try:\n            link = self.__getlink(key)\n        except KeyError:\n            self.__links[key] = link = TTLCache._Link(key)\n        else:\n",
+   "returncode": 0
+  },
+  {
+   "tag": "step",
+   "t": 1387.3,
+   "tokens_used_total": 385282,
+   "command": "confirm",
+   "output": "Nothing is waiting for the repair check. Confirmed bug-revealing tests so far: 23 in 5 files; distinct repaired code sites: 11.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 1401.0,
+   "tokens_used_total": 385282
+  },
+  {
+   "tag": "step",
+   "t": 1407.9,
+   "tokens_used_total": 400414,
+   "command": "finalize",
+   "output": "tests_new/ now holds 23 confirmed tests in 5 files.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "end",
+   "t": 1407.9,
+   "tokens_used_total": 400414,
+   "steps": 74,
+   "tokens_left": 0,
+   "minutes": 23.5
+  }
+ ]
+}

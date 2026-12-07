@@ -1,732 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>EECS 4313 — Testing Agent Demo</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EECS 4313: Testing Agent Demo</title>
 <style>
-  :root {
-    --bg: #ffffff;
-    --ink: #111111;
-    --ink-2: #444444;
-    --muted: #737373;
-    --rule: #e5e5e5;
-    --rule-strong: #111111;
-    --surface: #fafafa;
-    --accent: #0f766e;
-    --accent-soft: #f0fdfa;
-    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-    --mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html, body {
-    height: 100%;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--sans);
-    overflow: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .deck {
-    position: relative;
-    width: 100vw;
-    height: 100vh;
-  }
-
-  .slide {
-    position: absolute;
-    inset: 0;
-    padding: 64px 88px 72px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.16s ease;
-  }
-
-  .slide.active {
-    opacity: 1;
-    pointer-events: auto;
-  }
-
-  .slide.center {
-    justify-content: center;
-  }
-
-  .wrap {
-    width: 100%;
-    max-width: 1120px;
-    margin: 0 auto;
-  }
-
-  /* Header */
-  .slide-head {
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 16px;
-    margin-bottom: 32px;
-  }
-
-  .section-label {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--muted);
-    letter-spacing: 0.04em;
-    margin-bottom: 6px;
-  }
-
-  h1 {
-    font-size: clamp(42px, 5vw, 66px);
-    font-weight: 700;
-    letter-spacing: -0.035em;
-    line-height: 1.06;
-    color: var(--ink);
-  }
-
-  h2 {
-    font-size: clamp(28px, 2.8vw, 38px);
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.15;
-    color: var(--ink);
-  }
-
-  h3 {
-    font-size: 19px;
-    font-weight: 700;
-    letter-spacing: -0.015em;
-    color: var(--ink);
-    margin-bottom: 12px;
-  }
-
-  .lead {
-    font-size: 20px;
-    line-height: 1.5;
-    color: var(--ink-2);
-    max-width: 760px;
-    margin-top: 18px;
-  }
-
-  p, li {
-    font-size: 17px;
-    line-height: 1.55;
-    color: var(--ink-2);
-  }
-
-  ul {
-    padding-left: 20px;
-  }
-
-  li {
-    margin-bottom: 12px;
-  }
-
-  li strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  pre, code { font-variant-ligatures: none; }
-
-  code {
-    font-family: var(--mono);
-    font-size: 0.9em;
-    color: var(--ink);
-    font-weight: 600;
-    white-space: nowrap;
-  }
-
-  .muted { color: var(--muted); }
-  .accent { color: var(--accent); }
-  .mono { font-family: var(--mono); }
-
-  /* Simple table */
-  table {
-    width: 100%;
-    border-collapse: collapse;
-  }
-
-  th {
-    text-align: left;
-    font-family: var(--mono);
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--muted);
-    padding: 12px 16px 12px 0;
-    border-top: 2px solid var(--rule-strong);
-    border-bottom: 1px solid var(--rule-strong);
-  }
-
-  td {
-    padding: 15px 16px 15px 0;
-    font-size: 16.5px;
-    line-height: 1.45;
-    color: var(--ink-2);
-    border-bottom: 1px solid var(--rule);
-    vertical-align: middle;
-  }
-
-  tbody tr:last-child td {
-    border-bottom: 2px solid var(--rule-strong);
-  }
-
-  /* Two columns */
-  .cols-2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
-    margin-top: 12px;
-  }
-
-  .cols-2.divided > :last-child {
-    border-left: 1px solid var(--rule);
-    padding-left: 56px;
-  }
-
-  /* Diagram box */
-  .figure {
-    border: 1px solid var(--rule);
-    background: var(--surface);
-    padding: 28px 32px;
-  }
-
-  .flow-line {
-    margin-top: 28px;
-    padding-top: 20px;
-    border-top: 1px solid var(--rule);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-
-  .flow-label {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-
-  .flow-steps {
-    font-family: var(--mono);
-    font-size: 14.5px;
-    color: var(--ink);
-  }
-
-  .flow-steps span {
-    color: var(--muted);
-    margin: 0 8px;
-  }
-
-  /* Final big score showcase */
-  .hero-score-grid {
-    display: grid;
-    grid-template-columns: 1.35fr 1fr 1fr;
-    gap: 40px;
-    border-top: 2px solid var(--rule-strong);
-    border-bottom: 1px solid var(--rule);
-    padding: 40px 0;
-    margin: 12px 0 36px;
-    align-items: end;
-  }
-
-  .big-num {
-    font-size: clamp(64px, 7.5vw, 96px);
-    font-weight: 700;
-    letter-spacing: -0.04em;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .mid-num {
-    font-size: clamp(44px, 5vw, 64px);
-    font-weight: 700;
-    letter-spacing: -0.035em;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .stat-label {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--ink);
-    margin-top: 12px;
-  }
-
-  .stat-sub {
-    font-size: 14px;
-    color: var(--muted);
-    margin-top: 4px;
-  }
-
-  .project-bars {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 48px;
-  }
-
-  .proj-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 10px;
-  }
-
-  .proj-name {
-    font-family: var(--mono);
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .proj-val {
-    font-family: var(--mono);
-    font-size: 15px;
-    font-weight: 700;
-    color: var(--accent);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .bar-track {
-    height: 10px;
-    background: #eeeeee;
-    width: 100%;
-  }
-
-  .bar-fill {
-    height: 100%;
-    background: var(--accent);
-  }
-
-  .team-line {
-    margin-top: 48px;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule);
-    font-size: 15.5px;
-    color: var(--muted);
-  }
-
-  /* Footer */
-  .footer {
-    position: fixed;
-    left: 88px;
-    right: 88px;
-    bottom: 22px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 12.5px;
-    color: var(--muted);
-    z-index: 10;
-  }
-
-  .nav-links {
-    display: flex;
-    gap: 14px;
-    align-items: center;
-    font-family: var(--mono);
-  }
-
-  .nav-btn {
-    background: none;
-    border: none;
-    color: var(--muted);
-    font-family: var(--mono);
-    font-size: 12.5px;
-    cursor: pointer;
-    padding: 2px 4px;
-  }
-
-  .nav-btn:hover { color: var(--ink); }
-
-  /* Speaker notes */
-  .notes {
-    position: fixed;
-    right: 88px;
-    bottom: 54px;
-    width: min(440px, 85vw);
-    background: var(--ink);
-    color: #f5f5f5;
-    padding: 16px 18px;
-    font-size: 13.5px;
-    line-height: 1.5;
-    display: none;
-    z-index: 30;
-  }
-
-  .notes.open { display: block; }
-
-  .notes-label {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: #a3a3a3;
-    text-transform: uppercase;
-    margin-bottom: 6px;
-  }
+:root{--ink:#16213a;--body:#3d4862;--line:#cfd5e2;--wash:#f1f3f8;--tool:#2747c7;--fail:#b3261e;--pass:#17743f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#000;font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;color:var(--body)}
+.stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:#fff}
+.slide{position:absolute;inset:0;padding:56px 72px;display:none}
+.slide.active{display:block}
+h1,h2,h3{color:var(--ink)}
+h2{font-size:40px;letter-spacing:-.02em;margin-bottom:40px}
+h3{font-size:22px;margin-bottom:12px}
+p,li{font-size:19px;line-height:1.5}
+code,pre{font-family:"JetBrains Mono","JetBrainsMono NF",Menlo,Consolas,monospace;font-variant-ligatures:none}
+code{font-size:.92em;color:var(--tool);font-weight:700}
+h2 code{color:inherit}
+.cover{background:var(--ink);color:#fff;padding:150px 96px}
+.cover h1{color:#fff;font-size:72px;line-height:1.05;letter-spacing:-.03em;max-width:850px}
+.cover p{font-size:21px;margin-top:24px;color:#c9d1e6}
+.team{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:56px;position:absolute;left:96px;bottom:84px;font-size:18px;line-height:1.6}
+.team span{color:#c9d1e6;display:block}
+.groups{display:grid;grid-template-columns:2fr 3fr 2fr;gap:24px}
+.group h3{border-bottom:4px solid var(--ink);padding-bottom:12px;margin-bottom:0}
+.group dl div{padding:18px 0;border-bottom:1px solid var(--line)}
+dt{margin-bottom:6px;font-size:21px}
+dd{font-size:17px;line-height:1.45}
+.loop{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr 72px 1fr;align-items:stretch}
+.node{border:2px solid var(--ink);padding:20px;min-height:230px}
+.node h3{font-size:21px}
+.node p{font-size:16px;min-height:50px}
+.node ul{list-style:none;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.node li{font-size:17px;line-height:1.7}
+.link{align-self:center;height:2px;background:var(--ink);position:relative}
+.link:after{content:"";position:absolute;right:0;top:-5px;border:6px solid transparent;border-left:9px solid var(--ink);border-right:0}
+.end{background:var(--wash);border-color:var(--wash)}
+.return{margin-left:122px;width:574px;height:46px;border:2px solid var(--ink);border-top:0;position:relative;text-align:center}
+.return:before{content:"";position:absolute;left:-7px;top:0;border:6px solid transparent;border-bottom:9px solid var(--ink);border-top:0}
+.return span{position:relative;top:34px;background:#fff;padding:0 16px;font-size:17px}
+.band{background:var(--wash);padding:18px 24px;margin-top:48px;font-size:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.two h3{border-bottom:4px solid var(--ink);padding-bottom:12px}
+.two ul{list-style:none}
+.two li{padding:18px 0;border-bottom:1px solid var(--line)}
+li b{color:var(--ink);display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;margin-top:-8px}
+.grid h3{font-size:19px;margin-bottom:8px}
+pre{background:var(--wash);padding:14px 18px;font-size:14.5px;line-height:1.6;color:var(--ink)}
+.grid pre{height:222px;font-size:15.5px}
+.red{color:var(--fail);font-weight:700}
+.green{color:var(--pass);font-weight:700}
+.fix pre{font-size:17px;line-height:1.65;padding:20px 22px;margin-bottom:20px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.score h3{display:flex;justify-content:space-between}
+.squares{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.squares i{aspect-ratio:1;background:var(--pass)}
+.squares i.miss{background:none;border:2px solid var(--fail)}
+table{width:100%;border-collapse:collapse;margin-top:44px;font-size:19px}
+th,td{text-align:right;padding:12px 0;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{border-bottom:3px solid var(--ink);color:var(--ink)}
+.missed{font-size:16px;margin-top:10px}
+.missed+*{margin-top:0}
+table{margin-top:20px!important}
+.us{color:var(--ink);font-weight:700;font-size:22px}
+.nav{position:absolute;right:24px;bottom:16px;font-size:14px;color:#7a849c;display:flex;gap:10px;align-items:center}
+.nav button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:2px 6px}
+.nav button:focus-visible{outline:2px solid var(--tool)}
+.notes{position:absolute;left:72px;right:72px;bottom:52px;background:var(--ink);color:#fff;padding:16px 20px;font-size:16px;line-height:1.5;display:none}
+.notes.open{display:block}
 </style>
 </head>
 <body>
-
-<div class="deck">
-
-  <!-- SLIDE 1: COVER -->
-  <section class="slide center active" data-notes="Introduce the team and the core idea: we kept the AI in control of the terminal, gave it 7 simple command-line tools to do the heavy lifting, and focused on finding real bugs with zero false alarms.">
-    <div class="wrap">
-      <div class="section-label">EECS 4313 — IF LIFE GIVES YOU QWEN YOU MAKE A TESTING HARNESS</div>
-      <h1>Automated Bug-Finding<br>Testing Agent</h1>
-      <p class="lead">
-        An AI agent that drives seven custom command-line testing tools inside a simple shell loop to find bugs and filter out false alarms.
-      </p>
-
-      <div class="team-line">
-        Samiul Hossain (220247243) &nbsp;/&nbsp; Jericho Marc Mendoza (220688453) &nbsp;/&nbsp; Doluwamu Olubiremi (218801563)
-      </div>
-    </div>
-  </section>
-
-  <!-- SLIDE 2: THE 7 TOOLS (SIMPLE) -->
-  <section class="slide" data-notes="Walk quickly through each tool in one sentence. The AI chooses when to run them from the terminal, and the tools handle the slow, mechanical testing work.">
-    <div class="wrap">
-      <div class="slide-head">
-        <div class="section-label">01 / CUSTOM TOOLS</div>
-        <h2>Seven Simple Tools for the Agent</h2>
-      </div>
-
-      <table>
-        <thead>
-          <tr>
-            <th style="width:22%;">Tool</th>
-            <th>What it does</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>survey</code></td>
-            <td>Maps out the codebase into small pieces and ranks where bugs are most likely to hide.</td>
-          </tr>
-          <tr>
-            <td><code>unit</code></td>
-            <td>Shows the docs, code, and untested branches for just one class or method at a time.</td>
-          </tr>
-          <tr>
-            <td><code>doc_examples</code></td>
-            <td>Turns the code examples in the documentation straight into tests.</td>
-          </tr>
-          <tr>
-            <td><code>fuzz</code></td>
-            <td>Runs random operations on classes and checks them against Python's built-in behavior.</td>
-          </tr>
-          <tr>
-            <td><code>run_tests</code></td>
-            <td>Runs the AI's written tests and random properties, catching crashes and flaky tests.</td>
-          </tr>
-          <tr>
-            <td><code>confirm</code></td>
-            <td>Verifies each failing test so only real bugs are kept and wrong guesses are dropped.</td>
-          </tr>
-          <tr>
-            <td><code>finalize</code></td>
-            <td>Packages all confirmed tests cleanly into the final <code>tests_new/</code> folder.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- SLIDE 3: SIMPLE AGENT LOOP -->
-  <section class="slide" data-notes="Explain the loop in four plain steps: the AI picks a tool, the tool runs and saves results to a shared file, any failing tests get automatically verified, and the loop repeats until it packages the final suite.">
-    <div class="wrap">
-      <div class="slide-head">
-        <div class="section-label">02 / AGENT LOOP</div>
-        <h2>How the Agent Loop Works</h2>
-      </div>
-
-      <div class="figure">
-        <svg viewBox="0 0 1040 330" width="100%" height="320" xmlns="http://www.w3.org/2000/svg" style="display:block;">
-          <defs>
-            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111"/>
-            </marker>
-            <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
-            </marker>
-          </defs>
-
-          <!-- Step 1 -->
-          <rect x="20" y="34" width="220" height="162" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-          <text x="40" y="64" font-family="monospace" font-size="12" fill="#737373">STEP 1</text>
-          <text x="40" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#111111">AI Picks a Tool</text>
-          <text x="40" y="116" font-family="sans-serif" font-size="13.5" fill="#444444">Chooses one shell command</text>
-          <line x1="40" y1="132" x2="220" y2="132" stroke="#cccccc" stroke-width="1"/>
-          <text x="40" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#111111">survey</text>
-          <text x="40" y="167" font-family="monospace" font-size="13" font-weight="700" fill="#111111">unit</text>
-
-          <line x1="240" y1="86" x2="292" y2="86" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
-
-          <!-- Step 2 -->
-          <rect x="296" y="34" width="220" height="162" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-          <text x="316" y="64" font-family="monospace" font-size="12" fill="#737373">STEP 2</text>
-          <text x="316" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#111111">Tool Runs</text>
-          <text x="316" y="116" font-family="sans-serif" font-size="13.5" fill="#444444">Finds or runs candidate tests</text>
-          <line x1="316" y1="132" x2="496" y2="132" stroke="#cccccc" stroke-width="1"/>
-          <text x="316" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#111111">doc_examples</text>
-          <text x="316" y="167" font-family="monospace" font-size="13" font-weight="700" fill="#111111">fuzz</text>
-          <text x="316" y="183" font-family="monospace" font-size="13" font-weight="700" fill="#111111">run_tests</text>
-
-          <line x1="516" y1="86" x2="568" y2="86" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
-
-          <!-- Step 3 -->
-          <rect x="572" y="34" width="220" height="162" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
-          <text x="592" y="64" font-family="monospace" font-size="12" fill="#0f766e">STEP 3 (AUTOMATIC)</text>
-          <text x="592" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f766e">Verify Failures</text>
-          <text x="592" y="116" font-family="sans-serif" font-size="13.5" fill="#333333">Keeps real bugs, drops bad tests</text>
-          <line x1="592" y1="132" x2="772" y2="132" stroke="#cccccc" stroke-width="1"/>
-          <text x="592" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#0f766e">confirm</text>
-
-          <line x1="792" y1="86" x2="844" y2="86" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
-
-          <!-- Step 4 -->
-          <rect x="848" y="34" width="172" height="162" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-          <text x="868" y="64" font-family="monospace" font-size="12" fill="#737373">END OF RUN</text>
-          <text x="868" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#111111">Finalize</text>
-          <text x="868" y="116" font-family="sans-serif" font-size="13.5" fill="#444444">Writes <tspan font-family="monospace">tests_new/</tspan></text>
-          <line x1="868" y1="132" x2="1000" y2="132" stroke="#cccccc" stroke-width="1"/>
-          <text x="868" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#111111">finalize</text>
-
-          <!-- Loop-back arrow -->
-          <path d="M 682 196 L 682 228 L 130 228 L 130 202" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arr)"/>
-          <rect x="306" y="215" width="200" height="22" fill="#fafafa"/>
-          <text x="406" y="231" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444444">Short summary back to AI</text>
-
-          <!-- Shared State bar -->
-          <rect x="20" y="260" width="1000" height="52" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
-          <text x="520" y="291" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111111">
-            <tspan font-weight="700">Shared Memory:</tspan>
-            <tspan fill="#444444"> All tools read and save progress in one state file so confirmed bugs are never forgotten.</tspan>
-          </text>
-        </svg>
-      </div>
-
-      <div class="flow-line">
-        <div class="flow-label">Typical Run Order</div>
-        <div class="flow-steps">
-          <code>survey</code><span>→</span><code>doc_examples</code><span>→</span><code>fuzz</code><span>→</span><code>unit</code> + <code>run_tests</code><span>→</span><code>confirm</code><span>→</span><code>finalize</code>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SLIDE 4: HOW IT FINDS BUGS & AVOIDS FALSE ALARMS -->
-  <section class="slide" data-notes="Summarize the two core ideas behind the score in plain English: combining automated fuzzing with AI-written tests to find bugs, and using small code-fix verification to keep false alarms at zero.">
-    <div class="wrap">
-      <div class="slide-head">
-        <div class="section-label">03 / CORE DESIGN</div>
-        <h2>Two Ideas Behind the Agent</h2>
-      </div>
-
-      <div class="cols-2 divided">
-        <div>
-          <h3>1. Finding Bugs</h3>
-          <ul>
-            <li><strong>Start with documentation:</strong> <code>doc_examples</code> checks whether the code still matches its own examples.</li>
-            <li><strong>Test at scale with fuzzing:</strong> <code>fuzz</code> sends random operations to classes and compares results against standard Python behavior.</li>
-            <li><strong>Target what's left:</strong> The AI uses <code>survey</code> and <code>unit</code> to inspect risky code and writes its own tests with <code>run_tests</code>.</li>
-          </ul>
-        </div>
-
-        <div>
-          <h3>2. Zero False Alarms</h3>
-          <ul>
-            <li><strong>Don't trust guesses:</strong> Small AI models can guess wrong expected outputs when looking at buggy code.</li>
-            <li><strong>Verify before keeping:</strong> <code>confirm</code> checks if a single small fix to the code makes the failing test pass without breaking existing tests.</li>
-            <li><strong>Clean final suite:</strong> Verified bugs stay, wrong expectations are dropped, and <code>finalize</code> saves only reliable tests.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TRACE -->
-  <section class="slide" data-notes="This is the real trace from our submitted cachetools run. Follow one test from choosing where to look to saving it. Most of the model's tests here did not count: only one of 15 was confirmed, which is the filter doing its job.">
-    <div class="wrap">
-      <div class="slide-head">
-        <div class="section-label">04 / TRACE</div>
-        <h2>Following One Test Through the Agent</h2>
-      </div>
-
-      <div class="cols-2" style="gap:20px 32px; margin-top:0;">
-        <div>
-          <h3 style="margin-bottom:8px;">1. <code>unit u09</code> flags a line</h3>
-          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">$ unit u09
+<main class="stage" id="stage">
+<section class="slide cover" data-notes="Introduce the team and the core idea: we kept the AI in control of the terminal, gave it 7 simple command-line tools to do the heavy lifting, and focused on finding real bugs with zero false alarms.">
+<h1>Automated Bug-Finding Testing Agent</h1>
+<p>EECS 4313: If Life Gives You Qwen You Make A Testing Harness</p>
+<div class="team"><div>Samiul Hossain<span>220247243</span></div><div>Jericho Marc Mendoza<span>220688453</span></div><div>Doluwamu Olubiremi<span>218801563</span></div></div>
+</section>
+<section class="slide" data-notes="Walk quickly through each tool in one sentence. The AI chooses when to run them from the terminal, and the tools handle the slow, mechanical testing work.">
+<h2>Seven tools for the agent</h2><div class="groups"><div class="group"><h3>Choose where to look</h3><dl><div><dt><code>survey</code></dt><dd>Splits the code into small pieces and ranks where bugs are most likely.</dd></div><div><dt><code>unit</code></dt><dd>Shows the docs, code and untested branches for one class or method.</dd></div></dl></div><div class="group"><h3>Produce tests</h3><dl><div><dt><code>doc_examples</code></dt><dd>Turns code examples in the documentation into tests.</dd></div><div><dt><code>fuzz</code></dt><dd>Runs random operations and compares them with Python’s built-in behaviour.</dd></div><div><dt><code>run_tests</code></dt><dd>Runs the AI’s tests and properties, catching crashes and flaky tests.</dd></div></dl></div><div class="group"><h3>Judge and save</h3><dl><div><dt><code>confirm</code></dt><dd>Checks each failing test so real bugs are kept and wrong guesses dropped.</dd></div><div><dt><code>finalize</code></dt><dd>Saves confirmed tests to the <code>tests_new/</code> folder.</dd></div></dl></div></div>
+</section>
+<section class="slide" data-notes="Explain the loop in four plain steps: the AI picks a tool, the tool runs and saves results to a shared file, any failing tests get automatically verified, and the loop repeats until it packages the final suite.">
+<h2>How the agent loop works</h2><div class="loop"><div class="node "><h3>1. AI picks a tool</h3><p>Chooses one shell command</p><ul><li><code>survey</code></li><li><code>unit</code></li></ul></div><div class="link"></div><div class="node "><h3>2. Tool runs</h3><p>Finds or runs candidate tests</p><ul><li><code>doc_examples</code></li><li><code>fuzz</code></li><li><code>run_tests</code></li></ul></div><div class="link"></div><div class="node "><h3>3. Verify failures</h3><p>Happens automatically</p><ul><li><code>confirm</code></li></ul></div><div class="link"></div><div class="node end"><h3>End of run</h3><p>Writes the final tests</p><ul><li><code>finalize</code></li></ul></div></div>
+<div class="return"><span>A short summary goes back to the AI</span></div>
+<div class="band">All tools read and save progress in one shared state file, so confirmed bugs are not forgotten.</div>
+</section>
+<section class="slide" data-notes="Summarize the two core ideas behind the score in plain English: combining automated fuzzing with AI-written tests to find bugs, and using small code-fix verification to keep false alarms at zero.">
+<h2>Two ideas behind the agent</h2><div class="two">
+<div><h3>Finding bugs</h3><ul>
+<li><b>Start with documentation</b><code>doc_examples</code> checks the code still matches its own examples.</li>
+<li><b>Fuzz at scale</b><code>fuzz</code> compares random operations with standard Python behaviour.</li>
+<li><b>Target what is left</b>The AI inspects risky code and writes its own tests.</li></ul></div>
+<div><h3>Avoiding false alarms</h3><ul>
+<li><b>Do not trust guesses</b>A small model can expect the wrong output from buggy code.</li>
+<li><b>Verify before keeping</b>A small code change must make the failing test pass without breaking others.</li>
+<li><b>Save only reliable tests</b>Wrong expectations are dropped.</li></ul></div></div>
+</section>
+<section class="slide" data-notes="This is the real trace from our submitted cachetools run. Follow one test from choosing where to look to saving it. Most of the model's tests here did not count: only one of 15 was confirmed, which is the filter doing its job.">
+<h2>Following one test through the agent</h2><div class="grid">
+<div><h3>1. <code>unit u09</code> flags a line</h3><pre>$ unit u09
 
 `TLRUCache.expire`: `time is not None`
-  -> test present and absent</pre>
-        </div>
-        <div>
-          <h3 style="margin-bottom:8px;">2. The AI writes a test</h3>
-          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">def test_expire_boundary_time_parameter():
+  -> test present and absent</pre></div>
+<div><h3>2. The AI writes a test</h3><pre>def test_expire_boundary_time_parameter():
     ...
     cache['a'] = 1
     cache['b'] = 2
     assert len(list(cache.expire(9))) == 0
     expired = list(cache.expire(10))
-    assert len(expired) >= 1</pre>
-        </div>
-        <div>
-          <h3 style="margin-bottom:8px;">3. <code>run_tests</code> runs all 15</h3>
-          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">15 tests: 7 pass, 8 fail (2 are crashes)
+    assert len(expired) >= 1</pre></div>
+<div><h3>3. <code>run_tests</code> runs all 15</h3><pre>15 tests: 7 pass, 8 fail (2 are crashes)
 CRASHED test_cache_empty: TypeError ...
-FAILS test_expire_boundary_time_parameter:
+<span class="red">FAILS</span> test_expire_boundary_time_parameter:
       where 0 = len([])
-6 failing tests queued for the repair check</pre>
-        </div>
-        <div>
-          <h3 style="margin-bottom:8px;">4. <code>confirm</code> judges the failures</h3>
-          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">rejected  test_expire_returns_iterable
+6 failing tests queued for the repair check</pre></div>
+<div><h3>4. <code>confirm</code> judges the failures</h3><pre><span class="red">rejected</span>  test_expire_returns_iterable
   (no single small code repair explains it)
 ...
-<span style="color:var(--accent); font-weight:700;">CONFIRMED</span> test_expire_boundary_time_parameter
-  (bug near cachetools/__init__.py line 594)</pre>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WORKED EXAMPLE -->
-  <section class="slide" data-notes="This is from our submitted run. The model wrote this test itself. The timer is at 0, but we ask the cache to expire items as of time 10. The bug flipped 'is None' to 'is not None', so the time we passed was replaced by the timer's 0 and nothing expired. Confirm found that changing it back makes the test pass.">
-    <div class="wrap">
-      <div class="slide-head">
-        <div class="section-label">05 / THE CONFIRMED TEST</div>
-        <h2>Why <code>confirm</code> Kept It</h2>
-      </div>
-
-      <div class="cols-2">
-        <div>
-          <h3>1. The AI writes a test (it fails)</h3>
-          <pre style="font-family:var(--mono); font-size:15px; line-height:1.6; background:var(--surface); border:1px solid var(--rule); padding:16px 18px; margin-bottom:20px;">cache = TLRUCache(maxsize=10,
+<span class="green">CONFIRMED</span> test_expire_boundary_time_parameter
+  (bug near cachetools/__init__.py line 594)</pre></div></div>
+</section>
+<section class="slide" data-notes="This is from our submitted run. The model wrote this test itself. The timer is at 0, but we ask the cache to expire items as of time 10. The bug flipped 'is None' to 'is not None', so the time we passed was replaced by the timer's 0 and nothing expired. Confirm found that changing it back makes the test pass.">
+<h2>Why <code>confirm</code> kept it</h2><div class="two fix">
+<div><h3>The test fails</h3><pre>cache = TLRUCache(maxsize=10,
     ttu=lambda k, v, t: t + 10,
     timer=timer)          # time is 0
 cache['a'] = 1
 
 expired = list(cache.expire(10))
-assert len(expired) >= 1  # FAILS</pre>
-          <p>The item lives for 10 time units, so at time 10 it should expire.</p>
-        </div>
-
-        <div>
-          <h3>2. <code>confirm</code> tries a small change</h3>
-          <pre style="font-family:var(--mono); font-size:15px; line-height:1.6; background:var(--surface); border:1px solid var(--rule); padding:16px 18px; margin-bottom:20px;">def expire(self, time=None):
-<span style="color:#b91c1c;">-   if time is not None:</span>
-<span style="color:#0f766e;">+   if time is None:</span>
-        time = self.timer()</pre>
-          <h3>3. Verdict: real bug, keep the test</h3>
-          <p>The test now passes and nothing else breaks. If no small change had worked, the test would be dropped.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SLIDE 5: FINAL BIG SCORE SHOWCASE -->
-  <section class="slide center" data-notes="Close strong on the final result: 38 out of 40 bugs found, zero false alarms, a final score of 38.0 compared to -2.0 for the starter agent, all for about 8 cents.">
-    <div class="wrap">
-      <div class="section-label">06 / FINAL RESULT</div>
-      <h2>Final Evaluation Score</h2>
-
-      <div class="hero-score-grid">
-        <div>
-          <div class="big-num accent">38.0</div>
-          <div class="stat-label">Final Score</div>
-          <div class="stat-sub">vs. Starter Agent: −2.0</div>
-        </div>
-        <div>
-          <div class="mid-num">38 / 40</div>
-          <div class="stat-label">Bugs Found</div>
-          <div class="stat-sub">95% detection rate</div>
-        </div>
-        <div>
-          <div class="mid-num accent">0</div>
-          <div class="stat-label">False Alarms</div>
-          <div class="stat-sub">Total API cost: $0.08</div>
-        </div>
-      </div>
-
-      <div class="project-bars">
-        <div>
-          <div class="proj-row">
-            <span class="proj-name">cachetools</span>
-            <span class="proj-val">20 / 20</span>
-          </div>
-          <div class="bar-track">
-            <div class="bar-fill" style="width: 100%;"></div>
-          </div>
-        </div>
-
-        <div>
-          <div class="proj-row">
-            <span class="proj-name">sortedcontainers</span>
-            <span class="proj-val">18 / 20</span>
-          </div>
-          <div class="bar-track">
-            <div class="bar-fill" style="width: 90%;"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</div>
-
-<div class="notes" id="notesBox">
-  <div class="notes-label">Speaker Notes (N to close)</div>
-  <div id="notesBody"></div>
-</div>
-
-<div class="footer">
-  <div>EECS 4313 &nbsp;—&nbsp; If Life Gives You Qwen You Make A Testing Harness</div>
-  <div class="nav-links">
-    <button class="nav-btn" id="prevBtn">←</button>
-    <span id="counter">1 / 7</span>
-    <button class="nav-btn" id="nextBtn">→</button>
-    <button class="nav-btn" id="notesBtn">notes</button>
-  </div>
-</div>
-
+<span class="red">assert len(expired) >= 1  # FAILS</span></pre><p>The item lives for 10 time units, so at time 10 it should expire.</p></div>
+<div><h3>One small change makes it pass</h3><pre>def expire(self, time=None):
+<span class="red">-   if time is not None:</span>
+<span class="green">+   if time is None:</span>
+        time = self.timer()</pre><p>Nothing else breaks, so this is a real bug and the test is kept. If no small change had worked, the test would be dropped.</p></div></div>
+</section>
+<section class="slide" data-notes="Close strong on the final result: 38 out of 40 bugs found, zero false alarms, a final score of 38.0 compared to -2.0 for the starter agent, all for about 8 cents.">
+<h2>38 of 40 bugs found, with no false alarms</h2><div class="score"><div><h3><span>cachetools</span><span>20 / 20</span></h3><div class="squares" role="img" aria-label="20 of 20 bugs found"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div><h3><span>sortedcontainers</span><span>18 / 20</span></h3><div class="squares" role="img" aria-label="18 of 20 bugs found"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="miss"></i><i class="miss"></i></div><p class="missed"><span class="red">2 missed:</span> both are in the private method <code>SortedList._check</code>, and our tests only use public methods.</p></div></div><table><thead><tr><th></th><th>Starter agent</th><th>Our agent</th></tr></thead><tbody>
+<tr><td>Bugs found</td><td>0 / 40</td><td class="us">38 / 40</td></tr>
+<tr><td>False alarms</td><td>4</td><td class="us">0</td></tr>
+<tr><td>Score</td><td>−2.0</td><td class="us">38.0</td></tr>
+<tr><td>API cost</td><td>$0.08</td><td class="us">$0.08</td></tr></tbody></table>
+</section>
+<div class="notes" id="notes"></div>
+<nav class="nav"><button id="prev" aria-label="Previous slide">←</button><span id="counter"></span><button id="next" aria-label="Next slide">→</button><button id="notesBtn">notes</button></nav>
+</main>
 <script>
-  const slides = Array.from(document.querySelectorAll('.slide'));
-  const counter = document.getElementById('counter');
-  const notesBox = document.getElementById('notesBox');
-  const notesBody = document.getElementById('notesBody');
-  let idx = 0;
-
-  function render(n) {
-    idx = Math.max(0, Math.min(slides.length - 1, n));
-    slides.forEach((s, i) => s.classList.toggle('active', i === idx));
-    counter.textContent = `${idx + 1} / ${slides.length}`;
-    notesBody.textContent = slides[idx].dataset.notes || '';
-    history.replaceState(null, '', `#${idx + 1}`);
-  }
-
-  document.getElementById('prevBtn').onclick = () => render(idx - 1);
-  document.getElementById('nextBtn').onclick = () => render(idx + 1);
-  document.getElementById('notesBtn').onclick = () => notesBox.classList.toggle('open');
-
-  window.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); render(idx + 1); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); render(idx - 1); }
-    else if (e.key === 'Home') { e.preventDefault(); render(0); }
-    else if (e.key === 'End') { e.preventDefault(); render(slides.length - 1); }
-    else if (e.key === 'n' || e.key === 'N') { notesBox.classList.toggle('open'); }
-  });
-
-  const start = parseInt(location.hash.replace('#', ''), 10);
-  render(Number.isFinite(start) ? start - 1 : 0);
+const slides=[...document.querySelectorAll('.slide')],$=id=>document.getElementById(id);
+let idx=0;
+function render(n){
+  idx=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach((s,i)=>s.classList.toggle('active',i===idx));
+  $('counter').textContent=`${idx+1} / ${slides.length}`;
+  $('notes').textContent=slides[idx].dataset.notes;
+  history.replaceState(null,'',`#${idx+1}`);
+}
+function fit(){$('stage').style.transform=`translate(-50%,-50%) scale(${Math.min(innerWidth/1280,innerHeight/720)})`}
+const toggle=()=>$('notes').classList.toggle('open');
+$('prev').onclick=()=>render(idx-1);$('next').onclick=()=>render(idx+1);$('notesBtn').onclick=toggle;
+addEventListener('keydown',e=>{
+  const go={ArrowRight:idx+1,' ':idx+1,PageDown:idx+1,ArrowLeft:idx-1,PageUp:idx-1,Home:0,End:slides.length-1}[e.key];
+  if(go!==undefined){e.preventDefault();render(go)}else if(e.key.toLowerCase()==='n')toggle();
+});
+addEventListener('resize',fit);fit();
+render((parseInt(location.hash.slice(1),10)||1)-1);
 </script>
 </body>
 </html>

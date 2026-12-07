@@ -4,7 +4,6 @@
 
 - Samiul Hossain, 220247243
 - Jericho Marc Mendoza, 220688453
-- Taziz Ahsan, 217967985
 
 ## 2. Final configuration
 

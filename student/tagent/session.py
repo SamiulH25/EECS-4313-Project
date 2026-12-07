@@ -184,7 +184,7 @@ class Session(Pipeline):
 
     def unit_for_file(self, rel: str):
         units = self.units_list()
-        name = Path(rel).stem.removeprefix("test_")
+        name = Path(rel).stem.removeprefix("test_").lower()
         m = re.match(r"u(\d+)", name)
         if m:
             return self.unit(m.group(0))
@@ -192,7 +192,14 @@ class Session(Pipeline):
         for u in units:
             if name.startswith(u.uid) and (best is None or len(u.uid) > len(best.uid)):
                 best = u
-        return best
+        if best is not None:
+            return best
+        # Fallback: match unit title / class name if the model omitted the uXX prefix
+        for u in units:
+            tail = u.uid.rsplit("_", 1)[-1]
+            if len(tail) >= 4 and tail in name:
+                return u
+        return None
 
     # ------------------------------------------------------------------ the repair-check queue
     def enqueue(self, rel: str, tests: list[TestResult], kind: str, uid: str = "", front: bool = False):
@@ -251,9 +258,15 @@ class Session(Pipeline):
                     if entry is not None and entry.get("tries", 0) < RETRIES and kind != "doc":
                         # It may need a second repair that a later check accepts: try it again then.
                         self.retry.append(dict(entry, tries=entry.get("tries", 0) + 1))
+                    extra_hint = ""
+                    m_fn = re.search(rf"^def {re.escape(t.func)}\b.*?(?=^def |\Z)", src, re.M | re.S)
+                    if m_fn:
+                        n_asrt = len(re.findall(r"\bassert\b", m_fn.group(0)))
+                        if n_asrt >= 2:
+                            extra_hint = f" — this test has {n_asrt} asserts; if it hits 2 bugs at once, split into 1 assert per test"
                     report.append(f"  rejected  {rel}::{t.func}  (no single small code repair explains it: its "
-                                  "expectation is probably wrong; re-read the docs)")
-                    notes.append(f"- {t.func}: failed, but its expectation looks wrong (no small fix explains it)")
+                                  f"expectation is probably wrong; re-read the docs{extra_hint})")
+                    notes.append(f"- {t.func}: failed, but its expectation looks wrong (no small fix explains it){extra_hint}")
             if len(self.fixes) > nfix and self.retry:
                 # new repairs were accepted: tests rejected earlier get another chance on top of them
                 self.pending += self.retry
@@ -297,15 +310,16 @@ class Session(Pipeline):
         if static_problem(src):
             self.save()
             return f"Mined {n} examples but the file is not usable ({static_problem(src)})."
-        tests, coll, _ = self.runner.results([rel], repeats=3)
+        tests, coll, _ = self.runner.results([rel], repeats=2)
         failing = [t for t in tests if t.outcome == "failed"]
         cands = [t for t in failing if triage_auto(t, rel, self.pkg) == "judge"]
         self._add_guards(rel, tests)
         self.enqueue(rel, cands, "doc")
+        self.save()                              # persist docs_done + queue before slow drain
         report = [f"Mined {n} documentation examples into {rel}: {len(tests)} ran, "
                   f"{len(tests) - len(failing)} pass, {len(cands)} fail on this code (documented results the code "
                   f"does not produce: strong bug evidence)."]
-        self.drain(report)
+        self.drain(report, min_left=CHECK_SECONDS + 18)
         report += [self.totals(), self.queue_line(), "Next: run `fuzz`."]
         self.save()
         return "\n".join(report)
@@ -341,6 +355,14 @@ class Session(Pipeline):
         targets = (res.get("stats") or {}).get("targets") or []
         head = (f"Fuzzer pass {'long' if long else seed}: drove {len(targets)} targets "
                 f"({', '.join(sorted({t.split(':')[0] for t in targets})) or 'none'}) against reference models.")
+        if not long and not targets:
+            for s in CONTRACT_SEEDS:
+                if s not in done:
+                    done.append(s)
+            self.flags["long_done"] = True
+            self.save()
+            return (head + " No fuzzable container/cache targets found; fuzzing is complete. "
+                    "Now write your own tests. " + self.suggest() + "\n" + self.queue_line())
         if not src or static_problem(src):
             self.save()
             return head + " It produced no failing program." + ("\n" + self.queue_line())
@@ -431,7 +453,12 @@ class Session(Pipeline):
             return ("The file holds a placeholder, not code. Write the complete test code in the heredoc, "
                     f"then run `run_tests {rel}`.")
         u = self.unit_for_file(rel)
-        if u is not None and self.unit_stats.get(u.uid, {}).get("dry", 0) >= DRY_LIMIT:
+        other_open = any(
+            x.uid != (u.uid if u else "") and x.weight >= 1 and x.risks
+            and self.unit_stats.get(x.uid, {}).get("dry", 0) < DRY_LIMIT
+            for x in self.units_list()
+        )
+        if u is not None and other_open and self.unit_stats.get(u.uid, {}).get("dry", 0) >= DRY_LIMIT:
             return (f"{u.uid} has had {DRY_LIMIT} rounds in a row without a new confirmed bug, so it is closed. "
                     "Test another unit. " + self.suggest())
         self.ensure_guards()
@@ -582,8 +609,8 @@ class Session(Pipeline):
         u = self.unit(uid)
         if u is None:
             return f"Unknown unit {uid}. Run `survey` for the list."
-        rounds = self.unit_stats.get(uid, {}).get("rounds", 0)
-        out = [f"# {u.uid}: {u.title}", f"Import: {u.import_hint}",
+        rounds = self.unit_stats.get(u.uid, {}).get("rounds", 0)
+        out = [f"# {u.uid}: {u.title}", f"File: {u.path}  |  Import: {u.import_hint}",
                f"Write tests to _cand/test_{u.uid}_{rounds + 1}.py, then run `run_tests _cand/test_{u.uid}_{rounds + 1}.py`."]
         if part not in ("all", "docs", "code"):
             return "\n".join(out[:2] + [self._method_view(u, part)])

@@ -47,7 +47,8 @@ def digest(cmd: str, out: str) -> str:
     else:
         what = " ".join(cmd.split())[:160]
     lines = [ln.strip() for ln in (out or "").splitlines() if ln.strip()]
-    key = [ln for ln in lines if ln.startswith(KEY_LINES) or "is closed" in ln]
+    key = [ln for ln in lines if ln.startswith(KEY_LINES) or "is closed" in ln
+           or any(e in ln for e in ("No such file", "not found", "Traceback", "Error:"))]
     if key:
         res = " / ".join(k[:140] for k in key[:6])
     elif lines:
@@ -71,6 +72,7 @@ class AgentLoop:
         self.task, self.model, self.env = task, model, env
         self.system, self.instance = system, instance
         self.turns: list[dict] = []        # {"assistant": msg, "observations": [msg...]}
+        self.active_unit: str = ""
         self.log: list[dict] = []
         self.path = Path(task.trajectory_path) if task.trajectory_path else None
         self.started = time.time()
@@ -87,8 +89,11 @@ class AgentLoop:
             lines = [f"{i + 1}. {t['digest']}" for i, t in enumerate(older)][-LOG_LINES:]
             instance += ("\n\n## Your earlier steps (one line each; the tools keep their results, `survey` and "
                          "`unit <id>` show them; re-run a read if you need its text again)\n" + "\n".join(lines))
+        recent = self.turns[len(older):]
+        if self.active_unit and not any(t["digest"].startswith("unit ") for t in recent):
+            instance += "\n\n## Current unit (pinned; do not re-read with cat/ls)\n" + self.active_unit
         msgs = [{"role": "system", "content": self.system}, {"role": "user", "content": instance}]
-        for turn in self.turns[len(older):]:
+        for turn in recent:
             msgs.append({k: v for k, v in turn["assistant"].items() if k in ("role", "content", "tool_calls")})
             for o in turn["observations"]:
                 msgs.append({k: v for k, v in o.items() if k != "extra"})
@@ -120,6 +125,8 @@ class AgentLoop:
         if len(text) > MAX_OBS:
             text = (text[:MAX_OBS // 2] + "\n... (output too long; use grep/head/sed for less) ...\n" +
                     text[-MAX_OBS // 2:])
+        if command.lstrip().startswith("unit ") and out.get("returncode") == 0 and text.lstrip().startswith("# "):
+            self.active_unit = text[:3200]
         return text, out.get("returncode", -1), done
 
     def run(self):

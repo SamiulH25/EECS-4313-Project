@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agent loop and tools audio summary</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #fafafa;
+    --surface-active: #f2fbfa;
+    --ink: #111111;
+    --ink-2: #3f3f46;
+    --muted: #71717a;
+    --rule: #e4e4e7;
+    --rule-strong: #18181b;
+    --accent: #0f766e;
+    --accent-soft: #ccfbf1;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    --mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: 80px;
+  }
+
+  /* Sticky audio bar */
+  .player-bar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .player-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
+  }
+
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  button {
+    font-family: var(--sans);
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid var(--rule);
+    background: var(--bg);
+    color: var(--ink);
+    padding: 7px 12px;
+    border-radius: 6px;
+    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  }
+
+  button:hover:not(:disabled) {
+    border-color: var(--ink);
+    background: var(--surface);
+  }
+
+  button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  button.primary {
+    background: var(--ink);
+    color: #ffffff;
+    border-color: var(--ink);
+    min-width: 104px;
+  }
+
+  button.primary:hover:not(:disabled) {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .now-playing {
+    flex: 1 1 240px;
+    min-width: 200px;
+  }
+
+  .now-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 5px;
+  }
+
+  .now-title {
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .now-count {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+
+  .seek-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .seek-bar {
+    flex: 1;
+    accent-color: var(--accent);
+    height: 4px;
+    cursor: pointer;
+  }
+
+  .seek-time {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+
+  .player-opts {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .opt-field {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  select {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    padding: 5px 8px;
+    max-width: 170px;
+  }
+
+  .speech-alert {
+    display: none;
+    max-width: 1040px;
+    margin: 12px auto 0;
+    padding: 10px 14px;
+    border: 1px solid #fecaca;
+    background: #fef2f2;
+    color: #991b1b;
+    font-size: 13.5px;
+    border-radius: 6px;
+  }
+
+  /* Main layout */
+  main {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 36px 24px 0;
+  }
+
+  header.page-head {
+    padding-bottom: 24px;
+    border-bottom: 2px solid var(--rule-strong);
+    margin-bottom: 32px;
+  }
+
+  h1 {
+    font-size: clamp(28px, 3.6vw, 40px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+
+  .lead {
+    color: var(--ink-2);
+    max-width: 740px;
+    font-size: 15.5px;
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.87em;
+    color: var(--ink);
+    background: #f4f4f5;
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+
+  section {
+    margin-bottom: 44px;
+  }
+
+  /* Loop diagram */
+  .loop-box {
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--surface);
+    padding: 20px;
+  }
+
+  .loop-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .loop-node {
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 12px 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.14s ease, background 0.14s ease;
+  }
+
+  .loop-node:hover {
+    border-color: var(--ink);
+  }
+
+  .loop-node.speaking {
+    border-color: var(--accent);
+    background: var(--surface-active);
+  }
+
+  .loop-step-num {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .loop-node-title {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .loop-node-desc {
+    font-size: 12.5px;
+    color: var(--ink-2);
+    line-height: 1.4;
+  }
+
+  .state-bar {
+    border-top: 1px solid var(--rule);
+    padding-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 18px;
+    font-size: 13px;
+    color: var(--ink-2);
+  }
+
+  .state-keys {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .state-keys code {
+    font-size: 12px;
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    padding: 2px 7px;
+  }
+
+  .tool-strip {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tool-jump {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+
+  .tool-jump.speaking {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  /* Chapters list */
+  .chapter-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .chapter {
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--bg);
+    padding: 18px 20px;
+    scroll-margin-top: 84px;
+    transition: border-color 0.14s ease, background 0.14s ease;
+  }
+
+  .chapter.speaking {
+    border-color: var(--accent);
+    background: var(--surface-active);
+  }
+
+  .chapter-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 14px;
+  }
+
+  .chapter-title-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 12px;
+  }
+
+  .chapter-index {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .chapter-name {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+
+  .chapter-name code {
+    font-size: 16px;
+    background: none;
+    padding: 0;
+  }
+
+  .chapter-file {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .chapter-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-listen {
+    font-size: 12.5px;
+    padding: 5px 11px;
+  }
+
+  .chapter.speaking .btn-listen {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .chapter-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 28px;
+  }
+
+  .col-label {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+
+  .chapter p {
+    color: var(--ink-2);
+    font-size: 14.5px;
+  }
+
+  .chapter p + p {
+    margin-top: 8px;
+  }
+
+  details.script-box {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid var(--rule);
+  }
+
+  details.script-box summary {
+    font-size: 12.5px;
+    font-family: var(--mono);
+    color: var(--muted);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  details.script-box summary:hover {
+    color: var(--ink);
+  }
+
+  .script-text {
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--ink-2);
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 12px 14px;
+    line-height: 1.6;
+  }
+
+  .chapter.speaking .script-text {
+    background: var(--bg);
+  }
+
+  /* Summary matrix table */
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+
+  th {
+    text-align: left;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--muted);
+    padding: 10px 12px 10px 0;
+    border-top: 2px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule-strong);
+    white-space: nowrap;
+  }
+
+  td {
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink-2);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: 2px solid var(--rule-strong);
+  }
+
+  tbody tr.speaking td {
+    background: var(--surface-active);
+    color: var(--ink);
+  }
+
+  .key-hint {
+    margin-top: 20px;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-family: var(--mono);
+  }
+
+  @media (max-width: 780px) {
+    .loop-flow {
+      grid-template-columns: 1fr 1fr;
+    }
+    .chapter-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 520px) {
+    .loop-flow {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="player-bar" role="region" aria-label="Audio summary player">
+  <div class="player-inner">
+    <div class="controls">
+      <button id="btnPlayAll" class="primary" type="button">Play all</button>
+      <button id="btnPrev" type="button" aria-label="Previous section">Prev</button>
+      <button id="btnNext" type="button" aria-label="Next section">Next</button>
+      <button id="btnStop" type="button">Stop</button>
+    </div>
+
+    <div class="now-playing">
+      <div class="now-row">
+        <span id="nowTitle" class="now-title">Ready: 10 audio chapters</span>
+        <span id="nowCount" class="now-count">0 / 10</span>
+      </div>
+      <div class="seek-row">
+        <input id="seekBar" class="seek-bar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek audio position" />
+        <span id="seekTime" class="seek-time">0:00 / 0:00</span>
+      </div>
+    </div>
+
+    <div class="player-opts">
+      <label class="opt-field" for="rateSelect">
+        Speed
+        <select id="rateSelect">
+          <option value="0.85">0.85x</option>
+          <option value="1.0" selected>1.0x</option>
+          <option value="1.15">1.15x</option>
+          <option value="1.3">1.3x</option>
+          <option value="1.5">1.5x</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</div>
+
+<audio id="audioEl" preload="metadata"></audio>
+
+<div id="speechAlert" class="speech-alert" role="alert">
+  Audio file failed to load. Make sure the <code>audio/</code> folder sits next to this HTML file.
+</div>
+
+<main>
+  <header class="page-head">
+    <h1>Agent loop and tools audio summary</h1>
+    <p class="lead">
+      Audio walkthrough of <code>AgentLoop</code> in <code>student/tagent/loop.py</code>, shared state in <code>.tagent/state.json</code>, and all eight shell tools in <code>student/tools/</code>.
+    </p>
+  </header>
+
+  <section aria-labelledby="loop-heading">
+    <h2 id="loop-heading">How the loop drives the tools</h2>
+    <div class="loop-box">
+      <div class="loop-flow">
+        <button class="loop-node" type="button" data-play="loop">
+          <div class="loop-step-num">Step 1</div>
+          <div class="loop-node-title">messages()</div>
+          <div class="loop-node-desc">Sends system prompt, 1-line digests of older turns, pinned <code>active_unit</code>, and last 3 turns verbatim.</div>
+        </button>
+
+        <button class="loop-node" type="button" data-play="loop">
+          <div class="loop-step-num">Step 2</div>
+          <div class="loop-node-title">model.query()</div>
+          <div class="loop-node-desc">Qwen 9B picks one bash command per turn. <code>textual_call()</code> recovers plain-text bash blocks.</div>
+        </button>
+
+        <button class="loop-node" type="button" data-play="loop">
+          <div class="loop-step-num">Step 3</div>
+          <div class="loop-node-title">execute()</div>
+          <div class="loop-node-desc">Runs the tool in workspace (120 s limit), captures <code>unit</code> output, blocks early submit above 40k tokens.</div>
+        </button>
+
+        <button class="loop-node" type="button" data-play="confirm">
+          <div class="loop-step-num">Step 4</div>
+          <div class="loop-node-title">auto_confirm()</div>
+          <div class="loop-node-desc">Checks <code>pending</code> in state after every turn and runs up to 3 slices of <code>confirm</code> automatically.</div>
+        </button>
+      </div>
+
+      <div class="state-bar">
+        <div>
+          <strong>Shared state:</strong> <code>.tagent/state.json</code> persists across every tool process.
+        </div>
+        <div class="state-keys">
+          <code>pending</code>
+          <code>kept</code>
+          <code>fixes</code>
+          <code>guards</code>
+          <code>arcs</code>
+          <code>unit_stats</code>
+          <code>retry</code>
+        </div>
+      </div>
+
+      <div class="tool-strip" id="toolJumpStrip" aria-label="Jump to tool"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="chapters-heading">
+    <h2 id="chapters-heading">Audio chapters</h2>
+    <div id="chapterList" class="chapter-list"></div>
+  </section>
+
+  <section aria-labelledby="matrix-heading">
+    <h2 id="matrix-heading">Tool-to-loop reference</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Loop stage</th>
+            <th>Reads from state</th>
+            <th>Writes to state</th>
+            <th>Direct loop hook</th>
+          </tr>
+        </thead>
+        <tbody id="matrixBody"></tbody>
+      </table>
+    </div>
+    <p class="key-hint">Shortcuts: Space to play or pause, Left and Right arrows to switch chapters.</p>
+  </section>
+</main>
+
+<script>
+const CHAPTERS = [
+  {
+    id: "loop",
+    label: "AgentLoop",
+    isTool: false,
+    title: "AgentLoop",
+    file: "student/agent.py, student/tagent/loop.py",
+    what: "Runs one model conversation (up to 140 steps or until 12,000 tokens remain). Each turn sends the last 3 turns in full, compresses older turns into 1-line digests (up to 45 lines), pins the current unit text when it scrolls out of view, and executes one shell command with a 120-second limit.",
+    factor: "The model chooses which tool to invoke next and writes tests, while the loop protects the 400k token budget, truncates outputs at 4,500 characters, recovers plain-text bash calls via textual_call(), blocks early submission above 40,000 tokens, runs auto_confirm() after every turn, and guarantees finalize runs inside finally.",
+    script: "First, here is how the agent loop itself works. In student slash agent dot py, solve initializes the workspace state and starts AgentLoop in loop dot py. Qwen 9B stays in control of the shell and emits one bash command per turn, up to 140 steps or until 12 thousand tokens are left. To fit inside the 400 thousand token budget, messages sends only the last 3 turns verbatim and shrinks every older turn into a single digest line. Execute pins every command to the workspace directory, caps each command at 120 seconds, and blocks early submission whenever more than 40 thousand tokens remain. If the 9B model prints a bash call as plain text instead of a tool call, textual underscore call catches and runs it anyway. Finally, when the loop exits for any reason, a finally block runs finalize so confirmed tests are never lost."
+  },
+  {
+    id: "state",
+    label: "state.json",
+    isTool: false,
+    title: "Shared state (.tagent/state.json)",
+    file: "student/tagent/session.py",
+    what: "Every tool in student/tools/ runs as an independent shell process. Session loads and atomically saves .tagent/state.json on each call, storing kept tests, pending failures, accepted repairs (fixes), regression guards, branch coverage (arcs), per-unit stats, and retry queues.",
+    factor: "Because older conversation turns collapse into 1-line digests, the model does not need to hold test history in its context window. State lives on disk instead, letting survey, unit, fuzz, run_tests, confirm, and finalize coordinate across dozens of turns within each tool's 110-second budget.",
+    script: "Next is the glue between every tool: dot tagent slash state dot json, managed by Session in session dot py. Each tool in student slash tools runs as its own separate command line process, so nothing survives in memory between turns. Instead, every tool loads state dot json at startup, stays under a 110 second budget so it never hits the 120 second command limit, and atomically writes its updates back to disk. That file stores the pending queue of failing tests, the confirmed kept tests, accepted code fixes, branch coverage arcs, and per unit statistics. Because state lives on disk, the loop can safely compress old conversation turns into one line summaries without losing any discovered bugs."
+  },
+  {
+    id: "survey",
+    label: "survey",
+    isTool: true,
+    stage: "1. Orient and rank",
+    reads: "unit_stats, kept, arcs, contract_info",
+    writes: "initial unit inventory",
+    hook: "First command in prompt; compass between rounds",
+    title: "survey",
+    file: "student/tools/survey -> tagent/inventory.py",
+    what: "Splits the package into chunks of at most 170 lines (units) and prints a ranked table ordered by risk points (comparisons, constants, branches, and defaults where small bugs sit). Shows fuzzer status, model rounds tried, confirmed bugs, and uncovered branches per unit.",
+    factor: "Called on turn 1 and whenever the model finishes a unit. Prevents the 9B model from wasting tokens running ls or reading multi-thousand-line files, steering its limited turns toward high-risk or uncovered units that the fuzzer did not drive.",
+    script: "Tool one is survey. It splits the entire library into small units of at most 170 lines and prints a ranked table ordered by risk points, counting comparisons, constants, and branches where injected bugs tend to live. Each row also shows whether the fuzzer drove that unit, how many rounds the model has spent on it, how many bugs are confirmed, and how many branches remain uncovered. In the agent loop, survey is the very first command the model runs and its ongoing map. Instead of burning tokens browsing files with ls and cat, the model checks survey and picks the highest value target next."
+  },
+  {
+    id: "doc_examples",
+    label: "doc_examples",
+    isTool: true,
+    stage: "1. Orient and seed",
+    reads: "package docs and docstrings",
+    writes: "pending, guards, arcs",
+    hook: "Seeds pending for auto_confirm() right away",
+    title: "doc_examples",
+    file: "student/tools/doc_examples -> tagent/doctests.py",
+    what: "Scans READMEs, docs/, and docstrings for interactive Python >>> examples and converts each example into an isolated single-assertion pytest test.",
+    factor: "Runs once right after survey. Any documented example that fails on the buggy code is queued directly into pending (and immediately picked up by auto_confirm()), yielding high-trust bug reports and seeding accepted repairs before fuzzing even finishes.",
+    script: "Tool two is doc underscore examples. It scans READMEs, docs folders, and docstrings for Python triple chevron examples written by the library authors and turns each one into an isolated single assertion pytest test. In the agent loop, the model runs doc underscore examples once right after survey. Because documentation comes from the correct specification, any failing example is strong bug evidence. The tool drops those failures into the pending queue in state dot json, where auto confirm verifies them immediately and seeds early repairs before deeper testing starts."
+  },
+  {
+    id: "fuzz",
+    label: "fuzz",
+    isTool: true,
+    stage: "2. Automated discovery",
+    reads: "fixes, contract_info",
+    writes: "pending, guards, contract_info, arcs",
+    hook: "Progressive repair loop with confirm",
+    title: "fuzz and fuzz --long",
+    file: "student/tools/fuzz -> tagent/contracts.py",
+    what: "Probes public classes and decorators at runtime with zero hardcoding to classify dicts, sets, sorted lists, caches (LRU, LFU, FIFO), and memoizers. Runs random operation sequences and bulk sweeps against Python reference models (dict, list, set, bisect, cache models) and shrinks failures with delta debugging (ddmin).",
+    factor: "Runs up to 4 seeded passes plus one --long guard pass. Between passes, auto_confirm() verifies queued failures and records accepted fixes in state.json; each subsequent fuzz pass applies those confirmed fixes on a temporary copy (progressive repair) so earlier bugs stop hiding deeper bugs. Exits quickly on non-container libraries.",
+    script: "Tool three is fuzz, including fuzz dash dash long. At runtime, with zero hardcoding, it probes public classes and decorators to see if they behave like sorted lists, dicts, sets, caches, or memoizers. It then fires random operation sequences and bulk sweeps at them, compares every result against built in Python reference models like dict, list, set, and bisect, and shrinks any failure with delta debugging down to a minimal test. Here is how it factors into the agent loop: the model runs up to four seeded fuzz passes followed by one long pass. After each pass, auto confirm checks the queued failures and saves accepted fixes to state dot json. The next fuzz pass applies those fixes on a temporary copy of the code, a technique called progressive repair, so Bug A no longer hides Bug B behind it. If a library has no container or cache classes, pass one exits right away so the model moves on without wasting turns."
+  },
+  {
+    id: "unit",
+    label: "unit",
+    isTool: true,
+    stage: "3. Targeted inspection",
+    reads: "unit_stats, arcs, history, kept",
+    writes: "none (read-only view)",
+    hook: "AgentLoop.execute() pins output into active_unit",
+    title: "unit <id> [method]",
+    file: "student/tools/unit -> tagent/inventory.py, cov_plugin.py",
+    what: "Prints the import line, documentation, signatures, numbered source code, risk points, unexercised branches, and prior test outcomes for one unit, or one method when a method name is given.",
+    factor: "Replaces cat and sed during the model-driven hunting phase. Has a dedicated hook in AgentLoop.execute(): when unit <id> succeeds, the loop saves up to 3,200 characters into self.active_unit and pins it inside messages() whenever it leaves the 3-turn verbatim window so the model never re-reads the same code.",
+    script: "Tool four is unit, called as unit with an ID and optionally a method name. It prints the import line, documentation, numbered source code, flagged risk points, uncovered branches, and the model's earlier attempts for just that one piece of code. It has a special hook built directly into AgentLoop dot execute. Whenever a unit command succeeds, the loop stores up to 3 thousand 200 characters in active underscore unit. Once that turn scrolls past the three turn verbatim window, messages pins active underscore unit right into the prompt so the model keeps the code in sight without ever wasting a turn re reading it."
+  },
+  {
+    id: "run_tests",
+    label: "run_tests",
+    isTool: true,
+    stage: "3. Targeted execution",
+    reads: "unit_stats, arcs, kept",
+    writes: "pending, guards, arcs, history, unit_stats",
+    hook: "Feeds crashes back to model; queues failures for auto_confirm()",
+    title: "run_tests <file>",
+    file: "student/tools/run_tests -> tagent/runner.py, props.py",
+    what: "Checks static rules (no os, sys, or private attribute access), salvages valid functions if a syntax error appears, runs any def prop_*(r) property on 200 random seeds to materialize failing seeds as tests, and executes pytest twice in different orders to drop flaky or slow tests (>1.5 s) while recording branch coverage.",
+    factor: "Closes the model's write-run-react inner loop. Tests that crash in test code are reported with signatures so the model fixes its own mistakes on the next turn. Real assertion failures are pushed into state.json['pending'], where auto_confirm() verifies them immediately after the turn.",
+    script: "Tool five is run underscore tests. After reading a unit, the model writes a candidate file containing targeted tests or property functions named prop underscore something, and calls run underscore tests in the same command. The tool checks for forbidden imports like os or sys, salvages valid tests if another function has a syntax error, runs every property on 200 random seeds to turn failing seeds into normal deterministic tests, and runs pytest twice in different orders to reject flaky or slow tests while tracking branch coverage. In the loop, run underscore tests closes the feedback cycle: crashes inside test code are reported back so the model can fix its call on the next turn, while genuine assertion failures go straight into the pending queue for verification."
+  },
+  {
+    id: "confirm",
+    label: "confirm",
+    isTool: true,
+    stage: "4. Verification gate",
+    reads: "pending, retry, fixes, guards, kept",
+    writes: "kept, fixes, pending, retry, location_count",
+    hook: "Called up to 3x per turn by AgentLoop.auto_confirm()",
+    title: "confirm",
+    file: "student/tools/confirm -> tagent/repair.py",
+    what: "Runs inverted mutation testing on up to 5 queued failing tests per call. Mutates executed library lines (such as < to <=, + to -, or off-by-one constants). Confirms a test only if a small repair makes it pass while keeping existing tests, previously confirmed tests, and code consistency green; otherwise rejects it.",
+    factor: "The primary false-alarm filter and feedback engine. AgentLoop.auto_confirm() checks state.json['pending'] after every turn and automatically runs confirm up to 3 times, appending CONFIRMED or rejected results to the observation. Accepted repairs feed back into fuzz (progressive repair) and trigger retries of previously rejected tests.",
+    script: "Tool six is confirm, our mutation based oracle filter and the main reason the agent reaches zero false alarms. Instead of mutating good code to grade tests, confirm flips mutation testing around: for up to five queued failing tests per call, it tries tiny changes on the library lines that test executed, like swapping less than for less than or equal, or shifting a constant by one. A failing test is confirmed only if one small repair makes it pass while keeping the entire existing test suite, all previously confirmed tests, and sibling code consistency green. Otherwise it is rejected as a wrong expectation. Confirm is wired directly into the agent loop through auto underscore confirm, which checks the pending queue after every single turn and runs up to three confirm slices automatically. Accepted fixes are saved to state dot json, unlocking deeper fuzz passes and retrying earlier rejected tests."
+  },
+  {
+    id: "finalize",
+    label: "finalize",
+    isTool: true,
+    stage: "5. Suite packaging",
+    reads: "kept, sources",
+    writes: "tests_new/ files on disk",
+    hook: "Prompted below 40k tokens; guaranteed in agent.py finally",
+    title: "finalize",
+    file: "student/tools/finalize -> tagent/session.py",
+    what: "Copies all confirmed tests from state.json['kept'] into tests_new/, re-runs the assembled suite twice to verify every test still fails reliably and deterministically, and enforces the evaluator's maximum test cap.",
+    factor: "Runs at the end of the lifecycle. When tokens_left drops below 40,000, AgentLoop.status() instructs the model to drain confirm, run finalize, and submit. Even if the model hits the step limit, token floor, or an exception, student/agent.py calls finalize in its finally block so no confirmed bug is ever lost.",
+    script: "Tool seven is finalize. It copies every confirmed test stored in state dot json into the tests underscore new directory, runs the full assembled suite twice to guarantee every test still fails deterministically, and caps the count at the evaluator's limit. In the agent loop, once remaining tokens fall below 40 thousand, the status line tells the model to finish confirming, run finalize, and submit. As a safety net, student slash agent dot py also runs finalize inside a finally block whenever confirmed tests exist, so even an unexpected stop never loses work."
+  },
+  {
+    id: "check_tests",
+    label: "check_tests",
+    isTool: true,
+    stage: "5. Static hygiene check",
+    reads: "tests_new/ on disk",
+    writes: "none (validation only)",
+    hook: "Course starter validator kept unchanged on PATH",
+    title: "check_tests",
+    file: "student/tools/check_tests -> testagent/evaluate.py",
+    what: "Parses every file in tests_new/ to check syntax, verify each test function contains an assertion, flag forbidden source access (such as os or open) via testagent.evaluate.source_access, and run pytest --collect-only.",
+    factor: "Kept unchanged from the course starter kit on PATH. Provides an independent pre-submission sanity check on tests_new/ without running or scoring the tests, mirroring the static checks run_tests already enforces during candidate triage.",
+    script: "Finally, tool eight is check underscore tests, kept unchanged from the course starter kit. It parses every file inside tests underscore new to verify valid syntax, confirms each test function has an assertion, checks for forbidden imports or file access that the evaluator would reject, and runs pytest collect only. In the loop, it acts as a lightweight static safety check on the final output directory, backing up the hygiene rules that run underscore tests already applies during the run."
+  }
+];
+
+const state = {
+  index: -1,
+  playing: false,
+  paused: false,
+  autoAdvance: true,
+  seeking: false
+};
+
+const btnPlayAll = document.getElementById("btnPlayAll");
+const btnPrev = document.getElementById("btnPrev");
+const btnNext = document.getElementById("btnNext");
+const btnStop = document.getElementById("btnStop");
+const nowTitle = document.getElementById("nowTitle");
+const nowCount = document.getElementById("nowCount");
+const seekBar = document.getElementById("seekBar");
+const seekTime = document.getElementById("seekTime");
+const rateSelect = document.getElementById("rateSelect");
+const audioEl = document.getElementById("audioEl");
+const speechAlert = document.getElementById("speechAlert");
+const chapterList = document.getElementById("chapterList");
+const toolJumpStrip = document.getElementById("toolJumpStrip");
+const matrixBody = document.getElementById("matrixBody");
+
+function audioSrcFor(idx) {
+  const num = String(idx + 1).padStart(2, "0");
+  return `audio/${num}-${CHAPTERS[idx].id}.mp3`;
+}
+
+function fmtTime(sec) {
+  if (!Number.isFinite(sec) || sec < 0) return "0:00";
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
+
+function renderPage() {
+  // Jump strip
+  CHAPTERS.forEach((ch, idx) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "tool-jump";
+    b.dataset.id = ch.id;
+    b.textContent = ch.label;
+    b.addEventListener("click", () => {
+      scrollToChapter(ch.id);
+      playFrom(idx, true);
+    });
+    toolJumpStrip.appendChild(b);
+  });
+
+  // Chapters
+  CHAPTERS.forEach((ch, idx) => {
+    const art = document.createElement("article");
+    art.className = "chapter";
+    art.id = "ch-" + ch.id;
+    art.dataset.id = ch.id;
+    art.innerHTML = `
+      <div class="chapter-head">
+        <div class="chapter-title-wrap">
+          <span class="chapter-index">${idx + 1}/${CHAPTERS.length}</span>
+          <h3 class="chapter-name">${ch.isTool ? `<code>${ch.title}</code>` : ch.title}</h3>
+          <span class="chapter-file">${ch.file}</span>
+        </div>
+        <div class="chapter-actions">
+          <button type="button" class="btn-listen" data-idx="${idx}">Listen</button>
+        </div>
+      </div>
+      <div class="chapter-grid">
+        <div>
+          <div class="col-label">What it does</div>
+          <p>${ch.what}</p>
+        </div>
+        <div>
+          <div class="col-label">How it factors into the loop</div>
+          <p>${ch.factor}</p>
+        </div>
+      </div>
+      <details class="script-box">
+        <summary>Spoken script</summary>
+        <p class="script-text">${ch.script}</p>
+      </details>
+    `;
+    chapterList.appendChild(art);
+  });
+
+  // Matrix table (tools only)
+  CHAPTERS.filter(c => c.isTool).forEach(ch => {
+    const tr = document.createElement("tr");
+    tr.dataset.id = ch.id;
+    tr.innerHTML = `
+      <td><code>${ch.label}</code></td>
+      <td>${ch.stage}</td>
+      <td>${ch.reads}</td>
+      <td>${ch.writes}</td>
+      <td>${ch.hook}</td>
+    `;
+    matrixBody.appendChild(tr);
+  });
+
+  // Per-chapter listen buttons
+  chapterList.querySelectorAll(".btn-listen").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.idx);
+      if (state.playing && state.index === idx) {
+        togglePause();
+      } else {
+        playFrom(idx, true);
+      }
+    });
+  });
+
+  // Loop diagram node clicks
+  document.querySelectorAll(".loop-node").forEach(node => {
+    node.addEventListener("click", () => {
+      const targetId = node.dataset.play;
+      const idx = CHAPTERS.findIndex(c => c.id === targetId);
+      if (idx >= 0) {
+        scrollToChapter(targetId);
+        playFrom(idx, true);
+      }
+    });
+  });
+}
+
+function scrollToChapter(id) {
+  const el = document.getElementById("ch-" + id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function updateUI() {
+  const active = state.index >= 0 ? CHAPTERS[state.index] : null;
+  if (active && state.playing) {
+    nowTitle.textContent = (state.paused ? "Paused: " : "Playing: ") + active.title;
+    nowCount.textContent = `${state.index + 1} / ${CHAPTERS.length}`;
+    btnPlayAll.textContent = state.paused ? "Resume" : "Pause";
+  } else {
+    nowTitle.textContent = active ? `Stopped at: ${active.title}` : `Ready: ${CHAPTERS.length} audio chapters`;
+    nowCount.textContent = `${Math.max(0, state.index + 1)} / ${CHAPTERS.length}`;
+    btnPlayAll.textContent = "Play all";
+  }
+
+  document.querySelectorAll(".chapter, .tool-jump, tbody tr").forEach(el => {
+    const match = Boolean(active && state.playing && el.dataset.id === active.id);
+    el.classList.toggle("speaking", match);
+  });
+
+  document.querySelectorAll(".loop-node").forEach(el => {
+    const match = Boolean(active && state.playing && el.dataset.play === active.id);
+    el.classList.toggle("speaking", match);
+  });
+
+  chapterList.querySelectorAll(".btn-listen").forEach(btn => {
+    const idx = Number(btn.dataset.idx);
+    if (state.playing && state.index === idx) {
+      btn.textContent = state.paused ? "Resume" : "Pause";
+    } else {
+      btn.textContent = "Listen";
+    }
+  });
+}
+
+function playFrom(idx, autoAdvance) {
+  if (idx < 0 || idx >= CHAPTERS.length) return;
+  speechAlert.style.display = "none";
+  state.index = idx;
+  state.playing = true;
+  state.paused = false;
+  state.autoAdvance = autoAdvance;
+
+  const ch = CHAPTERS[idx];
+  scrollToChapter(ch.id);
+
+  audioEl.src = audioSrcFor(idx);
+  audioEl.playbackRate = parseFloat(rateSelect.value) || 1.0;
+  audioEl.currentTime = 0;
+  seekBar.value = 0;
+  seekTime.textContent = "0:00 / 0:00";
+  updateUI();
+
+  audioEl.play().catch(err => {
+    speechAlert.textContent = `Could not play ${audioSrcFor(idx)}: ${err.message}`;
+    speechAlert.style.display = "block";
+    state.playing = false;
+    state.paused = false;
+    updateUI();
+  });
+}
+
+function togglePause() {
+  if (!state.playing) {
+    playFrom(state.index >= 0 && state.index < CHAPTERS.length ? state.index : 0, true);
+    return;
+  }
+  if (state.paused) {
+    audioEl.play().then(() => {
+      state.paused = false;
+      updateUI();
+    }).catch(() => {});
+  } else {
+    audioEl.pause();
+    state.paused = true;
+    updateUI();
+  }
+}
+
+function stopPlayback() {
+  audioEl.pause();
+  audioEl.currentTime = 0;
+  state.playing = false;
+  state.paused = false;
+  seekBar.value = 0;
+  seekTime.textContent = `0:00 / ${fmtTime(audioEl.duration)}`;
+  updateUI();
+}
+
+audioEl.addEventListener("loadedmetadata", () => {
+  audioEl.playbackRate = parseFloat(rateSelect.value) || 1.0;
+  seekBar.max = Number.isFinite(audioEl.duration) ? audioEl.duration : 100;
+  seekTime.textContent = `${fmtTime(audioEl.currentTime)} / ${fmtTime(audioEl.duration)}`;
+});
+
+audioEl.addEventListener("timeupdate", () => {
+  if (!state.seeking && Number.isFinite(audioEl.duration) && audioEl.duration > 0) {
+    seekBar.max = audioEl.duration;
+    seekBar.value = audioEl.currentTime;
+    seekTime.textContent = `${fmtTime(audioEl.currentTime)} / ${fmtTime(audioEl.duration)}`;
+  }
+});
+
+audioEl.addEventListener("ended", () => {
+  if (state.autoAdvance && state.index + 1 < CHAPTERS.length) {
+    playFrom(state.index + 1, true);
+  } else {
+    state.playing = false;
+    state.paused = false;
+    updateUI();
+  }
+});
+
+audioEl.addEventListener("error", () => {
+  speechAlert.style.display = "block";
+  state.playing = false;
+  state.paused = false;
+  updateUI();
+});
+
+seekBar.addEventListener("input", () => {
+  state.seeking = true;
+  seekTime.textContent = `${fmtTime(parseFloat(seekBar.value))} / ${fmtTime(audioEl.duration)}`;
+});
+
+seekBar.addEventListener("change", () => {
+  if (Number.isFinite(audioEl.duration)) {
+    audioEl.currentTime = parseFloat(seekBar.value) || 0;
+  }
+  state.seeking = false;
+});
+
+btnPlayAll.addEventListener("click", () => {
+  if (!state.playing) {
+    playFrom(0, true);
+  } else {
+    togglePause();
+  }
+});
+
+btnPrev.addEventListener("click", () => {
+  const target = state.index > 0 ? state.index - 1 : 0;
+  playFrom(target, true);
+});
+
+btnNext.addEventListener("click", () => {
+  const target = state.index < CHAPTERS.length - 1 ? state.index + 1 : CHAPTERS.length - 1;
+  playFrom(target, true);
+});
+
+btnStop.addEventListener("click", stopPlayback);
+
+rateSelect.addEventListener("change", () => {
+  audioEl.playbackRate = parseFloat(rateSelect.value) || 1.0;
+});
+
+document.addEventListener("keydown", e => {
+  if (e.target && /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+  if (e.code === "Space") {
+    e.preventDefault();
+    togglePause();
+  } else if (e.code === "ArrowRight") {
+    e.preventDefault();
+    btnNext.click();
+  } else if (e.code === "ArrowLeft") {
+    e.preventDefault();
+    btnPrev.click();
+  }
+});
+
+renderPage();
+updateUI();
+</script>
+</body>
+</html>

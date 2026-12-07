@@ -1,0 +1,20 @@
+{
+ "steps": [
+  {
+   "tag": "step",
+   "t": 2.7,
+   "tokens_used_total": 2496,
+   "command": "survey",
+   "output": "Project cachetools (cachetools): 16 units, highest risk first.\nunit id | what | risk points | fuzzer | your rounds / confirmed tests | uncovered branches\nu08_cachetools_ttlcache | cachetools: TTLCache.__init__, __contains__, __getitem_ | 18 | not driven | 0 / 0 | 18\nu13_func_funcs | cachetools.func: _cache, fifo_cache, lfu_cache, lru_cac | 28 | not driven | 0 / 0 | 28\nu09_cachetools_tlrucache | cachetools: TLRUCache.__init__, __contains__, __getitem | 22 | not driven | 0 / 0 | 22\nu01_cachetools_cache | cachetools: Cache.__init__, __repr__, __getitem__, __se | 17 | not driven | 0 / 0 | 17\nu10_cachetools_funcs | cachetools: cached | 15 | not driven | 0 / 0 | 15\nu03_cachetools_lfucache | cachetools: LFUCache.__init__, __getitem__, __setitem__ | 5 | not driven | 0 / 0 | 5\nu05_cachetools_mrucache | cachetools: MRUCache.__init__, __getitem__, __setitem__ | 3 | not driven | 0 / 0 | 3\nu11_cachetools_funcs | cachetools: cachedmethod | 5 | not driven | 0 / 0 | 5\nu04_cachetools_lrucache | cachetools: LRUCache.__init__, __getitem__, __setitem__ | 2 | not driven | 0 / 0 | 2\nu07_cachetools__timedcache | cachetools: _TimedCache.__init__, __repr__, __len__, cu | 0 | not driven | 0 / 0 | 0\nu02_cachetools_fifocache | cachetools: FIFOCache.__init__, __setitem__, __delitem_ | 1 | not driven | 0 / 0 | 1\nu15_keys_funcs | cachetools.keys: hashkey, methodkey, typedkey, typedmet | 3 | not driven | 0 / 0 | 3\nu00_cachetools__defaultsize | cachetools: _DefaultSize.__getitem__, __setitem__, pop | 1 | not driven | 0 / 0 | 1\nu06_cachetools_rrcache | cachetools: RRCache.__init__, choice, popitem | 1 | not driven | 0 / 0 | 1\nu12_func__unboundttlcache | cachetools.func: _UnboundTTLCache.__init__, maxsize | 0 | not driven | 0 / 0 | 0\nu14_keys__hashedtuple | cachetools.keys: _HashedTuple.__hash__, __add__, __radd | 1 | not driven | 0 / 0 | 1\n\nConfirmed bug-revealing tests so far: 0 in 0 files; distinct repaired code sites: 0.\nRepair-check queue: empty.\nUse `unit <unit id>` to see a unit's docs, code, risk points and what is still untested.\n",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 5.0,
+   "tokens_used_total": 2496,
+   "finish": "stop",
+   "recovered": true,
+   "content": "\n\nLet me start by examining the documentation examples to understand the expected behavior of the cache library.\n\n<tool_call>\n<function=bash>\n<parameter=command>\ndoc_examples\n</parameter>\n</function>\n</tool_call>"
+  }
+ ]
+}

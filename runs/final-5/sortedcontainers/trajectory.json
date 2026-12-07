@@ -1,0 +1,20 @@
+{
+ "steps": [
+  {
+   "tag": "step",
+   "t": 5.2,
+   "tokens_used_total": 2482,
+   "command": "survey",
+   "output": "Project sortedcontainers (sortedcontainers): 27 units, highest risk first.\nunit id | what | risk points | fuzzer | your rounds / confirmed tests | uncovered branches\nu16_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.__make_cmp, __r | 50 | not driven | 0 / 0 | 50\nu22_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.__add__, __m | 46 | not driven | 0 / 0 | 46\nu11_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.__delitem__, __ | 48 | not driven | 0 / 0 | 48\nu10_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList._pos, _build_in | 42 | not driven | 0 / 0 | 42\nu17_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.__init__, __ | 37 | not driven | 0 / 0 | 37\nu21_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.bisect_key_r | 36 | not driven | 0 / 0 | 36\nu18_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.__contains__ | 31 | not driven | 0 / 0 | 31\nu07_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.__init__, __new | 29 | not driven | 0 / 0 | 29\nu09_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList._delete, _loc | 31 | not driven | 0 / 0 | 31\nu14_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.count, copy, ap | 20 | not driven | 0 / 0 | 20\nu15_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.index, __add__, | 22 | not driven | 0 / 0 | 22\nu19_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList._delete, ira | 21 | not driven | 0 / 0 | 21\nu08_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.update, __conta | 16 | not driven | 0 / 0 | 16\nu13_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.irange, __len__ | 16 | not driven | 0 / 0 | 16\nu20_sortedlist_sortedkeylist | sortedcontainers.sortedlist: SortedKeyList.irange_key,  | 14 | not driven | 0 / 0 | 14\nu12_sortedlist_sortedlist | sortedcontainers.sortedlist: SortedList.reverse, islice | 10 | not driven | 0 / 0 | 10\nu02_sorteddict_sorteddict | sortedcontainers.sorteddict: SortedDict.peekitem, setde | 12 | not driven | 0 / 0 | 12\nu01_sorteddict_sorteddict | sortedcontainers.sorteddict: SortedDict.__setitem__, __ | 6 | not driven | 0 / 0 | 6\nu00_sorteddict_sorteddict | sortedcontainers.sorteddict: SortedDict.__init__, key,  | 6 | not driven | 0 / 0 | 6\nu25_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.__make_cmp, __len | 3 | not driven | 0 / 0 | 3\nu27_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.union, update, __ | 6 | not driven | 0 / 0 | 6\nu24_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.__init__, _fromse | 4 | not driven | 0 / 0 | 4\nu26_sortedset_sortedset | sortedcontainers.sortedset: SortedSet.remove, differenc | 3 | not driven | 0 / 0 | 3\nu03_sorteddict_sortedkeysview | sortedcontainers.sorteddict: SortedKeysView._from_itera | 0 | not driven | 0 / 0 | 0\nu04_sorteddict_sorteditemsview | sortedcontainers.sorteddict: SortedItemsVie",
+   "returncode": 0
+  },
+  {
+   "tag": "format-error",
+   "t": 8.6,
+   "tokens_used_total": 2482,
+   "finish": "stop",
+   "recovered": true,
+   "content": "\n\nLet me start by running doc_examples to turn documentation examples into tests, which is recommended early.\n\n<tool_call>\n<function=bash>\n<parameter=command>\ndoc_examples\n</parameter>\n</function>\n</tool_call>"
+  }
+ ]
+}

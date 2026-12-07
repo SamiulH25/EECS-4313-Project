@@ -33,7 +33,7 @@ from pathlib import Path
 CMP_ALTS = {ast.Lt: [ast.LtE, ast.Gt], ast.LtE: [ast.Lt, ast.GtE], ast.Gt: [ast.GtE, ast.Lt],
             ast.GtE: [ast.Gt, ast.LtE], ast.Eq: [ast.NotEq], ast.NotEq: [ast.Eq], ast.Is: [ast.IsNot],
             ast.IsNot: [ast.Is], ast.In: [ast.NotIn], ast.NotIn: [ast.In]}
-BIN_ALTS = {ast.Add: [ast.Sub], ast.Sub: [ast.Add], ast.Mult: [ast.FloorDiv, ast.Add], ast.FloorDiv: [ast.Mult, ast.Div],
+BIN_ALTS = {ast.Add: [ast.Sub], ast.Sub: [ast.Add], ast.Mult: [ast.Div, ast.FloorDiv, ast.Add], ast.FloorDiv: [ast.Mult, ast.Div],
             ast.Div: [ast.Mult, ast.FloorDiv], ast.Mod: [ast.FloorDiv], ast.LShift: [ast.RShift],
             ast.RShift: [ast.LShift], ast.BitAnd: [ast.BitOr], ast.BitOr: [ast.BitAnd], ast.Pow: [ast.Mult]}
 
@@ -74,6 +74,12 @@ def mutation_sites(rel: str, text: str, lines: set[int] | None) -> list[dict]:
         out.append({"site": f"{rel}:{a}:{b}:{repl}", "file": rel, "start": a, "end": b, "repl": repl,
                     "line": node.lineno, "kind": kind, "orig": text[a:b][:80]})
 
+    raise_or_nodes = {
+        id(n.test) for n in ast.walk(tree)
+        if isinstance(n, ast.If) and isinstance(n.test, ast.BoolOp) and isinstance(n.test.op, ast.Or)
+        and len(n.body) == 1 and isinstance(n.body[0], ast.Raise) and not n.orelse
+    }
+
     for node in ast.walk(tree):
         if not hasattr(node, "lineno") or not hit(node):
             continue
@@ -88,7 +94,12 @@ def mutation_sites(rel: str, text: str, lines: set[int] | None) -> list[dict]:
                 if isinstance(node.left, ast.Constant) and isinstance(node.left.value, str):
                     continue
                 add(node, ast.BinOp(left=node.left, op=alt(), right=node.right), "arithmetic")
+            if isinstance(node.op, ast.Sub) and not (isinstance(node.right, ast.Constant) and type(node.right.value) is int):
+                add(node, ast.BinOp(left=node, op=ast.Add(), right=ast.Constant(1)), "arithmetic")
+                add(node, ast.BinOp(left=node, op=ast.Sub(), right=ast.Constant(1)), "arithmetic")
         elif isinstance(node, ast.BoolOp):
+            if id(node) in raise_or_nodes:
+                continue
             alt = ast.Or() if isinstance(node.op, ast.And) else ast.And()
             add(node, ast.BoolOp(op=alt, values=node.values), "boolean")
         elif isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.Not):

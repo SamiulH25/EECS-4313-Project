@@ -86,8 +86,14 @@ def _docstrings(path: Path, dotted: str):
 
 
 def _parse_examples(text: str) -> list[Example]:
+    # Replace Markdown fenced code delimiters (``` / ~~~) with blank lines so
+    # doctest.DocTestParser does not absorb a closing fence into the last example's want.
+    cleaned = "\n".join(
+        "" if re.match(r"^\s*(?:```|~~~)", ln) else ln
+        for ln in text.splitlines()
+    )
     try:
-        raw = doctest.DocTestParser().get_examples(text)
+        raw = doctest.DocTestParser().get_examples(cleaned)
     except ValueError:
         return []
     out = []

@@ -1,0 +1,45 @@
+{
+  "run": "final-3",
+  "bugs": 20,
+  "bugs_found": 20,
+  "false_alarms": 0,
+  "detection_rate": 1.0,
+  "score": 20.0,
+  "projects": [
+    {
+      "project": "cachetools",
+      "bugs": 20,
+      "warnings": [],
+      "rejected_files": {},
+      "tests": 39,
+      "valid_tests": 39,
+      "false_alarms": 0,
+      "false_alarm_tests": [],
+      "bugs_found": 20,
+      "found": [
+        "func-61-577d5c5d",
+        "__init__-574-2c9defcb",
+        "__init__-581-4381440f",
+        "__init__-664-bb4d8d66",
+        "__init__-181-efd2101d",
+        "func-106-548ffabe",
+        "__init__-848-afcec03f",
+        "func-92-d8aaf991",
+        "__init__-594-69b2d30b",
+        "__init__-675-f0be1827",
+        "__init__-441-60f9fa4c",
+        "func-75-4bdd90c1",
+        "func-119-5ef15507",
+        "__init__-555-9156bb1d",
+        "func-47-44b07a8a",
+        "__init__-670-78a2b942",
+        "__init__-823-caf42b63",
+        "__init__-546-1f452b90",
+        "__init__-416-26ae3e21",
+        "__init__-686-c06d53e8"
+      ],
+      "detection_rate": 1.0,
+      "score": 20.0
+    }
+  ]
+}

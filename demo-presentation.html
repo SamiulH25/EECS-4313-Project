@@ -129,6 +129,8 @@
     font-weight: 600;
   }
 
+  pre, code { font-variant-ligatures: none; }
+
   code {
     font-family: var(--mono);
     font-size: 0.9em;
@@ -447,7 +449,7 @@
       </div>
 
       <div class="figure">
-        <svg viewBox="0 0 1040 280" width="100%" height="275" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+        <svg viewBox="0 0 1040 330" width="100%" height="320" xmlns="http://www.w3.org/2000/svg" style="display:block;">
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111"/>
@@ -458,43 +460,54 @@
           </defs>
 
           <!-- Step 1 -->
-          <rect x="20" y="34" width="220" height="104" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+          <rect x="20" y="34" width="220" height="162" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
           <text x="40" y="64" font-family="monospace" font-size="12" fill="#737373">STEP 1</text>
           <text x="40" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#111111">AI Picks a Tool</text>
           <text x="40" y="116" font-family="sans-serif" font-size="13.5" fill="#444444">Chooses one shell command</text>
+          <line x1="40" y1="132" x2="220" y2="132" stroke="#cccccc" stroke-width="1"/>
+          <text x="40" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#111111">survey</text>
+          <text x="40" y="167" font-family="monospace" font-size="13" font-weight="700" fill="#111111">unit</text>
 
           <line x1="240" y1="86" x2="292" y2="86" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
 
           <!-- Step 2 -->
-          <rect x="296" y="34" width="220" height="104" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+          <rect x="296" y="34" width="220" height="162" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
           <text x="316" y="64" font-family="monospace" font-size="12" fill="#737373">STEP 2</text>
           <text x="316" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#111111">Tool Runs</text>
           <text x="316" y="116" font-family="sans-serif" font-size="13.5" fill="#444444">Finds or runs candidate tests</text>
+          <line x1="316" y1="132" x2="496" y2="132" stroke="#cccccc" stroke-width="1"/>
+          <text x="316" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#111111">doc_examples</text>
+          <text x="316" y="167" font-family="monospace" font-size="13" font-weight="700" fill="#111111">fuzz</text>
+          <text x="316" y="183" font-family="monospace" font-size="13" font-weight="700" fill="#111111">run_tests</text>
 
           <line x1="516" y1="86" x2="568" y2="86" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arr-teal)"/>
 
           <!-- Step 3 -->
-          <rect x="572" y="34" width="220" height="104" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+          <rect x="572" y="34" width="220" height="162" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
           <text x="592" y="64" font-family="monospace" font-size="12" fill="#0f766e">STEP 3 (AUTOMATIC)</text>
           <text x="592" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f766e">Verify Failures</text>
           <text x="592" y="116" font-family="sans-serif" font-size="13.5" fill="#333333">Keeps real bugs, drops bad tests</text>
+          <line x1="592" y1="132" x2="772" y2="132" stroke="#cccccc" stroke-width="1"/>
+          <text x="592" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#0f766e">confirm</text>
 
           <line x1="792" y1="86" x2="844" y2="86" stroke="#111111" stroke-width="1.6" marker-end="url(#arr)"/>
 
           <!-- Step 4 -->
-          <rect x="848" y="34" width="172" height="104" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+          <rect x="848" y="34" width="172" height="162" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
           <text x="868" y="64" font-family="monospace" font-size="12" fill="#737373">END OF RUN</text>
           <text x="868" y="90" font-family="sans-serif" font-size="18" font-weight="700" fill="#111111">Finalize</text>
           <text x="868" y="116" font-family="sans-serif" font-size="13.5" fill="#444444">Writes <tspan font-family="monospace">tests_new/</tspan></text>
+          <line x1="868" y1="132" x2="1000" y2="132" stroke="#cccccc" stroke-width="1"/>
+          <text x="868" y="151" font-family="monospace" font-size="13" font-weight="700" fill="#111111">finalize</text>
 
           <!-- Loop-back arrow -->
-          <path d="M 682 138 L 682 178 L 130 178 L 130 144" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arr)"/>
-          <rect x="306" y="165" width="200" height="22" fill="#fafafa"/>
-          <text x="406" y="181" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444444">Short summary back to AI</text>
+          <path d="M 682 196 L 682 228 L 130 228 L 130 202" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arr)"/>
+          <rect x="306" y="215" width="200" height="22" fill="#fafafa"/>
+          <text x="406" y="231" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#444444">Short summary back to AI</text>
 
           <!-- Shared State bar -->
-          <rect x="20" y="210" width="1000" height="52" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
-          <text x="520" y="241" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111111">
+          <rect x="20" y="260" width="1000" height="52" fill="#ffffff" stroke="#111111" stroke-width="1.4"/>
+          <text x="520" y="291" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111111">
             <tspan font-weight="700">Shared Memory:</tspan>
             <tspan fill="#444444"> All tools read and save progress in one state file so confirmed bugs are never forgotten.</tspan>
           </text>
@@ -540,10 +553,90 @@
     </div>
   </section>
 
+  <!-- TRACE -->
+  <section class="slide" data-notes="This is the real trace from our submitted cachetools run. Follow one test from choosing where to look to saving it. Most of the model's tests here did not count: only one of 15 was confirmed, which is the filter doing its job.">
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="section-label">04 / TRACE</div>
+        <h2>Following One Test Through the Agent</h2>
+      </div>
+
+      <div class="cols-2" style="gap:20px 32px; margin-top:0;">
+        <div>
+          <h3 style="margin-bottom:8px;">1. <code>unit u09</code> flags a line</h3>
+          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">$ unit u09
+
+`TLRUCache.expire`: `time is not None`
+  -> test present and absent</pre>
+        </div>
+        <div>
+          <h3 style="margin-bottom:8px;">2. The AI writes a test</h3>
+          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">def test_expire_boundary_time_parameter():
+    ...
+    cache['a'] = 1
+    cache['b'] = 2
+    assert len(list(cache.expire(9))) == 0
+    expired = list(cache.expire(10))
+    assert len(expired) >= 1</pre>
+        </div>
+        <div>
+          <h3 style="margin-bottom:8px;">3. <code>run_tests</code> runs all 15</h3>
+          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">15 tests: 7 pass, 8 fail (2 are crashes)
+CRASHED test_cache_empty: TypeError ...
+FAILS test_expire_boundary_time_parameter:
+      where 0 = len([])
+6 failing tests queued for the repair check</pre>
+        </div>
+        <div>
+          <h3 style="margin-bottom:8px;">4. <code>confirm</code> judges the failures</h3>
+          <pre style="font-family:var(--mono); font-size:13.5px; line-height:1.55; background:var(--surface); border:1px solid var(--rule); padding:12px 14px; height:180px; white-space:pre;">rejected  test_expire_returns_iterable
+  (no single small code repair explains it)
+...
+<span style="color:var(--accent); font-weight:700;">CONFIRMED</span> test_expire_boundary_time_parameter
+  (bug near cachetools/__init__.py line 594)</pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="slide" data-notes="This is from our submitted run. The model wrote this test itself. The timer is at 0, but we ask the cache to expire items as of time 10. The bug flipped 'is None' to 'is not None', so the time we passed was replaced by the timer's 0 and nothing expired. Confirm found that changing it back makes the test pass.">
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="section-label">05 / THE CONFIRMED TEST</div>
+        <h2>Why <code>confirm</code> Kept It</h2>
+      </div>
+
+      <div class="cols-2">
+        <div>
+          <h3>1. The AI writes a test (it fails)</h3>
+          <pre style="font-family:var(--mono); font-size:15px; line-height:1.6; background:var(--surface); border:1px solid var(--rule); padding:16px 18px; margin-bottom:20px;">cache = TLRUCache(maxsize=10,
+    ttu=lambda k, v, t: t + 10,
+    timer=timer)          # time is 0
+cache['a'] = 1
+
+expired = list(cache.expire(10))
+assert len(expired) >= 1  # FAILS</pre>
+          <p>The item lives for 10 time units, so at time 10 it should expire.</p>
+        </div>
+
+        <div>
+          <h3>2. <code>confirm</code> tries a small change</h3>
+          <pre style="font-family:var(--mono); font-size:15px; line-height:1.6; background:var(--surface); border:1px solid var(--rule); padding:16px 18px; margin-bottom:20px;">def expire(self, time=None):
+<span style="color:#b91c1c;">-   if time is not None:</span>
+<span style="color:#0f766e;">+   if time is None:</span>
+        time = self.timer()</pre>
+          <h3>3. Verdict: real bug, keep the test</h3>
+          <p>The test now passes and nothing else breaks. If no small change had worked, the test would be dropped.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SLIDE 5: FINAL BIG SCORE SHOWCASE -->
   <section class="slide center" data-notes="Close strong on the final result: 38 out of 40 bugs found, zero false alarms, a final score of 38.0 compared to -2.0 for the starter agent, all for about 8 cents.">
     <div class="wrap">
-      <div class="section-label">04 / FINAL RESULT</div>
+      <div class="section-label">06 / FINAL RESULT</div>
       <h2>Final Evaluation Score</h2>
 
       <div class="hero-score-grid">
@@ -599,7 +692,7 @@
   <div>EECS 4313 &nbsp;—&nbsp; If Life Gives You Qwen You Make A Testing Harness</div>
   <div class="nav-links">
     <button class="nav-btn" id="prevBtn">←</button>
-    <span id="counter">1 / 5</span>
+    <span id="counter">1 / 7</span>
     <button class="nav-btn" id="nextBtn">→</button>
     <button class="nav-btn" id="notesBtn">notes</button>
   </div>
